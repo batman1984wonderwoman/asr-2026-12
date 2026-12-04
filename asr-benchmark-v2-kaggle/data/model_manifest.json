@@ -1,0 +1,598 @@
+{
+  "env": {
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "python_short": "3.13",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "sysconfig_platform": "linux-x86_64",
+    "machine": "x86_64",
+    "torch_version": "2.11.0+cpu",
+    "torchaudio_version": "2.11.0+cpu",
+    "pkg_numpy": "2.1.3",
+    "pkg_scipy": "1.16.3",
+    "pkg_pyarrow": "23.0.1",
+    "pkg_transformers": "5.20.2",
+    "pkg_accelerate": "1.15.0",
+    "pkg_huggingface_hub": "1.33.0",
+    "pkg_soundfile": "0.14.0"
+  },
+  "target_packages": [
+    "qwen-asr",
+    "silero-vad",
+    "kaldiio",
+    "kaldi-native-fbank",
+    "kaldialign",
+    "zhconv",
+    "whisper-normalizer==0.1.12",
+    "jiwer",
+    "cn2an",
+    "sentencepiece",
+    "soundfile"
+  ],
+  "delta_specs": [
+    "whisper_normalizer==0.1.12",
+    "qwen-asr==0.0.6",
+    "accelerate==1.12.0",
+    "nagisa==0.2.11",
+    "soynlp==0.0.493",
+    "transformers==4.57.6",
+    "huggingface_hub==0.36.2",
+    "tokenizers==0.22.2",
+    "silero-vad==6.3",
+    "kaldiio==2.18.1",
+    "kaldi_native_fbank==1.23.3",
+    "kaldialign==0.12.0",
+    "zhconv==1.4.3",
+    "jiwer==4.0.0",
+    "cn2an==0.5.24",
+    "proces==0.1.7",
+    "RapidFuzz==3.14.7",
+    "dyNET38==2.2",
+    "gradio==6.17.3",
+    "gradio_client==2.5.0",
+    "pillow==12.3.0",
+    "indic_numtowords==1.1.0",
+    "qwen-omni-utils==0.0.9",
+    "av==19.0.2",
+    "sox==1.5.0"
+  ],
+  "wheels": {
+    "accelerate-1.12.0-py3-none-any.whl": "3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11",
+    "av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl": "9c1da7aad0fa6c13b4a5c1e7985be0d13f8526a96284573acaf3d55ead6d3fe8",
+    "cn2an-0.5.24-py3-none-any.whl": "3d57d862a56133070ba6a737b8095bfc94716b41b7684e7a98d2d5b049495db7",
+    "dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "a58f3f4465660c4003bbf1f473ff4e94793a4c96ec446eb59f836c1f8b5f1829",
+    "gradio-6.17.3-py3-none-any.whl": "7e52c65bfbb7bd75ac1c28cb38f93b01e5f6a2ff013224e6213533451bfee517",
+    "gradio_client-2.5.0-py3-none-any.whl": "d43e2179c29076292a76485ad7ed2e6eaa19d14ac58283bd7f5beabfe4ca958c",
+    "huggingface_hub-0.36.2-py3-none-any.whl": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270",
+    "indic_numtowords-1.1.0-py3-none-any.whl": "bf4b7b9e539323d9b00bc868caa2d9369170b8f3ac4d19619bf9c6cdc6f89572",
+    "jiwer-4.0.0-py3-none-any.whl": "7efaf0bd336b095d99ddef9dd67e1ee829d75d58aa2a81d9639870b01d6d95ea",
+    "kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "434f17a14dcd1ee623e07ff5fb8fb1e9bade28c26eca498243460c103e9a0d9e",
+    "kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "d488613310771e7f9f749320f26afcdfadf476e08b8821f2b309a046e7ff2c62",
+    "kaldiio-2.18.1-py3-none-any.whl": "397a4cd18977acaae7acabfba6807ee0a6978c620064381a266eac15b3c1a0a0",
+    "nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "4fb475b3b74f19d8a1e5ec7133fcec9fb8f3dbe1292e711e08a6f9857e6f50ae",
+    "pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "0847a763afefb695bc912d7c131e7e0632d4edc1d8698f58ddabec8e46b8b6d3",
+    "proces-0.1.7-py3-none-any.whl": "308325bbc96877263f06e57e5e9c760c4b42cc722887ad60be6b18fc37d68762",
+    "qwen_asr-0.0.6-py3-none-any.whl": "b9c55a38413298f3a990a4475467399daec6e8f4172363053fc42e2166c2dfd3",
+    "qwen_omni_utils-0.0.9-py3-none-any.whl": "f111db07af669c83333411c5177131e18e831fe666d6a55a1af263952ada8939",
+    "rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "9f23fb5bdaabb26ce2bac59b116a62afce2e1e7c699ebdb77e83d20d49cbd99f",
+    "silero_vad-6.3-py3-none-any.whl": "4ac390372ab796e13051684f3f61bb87e2ee49ed947626285f4d55a19e6a3b90",
+    "sox-1.5.0-py3-none-any.whl": "c4b34b1236aa898da3765d544400c24cd099eecc63b77e6f13227b5fe312cf62",
+    "soynlp-0.0.493-py3-none-any.whl": "2aed0ced1f0f74f7bdd0bdc24a979c5cb9ee4a28393642db52a83d174ed65b7a",
+    "tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "369cc9fc8cc10cb24143873a0d95438bb8ee257bb80c71989e3ee290e8d72c67",
+    "transformers-4.57.6-py3-none-any.whl": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550",
+    "whisper_normalizer-0.1.12-py3-none-any.whl": "2cd7276d2599c05147a50cf86d240e6cd27623f5ccfe8b20ccea6a518274989a",
+    "zhconv-1.4.3-py2.py3-none-any.whl": "66b627a0aebd4bf1b00ceab1790415e732004f36df965bb1e1c8405e203a237e"
+  },
+  "firered_aed": {
+    "repo": "FireRedTeam/FireRedASR2-AED",
+    "revision": "2304afed56eacfee6256dee5937ed22ffa0b64ec",
+    "files": {
+      ".gitattributes": {
+        "size": 1519,
+        "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+      },
+      "README.md": {
+        "size": 3137,
+        "sha256": "53fedc7d3cb8ae87845862d4d5fb94ba32a4f320cbe46393c93b05dd3d1c2e22"
+      },
+      "cmvn.ark": {
+        "size": 1311,
+        "sha256": "6efba6105429d1630c05d818d956bfe4edfad37a04b3b27bb5a029b9adb37945"
+      },
+      "config.yaml": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "dict.txt": {
+        "size": 79172,
+        "sha256": "1bc613de2112d257e61a349c3e72d1b1a9cf19c33d3ca954197ad2171e5ea07b"
+      },
+      "model.pth.tar": {
+        "size": 4731558506,
+        "sha256": "4677cbd30988d63ed3e777f6a42a1e5260a3865317f6e15e488bef40954f7054"
+      },
+      "train_bpe1000.model": {
+        "size": 251707,
+        "sha256": "473bbc157cb4eade2059b30a3c877a1c29bd50cadbfbed869ae36eeade7fee07"
+      }
+    }
+  },
+  "fireredasr2s_repo": {
+    "repo": "FireRedTeam/FireRedASR2S",
+    "revision": "4e7d9aaf4482a47cec1724807026b9b151926eb5",
+    "files": {
+      "LICENSE": {
+        "size": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "README.md": {
+        "size": 24262,
+        "sha256": "e2a14d5ece6348996ae3e2107bfea92f05c2ba4d32c736996741b39eb478a86d"
+      },
+      "fireredasr2s/__init__.py": {
+        "size": 951,
+        "sha256": "77e0fe44dc4b5756c5de26f4ae69e0216bb878b312195bfd495804d2c3e1f7cb"
+      },
+      "fireredasr2s/__pycache__/__init__.cpython-313.pyc": {
+        "size": 1206,
+        "sha256": "a4448da45771dcd5c168904af9edcb36d7a1aae9f63b0ee506ed50f6a95d601b"
+      },
+      "fireredasr2s/__pycache__/fireredasr2system.cpython-313.pyc": {
+        "size": 9802,
+        "sha256": "cfe551d85b04b070f80c1745174e9f3db339bf2c2cbbd9bd95b2cce3f9b9565a"
+      },
+      "fireredasr2s/fireredasr2/__init__.py": {
+        "size": 641,
+        "sha256": "3f10e2e33c83448347074f72cf55b9b9e7cff1ad2c56f859d6f611feb1d6a822"
+      },
+      "fireredasr2s/fireredasr2/__pycache__/__init__.cpython-313.pyc": {
+        "size": 1030,
+        "sha256": "5b871689292a5ab164c7878426877c31ed49120b5cf5937bfb93983af7782a96"
+      },
+      "fireredasr2s/fireredasr2/__pycache__/asr.cpython-313.pyc": {
+        "size": 14302,
+        "sha256": "510558f36501840d2cdda02bc7a1fa325427a154d89467363a86c53676eaa76e"
+      },
+      "fireredasr2s/fireredasr2/asr.py": {
+        "size": 9918,
+        "sha256": "bf567f297360d2afd1e611f2886b1bcaef0f7a640f22a49efd1eb87d9a959c4e"
+      },
+      "fireredasr2s/fireredasr2/data/__pycache__/asr_feat.cpython-313.pyc": {
+        "size": 7636,
+        "sha256": "7afbbd6255a6afb1cfeb71b8c0265b241c0e65d36752d5e0023d40cc442ba864"
+      },
+      "fireredasr2s/fireredasr2/data/__pycache__/token_dict.cpython-313.pyc": {
+        "size": 3806,
+        "sha256": "0afadcc4acf511b2f37ed038efcf4cd6aa6a02b3db4140221a671d867b61190a"
+      },
+      "fireredasr2s/fireredasr2/data/asr_feat.py": {
+        "size": 4295,
+        "sha256": "de58c6fc238ef79a001bfff6b88fc5546526f79e3652c6369aadf8ae7d3cdc3e"
+      },
+      "fireredasr2s/fireredasr2/data/token_dict.py": {
+        "size": 2202,
+        "sha256": "797544df668949a77100c3cd66710c6fe5304c6ed37a184f157f143da21dbba7"
+      },
+      "fireredasr2s/fireredasr2/models/__pycache__/fireredasr_aed.cpython-313.pyc": {
+        "size": 4553,
+        "sha256": "b5fac4f0be4e25f3cca3bac95b451945492d9307412d8158fd8e27b8c0b4a9c9"
+      },
+      "fireredasr2s/fireredasr2/models/__pycache__/fireredasr_llm.cpython-313.pyc": {
+        "size": 12522,
+        "sha256": "0af7a246cc3ba19fd33f76ee44dc630948f400217057fcbb385ca1d006bc30d1"
+      },
+      "fireredasr2s/fireredasr2/models/__pycache__/lstm_lm.cpython-313.pyc": {
+        "size": 4234,
+        "sha256": "34154c94e06649e62a84df9e2e6971f139f959ff7601f48ff2d89c7828bc2410"
+      },
+      "fireredasr2s/fireredasr2/models/__pycache__/param.cpython-313.pyc": {
+        "size": 1318,
+        "sha256": "d2b923be4524037b1bdaccb09182fbda9da45951bd3f647329f3c5c391aeb051"
+      },
+      "fireredasr2s/fireredasr2/models/fireredasr_aed.py": {
+        "size": 2975,
+        "sha256": "ab57b9ec5ff971e191372684d52493895a70099f9e8b2db8cd788782fd051c8c"
+      },
+      "fireredasr2s/fireredasr2/models/fireredasr_llm.py": {
+        "size": 12861,
+        "sha256": "0e9cd864233332c69b071b589909a222a40dce147b2262eaa23f164bff13d6cb"
+      },
+      "fireredasr2s/fireredasr2/models/lstm_lm.py": {
+        "size": 2774,
+        "sha256": "d0ca0d126d74d8e4455c15786112edbf54fe3df5d73bf70bd7cb7e8c6add8a2b"
+      },
+      "fireredasr2s/fireredasr2/models/module/__pycache__/adapter.cpython-313.pyc": {
+        "size": 1956,
+        "sha256": "04c2ef75c61d0bb678fd19b352455a7c399584e9ea486e8b4083369491635157"
+      },
+      "fireredasr2s/fireredasr2/models/module/__pycache__/conformer_encoder.cpython-313.pyc": {
+        "size": 21773,
+        "sha256": "50551eb54a107a267be57012fd431ab008459a4563619c201a79bc9271e5ef00"
+      },
+      "fireredasr2s/fireredasr2/models/module/__pycache__/ctc.cpython-313.pyc": {
+        "size": 6716,
+        "sha256": "cff3bc203a751f127c1996cf46f5b998a4f89cf2a11c9209cbe69f52ffb8eb79"
+      },
+      "fireredasr2s/fireredasr2/models/module/__pycache__/transformer_decoder.cpython-313.pyc": {
+        "size": 20901,
+        "sha256": "06fc6119c856f90a21c64d3d8aacac4f90a460e20a376abd2412e2afa15076f4"
+      },
+      "fireredasr2s/fireredasr2/models/module/adapter.py": {
+        "size": 941,
+        "sha256": "4cb04f3fff4167575ed4de7aa6ac57cacfc7a7ea1276daf3323500154ee6dc9b"
+      },
+      "fireredasr2s/fireredasr2/models/module/conformer_encoder.py": {
+        "size": 12080,
+        "sha256": "4a7a7040d61e7986b2dffaf8ec478f40eaedbc7b135e242c40eb9a4823f9d505"
+      },
+      "fireredasr2s/fireredasr2/models/module/ctc.py": {
+        "size": 4659,
+        "sha256": "f1ec54ec3383b5c02cbe1b8185a08077a8df7262c61243fd37bc1acd7bc7c672"
+      },
+      "fireredasr2s/fireredasr2/models/module/transformer_decoder.py": {
+        "size": 12673,
+        "sha256": "b362017d1941bbb49e5bbbc78c697a3b1732aea9d7aa82ddc5606b6f2c02092d"
+      },
+      "fireredasr2s/fireredasr2/models/param.py": {
+        "size": 499,
+        "sha256": "cdc79e4d4906ea16016c823298ce0c0fffe888d96fbe8c1987cd3c61457d2629"
+      },
+      "fireredasr2s/fireredasr2/speech2text.py": {
+        "size": 3788,
+        "sha256": "e1884351010033cbb0210bc4151b914ae054743209b6dcff2be0b73975e9e595"
+      },
+      "fireredasr2s/fireredasr2/tokenizer/__pycache__/aed_tokenizer.cpython-313.pyc": {
+        "size": 5028,
+        "sha256": "831287a52649a7745706bf47f79c1b248d56c364ed07405fab0c2bafd65db432"
+      },
+      "fireredasr2s/fireredasr2/tokenizer/__pycache__/llm_tokenizer.cpython-313.pyc": {
+        "size": 5282,
+        "sha256": "b679f47a4fed35d9d0e6fc81af8eafe807b91dc2833477615f2eb997db537713"
+      },
+      "fireredasr2s/fireredasr2/tokenizer/aed_tokenizer.py": {
+        "size": 3399,
+        "sha256": "7109c523ffb9846b76185a249762143219a06f84673386cb8c2322e9e82c9e95"
+      },
+      "fireredasr2s/fireredasr2/tokenizer/llm_tokenizer.py": {
+        "size": 4103,
+        "sha256": "15ad5b286b0f21eb7b0d8cbb162fe8dc4f4abec9d2fac9443f4d8c93ea29da39"
+      },
+      "fireredasr2s/fireredasr2/utils/io.py": {
+        "size": 1997,
+        "sha256": "7a5d4c7a8d6bf40a1d665a4cfd8335a65ca80d4dcc133fd8050ee5a3e502ede4"
+      },
+      "fireredasr2s/fireredasr2/utils/wer.py": {
+        "size": 9879,
+        "sha256": "28d65fe586907d115a2c4a716ea1e80e2a3d065f5f7d60e12ce76b48049b7fbb"
+      },
+      "fireredasr2s/fireredasr2s-cli": {
+        "size": 10274,
+        "sha256": "374bdaf897adde62d53d57e012781d2bc04d3dcffde6bd4abda979679e9ce563"
+      },
+      "fireredasr2s/fireredasr2s_cli.py": {
+        "size": 10274,
+        "sha256": "374bdaf897adde62d53d57e012781d2bc04d3dcffde6bd4abda979679e9ce563"
+      },
+      "fireredasr2s/fireredasr2system.py": {
+        "size": 9029,
+        "sha256": "8bfada7cfc7ff424c73484a94150bc6fa5030a05b7146db983cb7ac374ad1782"
+      },
+      "fireredasr2s/fireredlid/README.md": {
+        "size": 4253,
+        "sha256": "dc0eff5da097e2f05b85e932d495914ab63e67b84978df8e3ec97fc7ded746f7"
+      },
+      "fireredasr2s/fireredlid/__init__.py": {
+        "size": 473,
+        "sha256": "4a86be20fbea763a988215fa0d6f2f0cc6b9d42d5b38275a4b9b08cc93d681c9"
+      },
+      "fireredasr2s/fireredlid/__pycache__/__init__.cpython-313.pyc": {
+        "size": 781,
+        "sha256": "976fa0360613f8f12e0e59efd0da17490b0a237df189aaec38383cbc30ef84d2"
+      },
+      "fireredasr2s/fireredlid/__pycache__/lid.cpython-313.pyc": {
+        "size": 6150,
+        "sha256": "09d68f4168647ac48b592458a4a1e15068b7c37d1669122b1864cc8ef6b2fb9a"
+      },
+      "fireredasr2s/fireredlid/data/__pycache__/feat.cpython-313.pyc": {
+        "size": 7619,
+        "sha256": "2cebd1fb41d2ba57d289a59ccfde72b1660edd585c740b3914999a6b23f47cdc"
+      },
+      "fireredasr2s/fireredlid/data/__pycache__/token_dict.cpython-313.pyc": {
+        "size": 3805,
+        "sha256": "8fe3b067d06a05d709b78fd2e59c21266462c4da736cb1aa4576912135f96224"
+      },
+      "fireredasr2s/fireredlid/data/feat.py": {
+        "size": 4301,
+        "sha256": "a2753c33c43f2a095ea51a82f0d7a2a57212cf2a77d01bc16f704e6754f3164f"
+      },
+      "fireredasr2s/fireredlid/data/token_dict.py": {
+        "size": 2211,
+        "sha256": "8b58afea015bd60f8d958be602871e2be24b1aa4b341178b19d2799e82c7db51"
+      },
+      "fireredasr2s/fireredlid/lid.py": {
+        "size": 3721,
+        "sha256": "959501f2487792cae5266eea574b0c3be65de737e87159f2150d463dec7e2440"
+      },
+      "fireredasr2s/fireredlid/models/__pycache__/fireredlid_aed.cpython-313.pyc": {
+        "size": 2473,
+        "sha256": "f2948901b63ffca1f82d8949dbb6c8e13117f4d6ad650c08e85f770929076b8a"
+      },
+      "fireredasr2s/fireredlid/models/__pycache__/param.cpython-313.pyc": {
+        "size": 1317,
+        "sha256": "3f263c6ac0ae2b6d5bd8017acbb5d00958d0180543e1bb0b30e4c2bff5d665a2"
+      },
+      "fireredasr2s/fireredlid/models/fireredlid_aed.py": {
+        "size": 1361,
+        "sha256": "8b2744d7932c19ddfe1df561b8b855a5cbc296d9bacfa086b38238574f530030"
+      },
+      "fireredasr2s/fireredlid/models/module/__pycache__/conformer_encoder.cpython-313.pyc": {
+        "size": 21772,
+        "sha256": "de4eec6fab0042b026c57dada4146bc00883c9e2c2be3a95ac667d421466b6e3"
+      },
+      "fireredasr2s/fireredlid/models/module/__pycache__/transformer_decoder.cpython-313.pyc": {
+        "size": 20249,
+        "sha256": "a39a18aff9302866e71487c0fb056c7ad4864eb7638f4c19356a7e9f186aeb03"
+      },
+      "fireredasr2s/fireredlid/models/module/conformer_encoder.py": {
+        "size": 12089,
+        "sha256": "d741910f080c7011f3ff2333fb6193d5b3822017e65cb7d1d5386db4d01aeba0"
+      },
+      "fireredasr2s/fireredlid/models/module/transformer_decoder.py": {
+        "size": 11978,
+        "sha256": "abaa7b9693427e4bc4644806dad4973e624a2e76164d23469ffa94f2f8a60265"
+      },
+      "fireredasr2s/fireredlid/models/param.py": {
+        "size": 508,
+        "sha256": "8589dcada1cef58af3af2628499d0ec26e5470cdcc0130f642a35e8a28dffdf4"
+      },
+      "fireredasr2s/fireredlid/speech2lang.py": {
+        "size": 2190,
+        "sha256": "d2690818229743de6cc9ce0d4d546c582edc9c087cf9d8b3ea2e62fbcdf5e54e"
+      },
+      "fireredasr2s/fireredlid/tokenizer/__pycache__/lid_tokenizer.cpython-313.pyc": {
+        "size": 1161,
+        "sha256": "9457e696d678ff88acf57dc6a416bf5901e02ebf47d6e61f70470b0a3be062ae"
+      },
+      "fireredasr2s/fireredlid/tokenizer/lid_tokenizer.py": {
+        "size": 483,
+        "sha256": "54d58c0fc086ca4cf26459eec9b537c5e478d31a59b27432fed89f6a3978b53a"
+      },
+      "fireredasr2s/fireredlid/utils/io.py": {
+        "size": 1374,
+        "sha256": "bd01d8b4f5c64eb0610ff5ab699896f7d7246ef366ce0e2c3457125570c3d52c"
+      },
+      "fireredasr2s/fireredpunc/__init__.py": {
+        "size": 656,
+        "sha256": "60445224230dc169d000239804f679eee96e21c86ba6c4af7facba5a6db8ba85"
+      },
+      "fireredasr2s/fireredpunc/__pycache__/__init__.cpython-313.pyc": {
+        "size": 1032,
+        "sha256": "33276bf43f498e68cd3423f21dd5e40be30bf300c8594257426a36dacda37fdd"
+      },
+      "fireredasr2s/fireredpunc/__pycache__/punc.cpython-313.pyc": {
+        "size": 19110,
+        "sha256": "af005a9e5ea710edc19f543b5ccc37d857ef3c444c3afc928ccd3a06762511da"
+      },
+      "fireredasr2s/fireredpunc/add_punc.py": {
+        "size": 3148,
+        "sha256": "a2cb530bfdee6412ce3ebad1456c1e9ae65ba20c539cc519d252df19ffd080e7"
+      },
+      "fireredasr2s/fireredpunc/data/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fireredasr2s/fireredpunc/data/__pycache__/__init__.cpython-313.pyc": {
+        "size": 172,
+        "sha256": "1ee58840503567d670affa07aa41093fa89475b8f96611113372234b0d63fac3"
+      },
+      "fireredasr2s/fireredpunc/data/__pycache__/hf_bert_tokenizer.cpython-313.pyc": {
+        "size": 5685,
+        "sha256": "f0ad17a5b055bde03d1115b4d84648dbe6213bc3313ba960d6c48c9740adee79"
+      },
+      "fireredasr2s/fireredpunc/data/__pycache__/token_dict.cpython-313.pyc": {
+        "size": 3806,
+        "sha256": "d5db96cf2e248de740d5c26b3a0e611b454c039373136214c7d0ecc49cba8a59"
+      },
+      "fireredasr2s/fireredpunc/data/hf_bert_tokenizer.py": {
+        "size": 5910,
+        "sha256": "69967e98cdb278acfbb90e3e154604ff8c58a3fa33d0beb251010d0f83b41168"
+      },
+      "fireredasr2s/fireredpunc/data/token_dict.py": {
+        "size": 2215,
+        "sha256": "67e3684096bc59f0cf86ed7c27b4c6ad8bb6bb6b20edf28b250daac63b64c7a2"
+      },
+      "fireredasr2s/fireredpunc/models/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fireredasr2s/fireredpunc/models/__pycache__/__init__.cpython-313.pyc": {
+        "size": 174,
+        "sha256": "05c23ee2bd79f16724d5d85fc66390d4b665cae7e64caf7dcb8be77aeb3b47e4"
+      },
+      "fireredasr2s/fireredpunc/models/__pycache__/fireredpunc_bert.cpython-313.pyc": {
+        "size": 4837,
+        "sha256": "bccacfefe6fc92e99a4d059e5a9e8c0806a230a3531f0c33c95cc6c87ba3c69d"
+      },
+      "fireredasr2s/fireredpunc/models/__pycache__/param.cpython-313.pyc": {
+        "size": 1318,
+        "sha256": "91aa8069b19db66d5f160dfb6079b1076c2a184ab2cce8bb2c12136cd57dfec7"
+      },
+      "fireredasr2s/fireredpunc/models/fireredpunc_bert.py": {
+        "size": 2744,
+        "sha256": "95b48ec28580439d147dafc59018333f71eeb91b5ae19c2c1496f9599f25358e"
+      },
+      "fireredasr2s/fireredpunc/models/param.py": {
+        "size": 512,
+        "sha256": "d68d2f35013c358ec27c0d2465a4cf287a75c42841348abe70a8f6e48e56867f"
+      },
+      "fireredasr2s/fireredpunc/punc.py": {
+        "size": 15617,
+        "sha256": "9754b8654ed720e9852c06cbda807b64203a3d4022ce80982d88453d319c2aba"
+      },
+      "fireredasr2s/fireredvad/__init__.py": {
+        "size": 1792,
+        "sha256": "610259ec84d1b31478a4d4bc86bb84a83199ede11568471e3672aea572e0d8c1"
+      },
+      "fireredasr2s/fireredvad/__pycache__/__init__.cpython-313.pyc": {
+        "size": 2249,
+        "sha256": "afad4199308a4393ffe7058428d72125348b196956d0bd684eecba850fdab51a"
+      },
+      "fireredasr2s/fireredvad/__pycache__/aed.cpython-313.pyc": {
+        "size": 5958,
+        "sha256": "8d7383387d1e313c186c50d5bf3581f6d8ca3ef7d9cffb25114d3e4b44e3e130"
+      },
+      "fireredasr2s/fireredvad/__pycache__/stream_vad.cpython-313.pyc": {
+        "size": 10736,
+        "sha256": "34282266d18c133fefac1e2782f04f0846a4ca308cb337d03c20ab36ce8ce9a5"
+      },
+      "fireredasr2s/fireredvad/__pycache__/vad.cpython-313.pyc": {
+        "size": 5059,
+        "sha256": "48d36506b28a9b67ec82c066b29495d4c916da11f3663eb488b77c3fbcfa1100"
+      },
+      "fireredasr2s/fireredvad/aed.py": {
+        "size": 3873,
+        "sha256": "50ef6adc9be1c3a777a691213821cfa3d7ae0a0f437c29b4931963124dbbb261"
+      },
+      "fireredasr2s/fireredvad/bin/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fireredasr2s/fireredvad/bin/aed.py": {
+        "size": 3506,
+        "sha256": "b76f63febef8189bee0581ffd307a77316be9d71aa850bd8ed42e20bf17d15d9"
+      },
+      "fireredasr2s/fireredvad/bin/fireredvad_cli.py": {
+        "size": 1602,
+        "sha256": "9f99f16aa5dc792f4b0db4d81ac3cb2a384fa7472ca85ae6c5b2225531d1d2cf"
+      },
+      "fireredasr2s/fireredvad/bin/stream_vad.py": {
+        "size": 6471,
+        "sha256": "109103c4e71a06e501e5b379456a9b0dc7cf28c1d177f25d974be098805b2ef4"
+      },
+      "fireredasr2s/fireredvad/bin/vad.py": {
+        "size": 3243,
+        "sha256": "2798ea9d5f2b440d2c7991e31e3c3107b125704e4bb59cecdd78e1156e353d59"
+      },
+      "fireredasr2s/fireredvad/core/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/__init__.cpython-313.pyc": {
+        "size": 171,
+        "sha256": "5770b45e3746a359ee8c8c86744a61845b831158c256b6bbf9e73a2c532d6714"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/audio_feat.cpython-313.pyc": {
+        "size": 6184,
+        "sha256": "7f0233193e38738378f6063aecac52a2fc6f39de703c70e20f8d4d2d778bc41b"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/constants.cpython-313.pyc": {
+        "size": 532,
+        "sha256": "f68afa7f0c6a69c6aee96b2e9287b2e2451fab94c1bd70795d41b0db476e1db7"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/detect_model.cpython-313.pyc": {
+        "size": 11707,
+        "sha256": "6932951ccaa108adead4ecdc5376b48b52ab3db998cccbe3a4e5e619ec441e93"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/stream_vad_postprocessor.cpython-313.pyc": {
+        "size": 7286,
+        "sha256": "c21d175c09cf16ce380805e893839772f69b172b1a9158da997d3c47027b95a3"
+      },
+      "fireredasr2s/fireredvad/core/__pycache__/vad_postprocessor.cpython-313.pyc": {
+        "size": 11633,
+        "sha256": "4da46c5c3fe15ac51759232a3e6088c21f869f3736d46ec56c08cfd283d94c8a"
+      },
+      "fireredasr2s/fireredvad/core/audio_feat.py": {
+        "size": 3380,
+        "sha256": "b7d81442183278b4301e09b5a60de2618b27c9b45453f31cfe9b8aa0d5b991f5"
+      },
+      "fireredasr2s/fireredvad/core/constants.py": {
+        "size": 341,
+        "sha256": "974b082992ee11beab0cdda19d48de71126df0fc89fc15e2ab59f6ea6146eb5f"
+      },
+      "fireredasr2s/fireredvad/core/detect_model.py": {
+        "size": 9078,
+        "sha256": "eef76e4a2aee54f972e8134ab00b38517d440384ef8b3f4df8edb80a5e2922f7"
+      },
+      "fireredasr2s/fireredvad/core/stream_vad_postprocessor.py": {
+        "size": 5837,
+        "sha256": "0f99eee817aef59b5b041e001ddbb8335e071ba53b2514b8468306d65b2f4095"
+      },
+      "fireredasr2s/fireredvad/core/vad_postprocessor.py": {
+        "size": 9730,
+        "sha256": "64036a7f59a2209b8e14ee9274a5ec7d022a532f6753fe02a76d0610db643063"
+      },
+      "fireredasr2s/fireredvad/stream_vad.py": {
+        "size": 6966,
+        "sha256": "61c06425dbdc5b87a187831bc3ef0578037bf77705a140c79e8bbdc7f1ccaeda"
+      },
+      "fireredasr2s/fireredvad/utils/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fireredasr2s/fireredvad/utils/io.py": {
+        "size": 3971,
+        "sha256": "884122d3f0d4aa5ea5d793a108d922c3f9f8a8d1265ad6eafba3cf7488c2aaa6"
+      },
+      "fireredasr2s/fireredvad/vad.py": {
+        "size": 3282,
+        "sha256": "6ba5d0b7d11f30693209e0f0881ff66e93ac0ef4b613d64a06a7c725aa1a095e"
+      }
+    }
+  },
+  "qwen3_asr_1_7b": {
+    "kaggle_model_slug": "qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1",
+    "hf_repo": "Qwen/Qwen3-ASR-1.7B",
+    "hf_revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+    "mode": "kaggle_model_source",
+    "mount_path": "/kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1",
+    "files": {
+      ".gitattributes": {
+        "size": 1519,
+        "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+      },
+      "README.md": {
+        "size": 31,
+        "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+      },
+      "chat_template.json": {
+        "size": 1161,
+        "sha256": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff"
+      },
+      "config.json": {
+        "size": 6194,
+        "sha256": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f"
+      },
+      "generation_config.json": {
+        "size": 142,
+        "sha256": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c"
+      },
+      "merges.txt": {
+        "size": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      },
+      "model-00001-of-00002.safetensors": {
+        "size": 4220320824,
+        "sha256": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6"
+      },
+      "model-00002-of-00002.safetensors": {
+        "size": 478200688,
+        "sha256": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+      },
+      "model.safetensors.index.json": {
+        "size": 64821,
+        "sha256": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60"
+      },
+      "preprocessor_config.json": {
+        "size": 330,
+        "sha256": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d"
+      },
+      "tokenizer_config.json": {
+        "size": 12487,
+        "sha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c"
+      },
+      "vocab.json": {
+        "size": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    }
+  }
+}

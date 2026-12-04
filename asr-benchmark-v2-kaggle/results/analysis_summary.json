@@ -1,0 +1,17 @@
+{
+  "total_samples": 996,
+  "gt35_count": 56,
+  "g1_vs_a_gt35_wtl": {
+    "improved": 27,
+    "tied": 18,
+    "degraded": 11,
+    "net_edits": -22
+  },
+  "firered_vs_a_gt35_wtl": {
+    "improved": 29,
+    "tied": 9,
+    "degraded": 18,
+    "net_edits": 36
+  },
+  "semantic_cases_total": 136
+}

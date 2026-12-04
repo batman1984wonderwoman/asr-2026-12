@@ -1,0 +1,15 @@
+{
+  "id": "hitwanghaofan/asr-build-benchmark-v2",
+  "title": "asr-build-benchmark-v2",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "language": "python",
+  "kernel_type": "script",
+  "code_file": "run_job.py"
+}

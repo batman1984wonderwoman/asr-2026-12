@@ -1,0 +1,133 @@
+[{"stream_name":"stdout","time":7.052866386,"data":"GPU: Tesla T4 | torch=2.11.0+cu130 | cuda=13.0\n"}
+,{"stream_name":"stdout","time":8.578072978,"data":"Mounted bench_dir=/kaggle/input/notebooks/hitwanghaofan/asr-build-benchmark-v2\n"}
+,{"stream_name":"stdout","time":8.578105062,"data":"Mounted prep_dir=/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models\n"}
+,{"stream_name":"stdout","time":8.578109507,"data":"Mounted qwen_dir=/kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1\n"}
+,{"stream_name":"stdout","time":30.260185562,"data":"Gate 1 PASSED (offline wheels): {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":54.764717012,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":54.764752498,"data":"I0000 00:00:1796353033.899233       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":61.462018258,"data":"/usr/local/lib/python3.13/dist-packages/zhconv/zhconv.py:33: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":61.462050089,"data":"  from pkg_resources import resource_stream\n"}
+,{"stream_name":"stdout","time":147.338144562,"data":"Gate 2 PASSED (verified 996/996 WAV file+PCM16 SHA-256 hashes)\n"}
+,{"stream_name":"stdout","time":172.156486491,"data":"Smoke samples selected: 20\n"}
+,{"stream_name":"stderr","time":243.697052947,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [01:05\u003c01:05, 65.96s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [01:11\u003c00:00, 30.22s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [01:11\u003c00:00, 35.58s/it]\n"}
+,{"stream_name":"stderr","time":243.707360731,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":382.237060418,"data":"Gates 6 \u0026 7 PASSED | Qwen Peak VRAM alloc=4.2237GB, reserved=4.4785GB\n"}
+,{"stream_name":"stdout","time":515.286597682,"data":"Gate 4 PASSED (FireRed int16 in-memory vs WAV path 100% identical)\n"}
+,{"stream_name":"stdout","time":735.240556342,"data":"Gate 5 PASSED | FireRed Peak VRAM alloc=9.4605GB, reserved=10.3145GB\n"}
+,{"stream_name":"stdout","time":735.499973905,"data":"\n"}
+,{"stream_name":"stdout","time":735.499998201,"data":"=== ALL 9 SMOKE GATES PASSED ===\n"}
+,{"stream_name":"stdout","time":735.500003141,"data":"{\n"}
+,{"stream_name":"stdout","time":735.50000708,"data":"  \"gpu_name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":735.500011808,"data":"  \"wheel_report\": {\n"}
+,{"stream_name":"stdout","time":735.500015912,"data":"    \"installed_wheel_count\": 25,\n"}
+,{"stream_name":"stdout","time":735.500020031,"data":"    \"torch_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":735.500024196,"data":"    \"torchaudio_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":735.500028467,"data":"    \"cuda_version\": \"13.0\"\n"}
+,{"stream_name":"stdout","time":735.500032769,"data":"  },\n"}
+,{"stream_name":"stdout","time":735.500037185,"data":"  \"verified_audio_count\": 996,\n"}
+,{"stream_name":"stdout","time":735.50004145,"data":"  \"smoke_count\": 20,\n"}
+,{"stream_name":"stdout","time":735.50004564,"data":"  \"vram\": {\n"}
+,{"stream_name":"stdout","time":735.500063803,"data":"    \"qwen_peak_alloc_gb\": 4.2237,\n"}
+,{"stream_name":"stdout","time":735.50006727,"data":"    \"qwen_peak_reserved_gb\": 4.4785,\n"}
+,{"stream_name":"stdout","time":735.500070536,"data":"    \"firered_peak_alloc_gb\": 9.4605,\n"}
+,{"stream_name":"stdout","time":735.500073994,"data":"    \"firered_peak_reserved_gb\": 10.3145\n"}
+,{"stream_name":"stdout","time":735.500077263,"data":"  },\n"}
+,{"stream_name":"stdout","time":735.500080212,"data":"  \"firered_anomalies\": {\n"}
+,{"stream_name":"stdout","time":735.500083296,"data":"    \"missing_output\": 0,\n"}
+,{"stream_name":"stdout","time":735.500086373,"data":"    \"empty_output\": 0,\n"}
+,{"stream_name":"stdout","time":735.500089541,"data":"    \"truncation\": 0,\n"}
+,{"stream_name":"stdout","time":735.500092908,"data":"    \"exception\": 0\n"}
+,{"stream_name":"stdout","time":735.500096158,"data":"  },\n"}
+,{"stream_name":"stdout","time":735.500099396,"data":"  \"summary_by_scheme\": {\n"}
+,{"stream_name":"stdout","time":735.500102453,"data":"    \"qwen_native\": {\n"}
+,{"stream_name":"stdout","time":735.500105754,"data":"      \"count\": 20,\n"}
+,{"stream_name":"stdout","time":735.500109171,"data":"      \"strict_cer_pct\": 2.0937,\n"}
+,{"stream_name":"stdout","time":735.500112727,"data":"      \"normnum_cer_v2_pct\": 1.9048,\n"}
+,{"stream_name":"stdout","time":735.500115936,"data":"      \"finch_bcer\": {\n"}
+,{"stream_name":"stdout","time":735.500119165,"data":"        \"n_samples\": 10,\n"}
+,{"stream_name":"stdout","time":735.500122513,"data":"        \"entity_sample_count\": 7,\n"}
+,{"stream_name":"stdout","time":735.500126128,"data":"        \"total_entity_mentions\": 11,\n"}
+,{"stream_name":"stdout","time":735.500129598,"data":"        \"giga_cer_pct\": 0.4464,\n"}
+,{"stream_name":"stdout","time":735.500132841,"data":"        \"u_cer_pct\": 0.4598,\n"}
+,{"stream_name":"stdout","time":735.500136184,"data":"        \"b_cer_pct\": 0.0,\n"}
+,{"stream_name":"stdout","time":735.500139766,"data":"        \"hotword_recall_pct\": 100.0,\n"}
+,{"stream_name":"stdout","time":735.500142934,"data":"        \"b_ref_chars\": 39,\n"}
+,{"stream_name":"stdout","time":735.500146171,"data":"        \"b_edits\": 0,\n"}
+,{"stream_name":"stdout","time":735.500149296,"data":"        \"b_sub\": 0,\n"}
+,{"stream_name":"stdout","time":735.500152292,"data":"        \"b_del\": 0,\n"}
+,{"stream_name":"stdout","time":735.50015546,"data":"        \"b_ins\": 0,\n"}
+,{"stream_name":"stdout","time":735.500158686,"data":"        \"u_ref_chars\": 1305,\n"}
+,{"stream_name":"stdout","time":735.500162081,"data":"        \"u_edits\": 6,\n"}
+,{"stream_name":"stdout","time":735.500165311,"data":"        \"hotword\": {\n"}
+,{"stream_name":"stdout","time":735.50016851,"data":"          \"tp\": 39,\n"}
+,{"stream_name":"stdout","time":735.500171807,"data":"          \"tn\": 7,\n"}
+,{"stream_name":"stdout","time":735.500175011,"data":"          \"fp\": 0,\n"}
+,{"stream_name":"stdout","time":735.500178152,"data":"          \"fn\": 0\n"}
+,{"stream_name":"stdout","time":735.500181343,"data":"        }\n"}
+,{"stream_name":"stdout","time":735.500184392,"data":"      }\n"}
+,{"stream_name":"stdout","time":735.500187451,"data":"    },\n"}
+,{"stream_name":"stdout","time":735.500190639,"data":"    \"qwen_g1\": {\n"}
+,{"stream_name":"stdout","time":735.50019381,"data":"      \"count\": 20,\n"}
+,{"stream_name":"stdout","time":735.500197013,"data":"      \"strict_cer_pct\": 2.0937,\n"}
+,{"stream_name":"stdout","time":735.500200217,"data":"      \"normnum_cer_v2_pct\": 1.9048,\n"}
+,{"stream_name":"stdout","time":735.500206959,"data":"      \"finch_bcer\": {\n"}
+,{"stream_name":"stdout","time":735.50021053,"data":"        \"n_samples\": 10,\n"}
+,{"stream_name":"stdout","time":735.500213821,"data":"        \"entity_sample_count\": 7,\n"}
+,{"stream_name":"stdout","time":735.500217242,"data":"        \"total_entity_mentions\": 11,\n"}
+,{"stream_name":"stdout","time":735.500220612,"data":"        \"giga_cer_pct\": 0.5208,\n"}
+,{"stream_name":"stdout","time":735.500223894,"data":"        \"u_cer_pct\": 0.5364,\n"}
+,{"stream_name":"stdout","time":735.500227029,"data":"        \"b_cer_pct\": 0.0,\n"}
+,{"stream_name":"stdout","time":735.500230316,"data":"        \"hotword_recall_pct\": 100.0,\n"}
+,{"stream_name":"stdout","time":735.50023365,"data":"        \"b_ref_chars\": 39,\n"}
+,{"stream_name":"stdout","time":735.500236892,"data":"        \"b_edits\": 0,\n"}
+,{"stream_name":"stdout","time":735.500240105,"data":"        \"b_sub\": 0,\n"}
+,{"stream_name":"stdout","time":735.500243433,"data":"        \"b_del\": 0,\n"}
+,{"stream_name":"stdout","time":735.50024665,"data":"        \"b_ins\": 0,\n"}
+,{"stream_name":"stdout","time":735.500249789,"data":"        \"u_ref_chars\": 1305,\n"}
+,{"stream_name":"stdout","time":735.500253093,"data":"        \"u_edits\": 7,\n"}
+,{"stream_name":"stdout","time":735.500256218,"data":"        \"hotword\": {\n"}
+,{"stream_name":"stdout","time":735.50025938,"data":"          \"tp\": 39,\n"}
+,{"stream_name":"stdout","time":735.500262599,"data":"          \"tn\": 7,\n"}
+,{"stream_name":"stdout","time":735.500265923,"data":"          \"fp\": 0,\n"}
+,{"stream_name":"stdout","time":735.500269339,"data":"          \"fn\": 0\n"}
+,{"stream_name":"stdout","time":735.500272407,"data":"        }\n"}
+,{"stream_name":"stdout","time":735.500275484,"data":"      }\n"}
+,{"stream_name":"stdout","time":735.500278474,"data":"    },\n"}
+,{"stream_name":"stdout","time":735.50028153,"data":"    \"firered_aed\": {\n"}
+,{"stream_name":"stdout","time":735.500284769,"data":"      \"count\": 20,\n"}
+,{"stream_name":"stdout","time":735.500287941,"data":"      \"strict_cer_pct\": 1.994,\n"}
+,{"stream_name":"stdout","time":735.5002914,"data":"      \"normnum_cer_v2_pct\": 2.1554,\n"}
+,{"stream_name":"stdout","time":735.500294671,"data":"      \"finch_bcer\": {\n"}
+,{"stream_name":"stdout","time":735.500297861,"data":"        \"n_samples\": 10,\n"}
+,{"stream_name":"stdout","time":735.500301104,"data":"        \"entity_sample_count\": 7,\n"}
+,{"stream_name":"stdout","time":735.500306094,"data":"        \"total_entity_mentions\": 11,\n"}
+,{"stream_name":"stdout","time":735.500309407,"data":"        \"giga_cer_pct\": 1.1161,\n"}
+,{"stream_name":"stdout","time":735.500312589,"data":"        \"u_cer_pct\": 0.9962,\n"}
+,{"stream_name":"stdout","time":735.500315988,"data":"        \"b_cer_pct\": 5.1282,\n"}
+,{"stream_name":"stdout","time":735.50031972,"data":"        \"hotword_recall_pct\": 94.8718,\n"}
+,{"stream_name":"stdout","time":735.50032307,"data":"        \"b_ref_chars\": 39,\n"}
+,{"stream_name":"stdout","time":735.500326313,"data":"        \"b_edits\": 2,\n"}
+,{"stream_name":"stdout","time":735.500329407,"data":"        \"b_sub\": 2,\n"}
+,{"stream_name":"stdout","time":735.500332687,"data":"        \"b_del\": 0,\n"}
+,{"stream_name":"stdout","time":735.500335868,"data":"        \"b_ins\": 0,\n"}
+,{"stream_name":"stdout","time":735.500338952,"data":"        \"u_ref_chars\": 1305,\n"}
+,{"stream_name":"stdout","time":735.500342198,"data":"        \"u_edits\": 13,\n"}
+,{"stream_name":"stdout","time":735.500348124,"data":"        \"hotword\": {\n"}
+,{"stream_name":"stdout","time":735.500351433,"data":"          \"tp\": 37,\n"}
+,{"stream_name":"stdout","time":735.500354801,"data":"          \"tn\": 7,\n"}
+,{"stream_name":"stdout","time":735.500358264,"data":"          \"fp\": 0,\n"}
+,{"stream_name":"stdout","time":735.500361356,"data":"          \"fn\": 2\n"}
+,{"stream_name":"stdout","time":735.500364576,"data":"        }\n"}
+,{"stream_name":"stdout","time":735.500367751,"data":"      }\n"}
+,{"stream_name":"stdout","time":735.500370734,"data":"    }\n"}
+,{"stream_name":"stdout","time":735.500373846,"data":"  },\n"}
+,{"stream_name":"stdout","time":735.500377082,"data":"  \"gates_passed\": true\n"}
+,{"stream_name":"stdout","time":735.50038041,"data":"}\n"}
+,{"stream_name":"stdout","time":735.500383457,"data":"ASR_SMOKE_V2_DONE\n"}
+,{"stream_name":"stderr","time":742.897322208,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":742.897354832,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":743.09340207,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":743.093426659,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":743.858585593,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":744.33763739,"data":"[NbConvertApp] Writing 361279 bytes to __results__.html\n"}
+]

@@ -1,0 +1,10 @@
+{
+  "n": 996,
+  "strict_edits": 1784,
+  "modeled_mean_s": 2.0870082493193323,
+  "modeled_p95_s": 7.109532498998614,
+  "modeled_rtf": 0.20164073495928977,
+  "total_llm_calls": 78,
+  "rerank_calls": 22,
+  "total_modeled_cost_usd": 0.0088568
+}

@@ -1,0 +1,13 @@
+{
+  "version": "fixed_rate_medium",
+  "activation": "15 < input_duration_s <= 35",
+  "resample_poly_up": 25,
+  "resample_poly_down": 23,
+  "asr_rate_hz": 16000,
+  "qwen_generation": "frozen native, Chinese, greedy, max_new_tokens=768",
+  "independent_manifest_sha256": "88f63cb812d13ae9b1da52642b4a89ef9a26b85f9754f340bfc6a4f5668ad8bf",
+  "independent_count": 24,
+  "v2_activation_count": 43,
+  "outside_activation": "exact frozen G1",
+  "model_selection_data": "observed v2 only; frozen before decoding new corpus"
+}

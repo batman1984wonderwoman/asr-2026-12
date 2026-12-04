@@ -1,0 +1,163 @@
+{
+  "frozen_at": "2026-12-04T12:10:00+09:00",
+  "account": "hitwanghaofan",
+  "frozen_resources": {
+    "benchmark_v2": {
+      "kernel_id": "hitwanghaofan/asr-build-benchmark-v2",
+      "version": 2,
+      "frozen": true,
+      "is_private": true,
+      "mount_path": "/kaggle/input/notebooks/hitwanghaofan/asr-build-benchmark-v2",
+      "total_samples": 996,
+      "total_duration_s": 10308.73,
+      "manifest_sha256": "49ac8ca61240dd9ce1de3e8135cf6217dffe4bf0d249013f106fda80c7d748ea",
+      "upstream_commits": {
+        "speechio_test": "bdba6aa3daeddb2996eaa31c44bbdf633a07a31f",
+        "musan": "76f9882cfa4475efe11508ac9aa32722f84ca5b7",
+        "gigaspeechbench_data": "55ce5222f21f314759f5bfe8212eff34cd730aa2",
+        "aishell4": "aada72727856313b19d4a030383c426364931dbf"
+      }
+    },
+    "models_and_wheels": {
+      "kernel_id": "hitwanghaofan/asr-prepare-models",
+      "version": 2,
+      "frozen": true,
+      "is_private": true,
+      "mount_path": "/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models",
+      "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+      "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+      "wheel_count": 25,
+      "wheels": {
+        "accelerate-1.12.0-py3-none-any.whl": "3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11",
+        "av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl": "9c1da7aad0fa6c13b4a5c1e7985be0d13f8526a96284573acaf3d55ead6d3fe8",
+        "cn2an-0.5.24-py3-none-any.whl": "3d57d862a56133070ba6a737b8095bfc94716b41b7684e7a98d2d5b049495db7",
+        "dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "a58f3f4465660c4003bbf1f473ff4e94793a4c96ec446eb59f836c1f8b5f1829",
+        "gradio-6.17.3-py3-none-any.whl": "7e52c65bfbb7bd75ac1c28cb38f93b01e5f6a2ff013224e6213533451bfee517",
+        "gradio_client-2.5.0-py3-none-any.whl": "d43e2179c29076292a76485ad7ed2e6eaa19d14ac58283bd7f5beabfe4ca958c",
+        "huggingface_hub-0.36.2-py3-none-any.whl": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270",
+        "indic_numtowords-1.1.0-py3-none-any.whl": "bf4b7b9e539323d9b00bc868caa2d9369170b8f3ac4d19619bf9c6cdc6f89572",
+        "jiwer-4.0.0-py3-none-any.whl": "7efaf0bd336b095d99ddef9dd67e1ee829d75d58aa2a81d9639870b01d6d95ea",
+        "kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "434f17a14dcd1ee623e07ff5fb8fb1e9bade28c26eca498243460c103e9a0d9e",
+        "kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl": "d488613310771e7f9f749320f26afcdfadf476e08b8821f2b309a046e7ff2c62",
+        "kaldiio-2.18.1-py3-none-any.whl": "397a4cd18977acaae7acabfba6807ee0a6978c620064381a266eac15b3c1a0a0",
+        "nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "4fb475b3b74f19d8a1e5ec7133fcec9fb8f3dbe1292e711e08a6f9857e6f50ae",
+        "pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "0847a763afefb695bc912d7c131e7e0632d4edc1d8698f58ddabec8e46b8b6d3",
+        "proces-0.1.7-py3-none-any.whl": "308325bbc96877263f06e57e5e9c760c4b42cc722887ad60be6b18fc37d68762",
+        "qwen_asr-0.0.6-py3-none-any.whl": "b9c55a38413298f3a990a4475467399daec6e8f4172363053fc42e2166c2dfd3",
+        "qwen_omni_utils-0.0.9-py3-none-any.whl": "f111db07af669c83333411c5177131e18e831fe666d6a55a1af263952ada8939",
+        "rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "9f23fb5bdaabb26ce2bac59b116a62afce2e1e7c699ebdb77e83d20d49cbd99f",
+        "silero_vad-6.3-py3-none-any.whl": "4ac390372ab796e13051684f3f61bb87e2ee49ed947626285f4d55a19e6a3b90",
+        "sox-1.5.0-py3-none-any.whl": "c4b34b1236aa898da3765d544400c24cd099eecc63b77e6f13227b5fe312cf62",
+        "soynlp-0.0.493-py3-none-any.whl": "2aed0ced1f0f74f7bdd0bdc24a979c5cb9ee4a28393642db52a83d174ed65b7a",
+        "tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "369cc9fc8cc10cb24143873a0d95438bb8ee257bb80c71989e3ee290e8d72c67",
+        "transformers-4.57.6-py3-none-any.whl": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550",
+        "whisper_normalizer-0.1.12-py3-none-any.whl": "2cd7276d2599c05147a50cf86d240e6cd27623f5ccfe8b20ccea6a518274989a",
+        "zhconv-1.4.3-py2.py3-none-any.whl": "66b627a0aebd4bf1b00ceab1790415e732004f36df965bb1e1c8405e203a237e"
+      },
+      "firered_aed_repo": "FireRedTeam/FireRedASR2-AED",
+      "firered_aed_revision": "2304afed56eacfee6256dee5937ed22ffa0b64ec",
+      "firered_aed_model_sha256": "4677cbd30988d63ed3e777f6a42a1e5260a3865317f6e15e488bef40954f7054",
+      "fireredasr2s_repo": "FireRedTeam/FireRedASR2S",
+      "fireredasr2s_revision": "4e7d9aaf4482a47cec1724807026b9b151926eb5"
+    },
+    "qwen3_asr_1_7b": {
+      "model_source": "qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1",
+      "version": 1,
+      "frozen": true,
+      "mount_path": "/kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1",
+      "hf_repo": "Qwen/Qwen3-ASR-1.7B",
+      "hf_revision": "7278e1e70fe206f11671096ffdd38061171dd6e5"
+    }
+  },
+  "smoke_validation": {
+    "kernel_id": "hitwanghaofan/asr-smoke-v2",
+    "version": 1,
+    "enable_internet": false,
+    "machine_shape": "NvidiaTeslaT4",
+    "gpu_name": "Tesla T4",
+    "wheel_report": {
+      "installed_wheel_count": 25,
+      "torch_version": "2.11.0+cu130",
+      "torchaudio_version": "2.11.0+cu130",
+      "cuda_version": "13.0"
+    },
+    "verified_audio_count": 996,
+    "gates_passed": true,
+    "vram": {
+      "qwen_peak_alloc_gb": 4.2237,
+      "qwen_peak_reserved_gb": 4.4785,
+      "firered_peak_alloc_gb": 9.4605,
+      "firered_peak_reserved_gb": 10.3145
+    }
+  },
+  "eval_runs": {
+    "asr_qwen_eval_v2": {
+      "kernel_id": "hitwanghaofan/asr-qwen-eval-v2",
+      "version": 1,
+      "enable_internet": false,
+      "machine_shape": "NvidiaTeslaT4",
+      "status": "COMPLETE",
+      "gpu_name": "Tesla T4",
+      "wheel_report": {
+        "installed_wheel_count": 25,
+        "torch_version": "2.11.0+cu130",
+        "torchaudio_version": "2.11.0+cu130",
+        "cuda_version": "13.0"
+      },
+      "counts": {
+        "total": 996,
+        "gt35": 56,
+        "a_events": 0,
+        "b_events": 0
+      },
+      "total_wall_s": 2391.29,
+      "peak_vram_allocated_gb": 4.2523,
+      "peak_vram_reserved_gb": 4.4863
+    },
+    "asr_firered_eval_v2": {
+      "kernel_id": "hitwanghaofan/asr-firered-eval-v2",
+      "version": 1,
+      "enable_internet": false,
+      "machine_shape": "NvidiaTeslaT4",
+      "status": "COMPLETE",
+      "gpu_name": "Tesla T4",
+      "wheel_report": {
+        "installed_wheel_count": 25,
+        "torch_version": "2.11.0+cu130",
+        "torchaudio_version": "2.11.0+cu130",
+        "cuda_version": "13.0"
+      },
+      "total_samples": 996,
+      "anomalies": {
+        "missing_output": 0,
+        "empty_output": 0,
+        "truncation": 0,
+        "exception": 0
+      },
+      "total_wall_s": 4437.58,
+      "peak_vram_allocated_gb": 5.8373,
+      "peak_vram_reserved_gb": 7.7988
+    },
+    "asr_special_v2": {
+      "kernel_id": "hitwanghaofan/asr-special-v2",
+      "version": 1,
+      "enable_internet": false,
+      "machine_shape": "NvidiaTeslaT4",
+      "status": "COMPLETE",
+      "rms_parents_count": 30,
+      "batch_samples_count": 32,
+      "excluded_p1_parent_ids": [
+        "speechio_zh00007_029",
+        "speechio_zh00007_054",
+        "speechio_zh00007_058",
+        "speechio_zh00007_076",
+        "speechio_zh00009_015",
+        "speechio_zh00009_021",
+        "speechio_zh00009_036",
+        "speechio_zh00009_044",
+        "speechio_zh00010_004",
+        "speechio_zh00010_015"
+      ]
+    }
+  }
+}

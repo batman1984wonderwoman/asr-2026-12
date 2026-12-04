@@ -1,0 +1,31 @@
+{
+  "frozen_at_jst": "2026-12-04T17:52:29+09:00",
+  "when_asr_alternate_generated": "duration_s > 35",
+  "chosen_method": "counterbalanced guard, grounded replacements only",
+  "primary_proxy": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning": "none"
+  },
+  "secondary_proxy": {
+    "model": "google/gemini-3.5-flash-lite",
+    "reasoning_effort": "minimal"
+  },
+  "baselines": [
+    "native",
+    "g1",
+    "same_lattice_no_llm",
+    "llm_direct"
+  ],
+  "ablation": [
+    "llm_single_order",
+    "llm_consensus_without_guard"
+  ],
+  "validation_pool": "60 independent MagicData clips; 17 predetermined CPU backup clips",
+  "no_test_tuning": true,
+  "sha256": {
+    "src/llm_lattice.py": "e40c5d4d53f6d902c26ec6f3ddf7d162adefa501a73bd22f07ab4e6a89c8e883",
+    "src/llm_eval.py": "89ffb38fc52c24e26f36c6df0a8556e04f078fa20a9237feefffa5813e11d531",
+    "src/llm_remote.py": "612fee6745aeb1a1fca0d0dc0190fa60a634bbad50caffe9f58d8cd73837f3c7",
+    "data/independent/independent_manifest.jsonl": "fc328eb0936f518a36a1ba5754c81ba8852b72722f38ac1547f79c38b34a3e70"
+  }
+}

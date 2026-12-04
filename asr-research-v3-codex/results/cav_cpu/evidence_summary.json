@@ -1,0 +1,386 @@
+{
+  "native": {
+    "total": 2,
+    "informative": 2,
+    "improving": 1,
+    "harmful": 1,
+    "real": {
+      "n": 2,
+      "correct": 2,
+      "ties": 0,
+      "direction_accuracy": 1.0,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.1,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.25,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.5,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    },
+    "reversed_blocks": {
+      "n": 2,
+      "correct": 2,
+      "ties": 0,
+      "direction_accuracy": 1.0
+    },
+    "silence": {
+      "n": 2,
+      "correct": 2,
+      "ties": 0,
+      "direction_accuracy": 1.0
+    },
+    "contrast": {
+      "n": 2,
+      "correct": 1,
+      "ties": 0,
+      "direction_accuracy": 0.5,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 2,
+          "better_equal_worse": [
+            1,
+            0,
+            1
+          ],
+          "sum_individual_delta": -1
+        },
+        {
+          "threshold": 0.1,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.25,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    },
+    "contrast_silence": {
+      "n": 2,
+      "correct": 1,
+      "ties": 0,
+      "direction_accuracy": 0.5,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 2,
+          "better_equal_worse": [
+            1,
+            0,
+            1
+          ],
+          "sum_individual_delta": -1
+        },
+        {
+          "threshold": 0.1,
+          "selected": 2,
+          "better_equal_worse": [
+            1,
+            0,
+            1
+          ],
+          "sum_individual_delta": -1
+        },
+        {
+          "threshold": 0.25,
+          "selected": 1,
+          "better_equal_worse": [
+            1,
+            0,
+            0
+          ],
+          "sum_individual_delta": -2
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    }
+  },
+  "polarity_probe": {
+    "total": 4,
+    "informative": 4,
+    "improving": 0,
+    "harmful": 4,
+    "real": {
+      "n": 4,
+      "correct": 4,
+      "ties": 0,
+      "direction_accuracy": 1.0,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.25,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    },
+    "reversed_blocks": {
+      "n": 4,
+      "correct": 4,
+      "ties": 0,
+      "direction_accuracy": 1.0
+    },
+    "silence": {
+      "n": 4,
+      "correct": 4,
+      "ties": 0,
+      "direction_accuracy": 1.0
+    },
+    "contrast": {
+      "n": 4,
+      "correct": 4,
+      "ties": 0,
+      "direction_accuracy": 1.0,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.25,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    },
+    "contrast_silence": {
+      "n": 4,
+      "correct": 4,
+      "ties": 0,
+      "direction_accuracy": 1.0,
+      "threshold_sweep_exploratory": [
+        {
+          "threshold": 0.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.25,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        },
+        {
+          "threshold": 1.0,
+          "selected": 0,
+          "better_equal_worse": [
+            0,
+            0,
+            0
+          ],
+          "sum_individual_delta": 0
+        }
+      ]
+    }
+  }
+}

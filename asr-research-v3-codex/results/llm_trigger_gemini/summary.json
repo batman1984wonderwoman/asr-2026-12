@@ -1,0 +1,19 @@
+{
+  "n": 56,
+  "native_routed": 17,
+  "strict_errors": {
+    "g1": 375,
+    "always_decode": 357,
+    "sample_gate": 365,
+    "localized_gate": 373
+  },
+  "mean_latency_s": {
+    "baseline": 8.158567857142858,
+    "always": 16.433583048857194,
+    "gated": 11.63100029146527
+  },
+  "new_gate_calls": 56,
+  "input_tokens": 16425,
+  "output_tokens": 489,
+  "cost_usd": 0.00615
+}

@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":39.280780792,"data":"Offline packages installed {'installed_wheel_count': 25, 'torch_version': '2.11.0+cpu', 'torchaudio_version': '2.11.0+cpu', 'cuda_version': None}\n"}
+,{"stream_name":"stderr","time":56.334781964,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":56.334827803,"data":"I0000 00:00:1796373652.574746       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":76.166354344,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":76.166403745,"data":"I0000 00:00:1796373672.408610       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":81.444521525,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stderr","time":133.774897845,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:41\u003c00:41, 41.72s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:46\u003c00:00, 19.73s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:46\u003c00:00, 23.03s/it]\n"}
+,{"stream_name":"stderr","time":133.845745802,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stderr","time":135.858065729,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":135.859110109,"data":"  File \"/kaggle/src/script.py\", line 57, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":135.85914472299999,"data":"    main()\n"}
+,{"stream_name":"stderr","time":135.859152248,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":135.859157017,"data":"  File \"/kaggle/src/script.py\", line 53, in main\n"}
+,{"stream_name":"stderr","time":135.859162045,"data":"    runpy.run_path(str(bundle_dir / ENTRY_REL), run_name=\"__main__\")\n"}
+,{"stream_name":"stderr","time":135.859166988,"data":"    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":135.859171781,"data":"  File \"\u003cfrozen runpy\u003e\", line 294, in run_path\n"}
+,{"stream_name":"stderr","time":135.85917702,"data":"  File \"\u003cfrozen runpy\u003e\", line 98, in _run_module_code\n"}
+,{"stream_name":"stderr","time":135.85918172,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":135.859186598,"data":"  File \"/tmp/asr_v2_bundle_a32cbdb938ff/src/run_eval.py\", line 306, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":135.859192291,"data":"    main()\n"}
+,{"stream_name":"stderr","time":135.859196849,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":135.859201344,"data":"  File \"/tmp/asr_v2_bundle_a32cbdb938ff/src/run_eval.py\", line 135, in main\n"}
+,{"stream_name":"stderr","time":135.859210063,"data":"    warmup = audio(manifest[0])[:48000]\n"}
+,{"stream_name":"stderr","time":135.859214724,"data":"             ~~~~~^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":135.859219202,"data":"  File \"/tmp/asr_v2_bundle_a32cbdb938ff/src/run_eval.py\", line 128, in audio\n"}
+,{"stream_name":"stderr","time":135.859224183,"data":"    if \"audio_sha256\" in row and sha256_file(path) != row[\"audio_sha256\"]:\n"}
+,{"stream_name":"stderr","time":135.85922926,"data":"                                 ~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":135.859234061,"data":"  File \"/tmp/asr_v2_bundle_a32cbdb938ff/src/kaggle_paths.py\", line 16, in sha256_file\n"}
+,{"stream_name":"stderr","time":135.859254837,"data":"    with open(path, \"rb\") as f:\n"}
+,{"stream_name":"stderr","time":135.859258818,"data":"         ~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":135.859262577,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/datasets/hitwanghaofan/asr-research-v3-codex-independent-1204/magic_dialogue_008.wav'\n"}
+,{"stream_name":"stderr","time":141.618814674,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":141.618865407,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":141.964409867,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":141.964454117,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":142.978073269,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":143.607450288,"data":"[NbConvertApp] Writing 311527 bytes to __results__.html\n"}
+]

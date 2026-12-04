@@ -1,0 +1,7 @@
+scheme,dataset,metric_type,n_samples,entity_sample_count,total_entity_mentions,b_ref_chars,u_ref_chars,giga_cer_pct,u_cer_pct,b_cer_pct,hotword_recall_pct,tp,fp,fn,tn
+qwen_native,finch_short,Official FIN-CH Short,300,108,144,706,14704,2.148,2.0063,5.0992,94.9008,670,0,36,23
+qwen_native,finch_long,Derived FIN-CH Long,60,48,146,872,11755,1.7185,1.6589,2.5229,97.4771,850,7,22,24
+qwen_g1,finch_short,Official FIN-CH Short,300,108,144,706,14704,2.148,2.0063,5.0992,94.9008,670,0,36,23
+qwen_g1,finch_long,Derived FIN-CH Long,60,48,146,872,11755,1.7027,1.5057,4.3578,95.6422,834,4,38,24
+firered_aed,finch_short,Official FIN-CH Short,300,108,144,706,14704,1.9143,1.7954,4.3909,95.6091,675,0,31,23
+firered_aed,finch_long,Derived FIN-CH Long,60,48,146,872,11755,2.4075,2.3309,3.4404,96.6743,843,2,29,24

@@ -1,0 +1,33 @@
+# OS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Unrelated local setup notes
+vscode-notebook-mcp-antigravity-setup.md
+
+# Audio & dataset archives (hosted on Kaggle Datasets)
+*.wav
+*.flac
+*.mp3
+*.tar
+*.tar.gz
+*.zip
+asr-research-v3-codex/data/kaggle-upload/
+asr-research-v3-codex/data/kaggle-medium-upload/
+
+# Bulky derived JSONL dumps (reproducible from scripts & Kaggle outputs)
+asr-research-v3-codex/results/*_full_v2.jsonl
+asr-research-v3-codex/results/**/evaluated.jsonl
+asr-research-v3-codex/results/**/per_sample.jsonl
+asr-research-v3-codex/results/unintended_validation_raw/
+asr-research-v3-codex/results/llm_gpt_long_raw/
+asr-research-v3-codex/results/holdout_llm_gpt_raw/
+asr-research-v3-codex/results/llm_gpt_probe/
+asr-research-v4/data/kaggle-*/
+asr-research-v4/results/**/evaluated.jsonl
+asr-research-v4/results/**/*_full_v2.jsonl

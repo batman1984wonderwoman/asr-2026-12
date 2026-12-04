@@ -1,0 +1,51 @@
+[{"stream_name":"stdout","time":34.672539211,"data":"Offline wheels installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stdout","time":34.831861986,"data":"Loaded manifest: 996 samples\n"}
+,{"stream_name":"stderr","time":114.528445014,"data":"2026-12-04 03:12:26,232 (param:16) INFO: #param of FireRedAsrAed \u003cclass 'fireredasr2s.fireredasr2.models.fireredasr_aed.FireRedAsrAed'\u003e is 1152521275 = 4396.5 MB (float32)\n"}
+,{"stream_name":"stderr","time":114.532294015,"data":"2026-12-04 03:12:26,236 (asr:82) INFO: FireRedAsr2Config(use_gpu=True, use_half=False, beam_size=3, nbest=1, decode_max_len=0, softmax_smoothing=1.25, aed_length_penalty=0.6, eos_penalty=1.0, return_timestamp=False, decode_min_len=0, repetition_penalty=1.0, llm_length_penalty=0.0, temperature=1.0, elm_dir='', elm_weight=0.0)\n"}
+,{"stream_name":"stdout","time":244.81989661,"data":"[50/996] elapsed=2.06m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":411.834552718,"data":"[100/996] elapsed=4.84m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":545.552628456,"data":"[150/996] elapsed=7.07m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":701.941300712,"data":"[200/996] elapsed=9.68m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":827.49925995,"data":"[250/996] elapsed=11.77m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":957.906839825,"data":"[300/996] elapsed=13.95m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":2705.65301758,"data":"[350/996] elapsed=43.07m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=finch_long\n"}
+,{"stream_name":"stdout","time":3681.538201959,"data":"[400/996] elapsed=59.34m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":3790.904416491,"data":"[450/996] elapsed=61.16m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":3879.873436516,"data":"[500/996] elapsed=62.65m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":3946.79709809,"data":"[550/996] elapsed=63.76m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4018.817963542,"data":"[600/996] elapsed=64.96m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4094.332551608,"data":"[650/996] elapsed=66.22m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4160.828196957,"data":"[700/996] elapsed=67.33m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4218.917193115,"data":"[750/996] elapsed=68.30m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4275.763726032,"data":"[800/996] elapsed=69.24m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4381.423093294,"data":"[850/996] elapsed=71.00m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4450.573670171,"data":"[900/996] elapsed=72.16m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4513.066151124,"data":"[950/996] elapsed=73.20m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4558.743534818,"data":"[996/996] elapsed=73.96m | anomalies={'missing_output': 0, 'empty_output': 0, 'truncation': 0, 'exception': 0} | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":4558.745207056,"data":"FireRed Eval Meta: {\n"}
+,{"stream_name":"stdout","time":4558.745228375,"data":"  \"gpu_name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":4558.745232673,"data":"  \"wheel_report\": {\n"}
+,{"stream_name":"stdout","time":4558.745236082,"data":"    \"installed_wheel_count\": 25,\n"}
+,{"stream_name":"stdout","time":4558.745240316,"data":"    \"torch_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":4558.745267131,"data":"    \"torchaudio_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":4558.745273166,"data":"    \"cuda_version\": \"13.0\"\n"}
+,{"stream_name":"stdout","time":4558.745278867,"data":"  },\n"}
+,{"stream_name":"stdout","time":4558.745284413,"data":"  \"total_samples\": 996,\n"}
+,{"stream_name":"stdout","time":4558.745289942,"data":"  \"anomalies\": {\n"}
+,{"stream_name":"stdout","time":4558.745294763,"data":"    \"missing_output\": 0,\n"}
+,{"stream_name":"stdout","time":4558.745299747,"data":"    \"empty_output\": 0,\n"}
+,{"stream_name":"stdout","time":4558.745304616,"data":"    \"truncation\": 0,\n"}
+,{"stream_name":"stdout","time":4558.745309403,"data":"    \"exception\": 0\n"}
+,{"stream_name":"stdout","time":4558.745316228,"data":"  },\n"}
+,{"stream_name":"stdout","time":4558.745325142,"data":"  \"total_wall_s\": 4437.58,\n"}
+,{"stream_name":"stdout","time":4558.745328571,"data":"  \"peak_vram_allocated_gb\": 5.8373,\n"}
+,{"stream_name":"stdout","time":4558.745331921,"data":"  \"peak_vram_reserved_gb\": 7.7988\n"}
+,{"stream_name":"stdout","time":4558.745335264,"data":"}\n"}
+,{"stream_name":"stdout","time":4558.745365203,"data":"ASR_FIRERED_EVAL_V2_DONE\n"}
+,{"stream_name":"stderr","time":4566.69898221,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4566.699015256,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4567.005136225,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4567.005179368,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4567.989515084,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4569.125527472,"data":"[NbConvertApp] Writing 291718 bytes to __results__.html\n"}
+]

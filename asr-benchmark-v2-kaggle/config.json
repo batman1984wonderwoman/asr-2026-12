@@ -1,0 +1,17 @@
+{
+  "algorithm": "G1_adaptive35_rolling",
+  "description": "Duration-adaptive localized-window Silero VAD (15-25s) + single-pass rolling context for Qwen3-ASR",
+  "model_id": "Qwen/Qwen3-ASR-1.7B",
+  "language": "Chinese",
+  "split_threshold_sec": 35.0,
+  "target_min_sec": 15.0,
+  "target_max_sec": 25.0,
+  "hard_max_sec": 28.0,
+  "min_tail_sec": 5.0,
+  "vad_min_silence_ms": 250,
+  "max_ctx_chars": 120,
+  "full_max_new_tokens": 768,
+  "seg_max_new_tokens": 512,
+  "use_confidence_gate": false,
+  "clear_context_on_empty_or_truncation": true
+}

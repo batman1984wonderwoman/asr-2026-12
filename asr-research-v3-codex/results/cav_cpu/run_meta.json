@@ -1,0 +1,27 @@
+{
+  "run": {
+    "stage": "screen",
+    "methods": [
+      "cav_cached"
+    ],
+    "pad_s": 2.4,
+    "manifest_sha256": null,
+    "cpu_smoke": true
+  },
+  "n": 6,
+  "gpu": null,
+  "bundle": "17c1875d137be712f567191efaf090ba2a9f34da8ff52d5fa57999dfef1ae369",
+  "wall_seconds": 899.2235462360002,
+  "manifest_sha256": "49ac8ca61240dd9ce1de3e8135cf6217dffe4bf0d249013f106fda80c7d748ea",
+  "feature_errors": {},
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6",
+  "torch_wheels": {
+    "installed_wheel_count": 25,
+    "torch_version": "2.11.0+cpu",
+    "torchaudio_version": "2.11.0+cpu",
+    "cuda_version": null
+  },
+  "prepared_wheel_count": 25,
+  "config_sha256": "65a8e75ec74d3db1ce4edfbb968b05b691caf7cb006e5fbe54fc16a7ba8cc374"
+}

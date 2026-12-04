@@ -1,0 +1,107 @@
+{
+  "gpu_name": "Tesla T4",
+  "wheel_report": {
+    "installed_wheel_count": 25,
+    "torch_version": "2.11.0+cu130",
+    "torchaudio_version": "2.11.0+cu130",
+    "cuda_version": "13.0"
+  },
+  "verified_audio_count": 996,
+  "smoke_count": 20,
+  "vram": {
+    "qwen_peak_alloc_gb": 4.2237,
+    "qwen_peak_reserved_gb": 4.4785,
+    "firered_peak_alloc_gb": 9.4605,
+    "firered_peak_reserved_gb": 10.3145
+  },
+  "firered_anomalies": {
+    "missing_output": 0,
+    "empty_output": 0,
+    "truncation": 0,
+    "exception": 0
+  },
+  "summary_by_scheme": {
+    "qwen_native": {
+      "count": 20,
+      "strict_cer_pct": 2.0937,
+      "normnum_cer_v2_pct": 1.9048,
+      "finch_bcer": {
+        "n_samples": 10,
+        "entity_sample_count": 7,
+        "total_entity_mentions": 11,
+        "giga_cer_pct": 0.4464,
+        "u_cer_pct": 0.4598,
+        "b_cer_pct": 0.0,
+        "hotword_recall_pct": 100.0,
+        "b_ref_chars": 39,
+        "b_edits": 0,
+        "b_sub": 0,
+        "b_del": 0,
+        "b_ins": 0,
+        "u_ref_chars": 1305,
+        "u_edits": 6,
+        "hotword": {
+          "tp": 39,
+          "tn": 7,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "qwen_g1": {
+      "count": 20,
+      "strict_cer_pct": 2.0937,
+      "normnum_cer_v2_pct": 1.9048,
+      "finch_bcer": {
+        "n_samples": 10,
+        "entity_sample_count": 7,
+        "total_entity_mentions": 11,
+        "giga_cer_pct": 0.5208,
+        "u_cer_pct": 0.5364,
+        "b_cer_pct": 0.0,
+        "hotword_recall_pct": 100.0,
+        "b_ref_chars": 39,
+        "b_edits": 0,
+        "b_sub": 0,
+        "b_del": 0,
+        "b_ins": 0,
+        "u_ref_chars": 1305,
+        "u_edits": 7,
+        "hotword": {
+          "tp": 39,
+          "tn": 7,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "firered_aed": {
+      "count": 20,
+      "strict_cer_pct": 1.994,
+      "normnum_cer_v2_pct": 2.1554,
+      "finch_bcer": {
+        "n_samples": 10,
+        "entity_sample_count": 7,
+        "total_entity_mentions": 11,
+        "giga_cer_pct": 1.1161,
+        "u_cer_pct": 0.9962,
+        "b_cer_pct": 5.1282,
+        "hotword_recall_pct": 94.8718,
+        "b_ref_chars": 39,
+        "b_edits": 2,
+        "b_sub": 2,
+        "b_del": 0,
+        "b_ins": 0,
+        "u_ref_chars": 1305,
+        "u_edits": 13,
+        "hotword": {
+          "tp": 37,
+          "tn": 7,
+          "fp": 0,
+          "fn": 2
+        }
+      }
+    }
+  },
+  "gates_passed": true
+}

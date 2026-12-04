@@ -1,0 +1,34 @@
+[{"stream_name":"stdout","time":30.690005233,"data":"Offline packages installed {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":55.894213658,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":55.894243923,"data":"I0000 00:00:1796374973.300978       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":105.789210995,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:38\u003c00:38, 38.61s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 18.32s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 21.36s/it]\n"}
+,{"stream_name":"stderr","time":105.801121186,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":117.052058976,"data":"Beam runtime check: 3 [-0.024224327877163887, -0.029000090435147285, -0.06529965996742249] [True, True, True]\n"}
+,{"stream_name":"stdout","time":117.056184964,"data":"screen: 1/160, elapsed 0.1 min\n"}
+,{"stream_name":"stdout","time":121.043363966,"data":"Beam runtime check: 3 [-0.02813498117029667, -0.059002503752708435, -0.07728305459022522] [True, True, True]\n"}
+,{"stream_name":"stdout","time":124.397383088,"data":"Beam runtime check: 3 [-0.0034306307788938284, -0.12759147584438324, -0.14730393886566162] [True, True, True]\n"}
+,{"stream_name":"stdout","time":131.700812918,"data":"Beam runtime check: 3 [-0.005991978570818901, -0.03846285864710808, -0.059219103306531906] [True, True, True]\n"}
+,{"stream_name":"stdout","time":170.351969552,"data":"screen: 11/160, elapsed 1.0 min\n"}
+,{"stream_name":"stdout","time":214.545840571,"data":"screen: 21/160, elapsed 1.7 min\n"}
+,{"stream_name":"stdout","time":440.281784067,"data":"screen: 31/160, elapsed 5.5 min\n"}
+,{"stream_name":"stdout","time":738.626283807,"data":"screen: 41/160, elapsed 10.4 min\n"}
+,{"stream_name":"stdout","time":1000.719596517,"data":"screen: 51/160, elapsed 14.8 min\n"}
+,{"stream_name":"stdout","time":1293.824662018,"data":"screen: 61/160, elapsed 19.7 min\n"}
+,{"stream_name":"stdout","time":1515.987012426,"data":"screen: 71/160, elapsed 23.4 min\n"}
+,{"stream_name":"stdout","time":1728.427186514,"data":"screen: 81/160, elapsed 26.9 min\n"}
+,{"stream_name":"stdout","time":1875.387113885,"data":"screen: 91/160, elapsed 29.4 min\n"}
+,{"stream_name":"stdout","time":2046.803015444,"data":"screen: 101/160, elapsed 32.2 min\n"}
+,{"stream_name":"stdout","time":2088.445778392,"data":"screen: 111/160, elapsed 32.9 min\n"}
+,{"stream_name":"stdout","time":2125.059582731,"data":"screen: 121/160, elapsed 33.6 min\n"}
+,{"stream_name":"stdout","time":2157.30082981,"data":"screen: 131/160, elapsed 34.1 min\n"}
+,{"stream_name":"stdout","time":2193.451800086,"data":"screen: 141/160, elapsed 34.7 min\n"}
+,{"stream_name":"stdout","time":2224.909525193,"data":"screen: 151/160, elapsed 35.2 min\n"}
+,{"stream_name":"stdout","time":2250.851606954,"data":"screen: 160/160, elapsed 35.6 min\n"}
+,{"stream_name":"stdout","time":2250.856161465,"data":"ASR_RESEARCH_V3_DONE\n"}
+,{"stream_name":"stderr","time":2258.261405814,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2258.26145815,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2258.454695335,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2258.454743275,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2259.242208966,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2259.72720577,"data":"[NbConvertApp] Writing 310320 bytes to __results__.html\n"}
+]

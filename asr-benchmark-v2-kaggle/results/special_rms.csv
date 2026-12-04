@@ -1,0 +1,17 @@
+model,rms_group,vol_condition,frontend,n_samples,mean_input_dbfs,mean_output_dbfs,mean_gain_db,mean_fe_ms,strict_cer_pct,normnum_cer_v2_pct,empty_outputs
+firered_aed,natural_low_vol,att_25db,raw,15,-67.12,-67.12,0.0,0.0,7.4101,7.4207,0
+firered_aed,natural_low_vol,att_25db,rms_norm,15,-67.12,-20.58,46.54,1.237,6.4748,6.4841,0
+firered_aed,natural_low_vol,original,raw,15,-42.12,-42.12,0.0,0.0,6.1151,6.1239,0
+firered_aed,natural_low_vol,original,rms_norm,15,-42.12,-20.58,21.54,1.294,6.4748,6.4841,0
+firered_aed,normal_vol,att_25db,raw,15,-42.2,-42.2,0.0,0.0,1.1745,1.1745,0
+firered_aed,normal_vol,att_25db,rms_norm,15,-42.2,-20.07,22.13,0.395,1.1745,1.1745,0
+firered_aed,normal_vol,original,raw,15,-17.2,-17.2,0.0,0.0,1.1745,1.1745,0
+firered_aed,normal_vol,original,rms_norm,15,-17.2,-20.07,-2.87,0.415,1.1745,1.1745,0
+qwen_native,natural_low_vol,att_25db,raw,15,-67.12,-67.12,0.0,0.0,7.7698,7.781,0
+qwen_native,natural_low_vol,att_25db,rms_norm,15,-67.12,-20.58,46.54,1.237,7.4101,7.4207,0
+qwen_native,natural_low_vol,original,raw,15,-42.12,-42.12,0.0,0.0,7.0504,7.0605,0
+qwen_native,natural_low_vol,original,rms_norm,15,-42.12,-20.58,21.54,1.294,7.4101,7.4207,0
+qwen_native,normal_vol,att_25db,raw,15,-42.2,-42.2,0.0,0.0,1.1745,1.1745,0
+qwen_native,normal_vol,att_25db,rms_norm,15,-42.2,-20.07,22.13,0.395,1.3423,1.3423,0
+qwen_native,normal_vol,original,raw,15,-17.2,-17.2,0.0,0.0,1.3423,1.3423,0
+qwen_native,normal_vol,original,rms_norm,15,-17.2,-20.07,-2.87,0.415,1.3423,1.3423,0

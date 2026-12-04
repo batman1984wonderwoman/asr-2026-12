@@ -1,0 +1,52 @@
+[{"stream_name":"stdout","time":33.459301854,"data":"Offline wheels installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":58.60196979,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":58.60201619,"data":"I0000 00:00:1796353887.662021       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":65.763311297,"data":"Loaded manifest: 996 samples\n"}
+,{"stream_name":"stderr","time":122.079313013,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:51\u003c00:51, 51.25s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:55\u003c00:00, 23.84s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:55\u003c00:00, 27.96s/it]\n"}
+,{"stream_name":"stderr","time":122.092629804,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":220.459846573,"data":"[50/996] elapsed=1.53m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":327.707597522,"data":"[100/996] elapsed=3.32m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":417.478615016,"data":"[150/996] elapsed=4.82m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":520.307755378,"data":"[200/996] elapsed=6.53m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":606.207633564,"data":"[250/996] elapsed=7.96m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":694.409029281,"data":"[300/996] elapsed=9.43m | gt35=0 | dataset=finch_short\n"}
+,{"stream_name":"stdout","time":1376.392387074,"data":"[350/996] elapsed=20.80m | gt35=33 | dataset=finch_long\n"}
+,{"stream_name":"stdout","time":1764.753635773,"data":"[400/996] elapsed=27.27m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":1841.352018087,"data":"[450/996] elapsed=28.55m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":1907.553047756,"data":"[500/996] elapsed=29.65m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":1973.592667028,"data":"[550/996] elapsed=30.75m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2038.630928863,"data":"[600/996] elapsed=31.84m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2106.115324797,"data":"[650/996] elapsed=32.96m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2168.699903236,"data":"[700/996] elapsed=34.00m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2226.733306546,"data":"[750/996] elapsed=34.97m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2278.49655792,"data":"[800/996] elapsed=35.83m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2351.03459752,"data":"[850/996] elapsed=37.04m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2412.247944921,"data":"[900/996] elapsed=38.06m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2473.046428023,"data":"[950/996] elapsed=39.08m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2519.816823977,"data":"[996/996] elapsed=39.85m | gt35=56 | dataset=speechio_musan\n"}
+,{"stream_name":"stdout","time":2519.817660214,"data":"Qwen Eval Meta: {\n"}
+,{"stream_name":"stdout","time":2519.817675604,"data":"  \"gpu_name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":2519.817680858,"data":"  \"wheel_report\": {\n"}
+,{"stream_name":"stdout","time":2519.817698746,"data":"    \"installed_wheel_count\": 25,\n"}
+,{"stream_name":"stdout","time":2519.817703566,"data":"    \"torch_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":2519.817707903,"data":"    \"torchaudio_version\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":2519.817712211,"data":"    \"cuda_version\": \"13.0\"\n"}
+,{"stream_name":"stdout","time":2519.817715965,"data":"  },\n"}
+,{"stream_name":"stdout","time":2519.817719314,"data":"  \"counts\": {\n"}
+,{"stream_name":"stdout","time":2519.817722746,"data":"    \"total\": 996,\n"}
+,{"stream_name":"stdout","time":2519.817726271,"data":"    \"gt35\": 56,\n"}
+,{"stream_name":"stdout","time":2519.817729827,"data":"    \"a_events\": 0,\n"}
+,{"stream_name":"stdout","time":2519.817733252,"data":"    \"b_events\": 0\n"}
+,{"stream_name":"stdout","time":2519.817736752,"data":"  },\n"}
+,{"stream_name":"stdout","time":2519.817745961,"data":"  \"total_wall_s\": 2391.29,\n"}
+,{"stream_name":"stdout","time":2519.817749177,"data":"  \"peak_vram_allocated_gb\": 4.2523,\n"}
+,{"stream_name":"stdout","time":2519.817751651,"data":"  \"peak_vram_reserved_gb\": 4.4863\n"}
+,{"stream_name":"stdout","time":2519.817754084,"data":"}\n"}
+,{"stream_name":"stdout","time":2519.817756362,"data":"ASR_QWEN_EVAL_V2_DONE\n"}
+,{"stream_name":"stderr","time":2527.662151845,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2527.662174954,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2527.855332789,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2527.855356666,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2528.655180051,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2529.142386307,"data":"[NbConvertApp] Writing 298305 bytes to __results__.html\n"}
+]

@@ -1,0 +1,18 @@
+{
+  "gpu_name": "Tesla T4",
+  "wheel_report": {
+    "installed_wheel_count": 25,
+    "torch_version": "2.11.0+cu130",
+    "torchaudio_version": "2.11.0+cu130",
+    "cuda_version": "13.0"
+  },
+  "counts": {
+    "total": 996,
+    "gt35": 56,
+    "a_events": 0,
+    "b_events": 0
+  },
+  "total_wall_s": 2391.29,
+  "peak_vram_allocated_gb": 4.2523,
+  "peak_vram_reserved_gb": 4.4863
+}

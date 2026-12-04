@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":41.88588054,"data":"Offline packages installed {'installed_wheel_count': 25, 'torch_version': '2.11.0+cpu', 'torchaudio_version': '2.11.0+cpu', 'cuda_version': None}\n"}
+,{"stream_name":"stderr","time":60.517064224,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":60.517102172,"data":"I0000 00:00:1796373891.616306       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":80.930677665,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":80.93071871,"data":"I0000 00:00:1796373912.031595       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":86.391945414,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stdout","time":93.46179525,"data":"Located 17 independent WAV files in Kaggle's extracted mount\n"}
+,{"stream_name":"stderr","time":156.251910297,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:56\u003c00:56, 56.34s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [01:02\u003c00:00, 26.85s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [01:02\u003c00:00, 31.27s/it]\n"}
+,{"stream_name":"stderr","time":156.356431875,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":203.139632806,"data":"independent: 1/17, elapsed 0.6 min\n"}
+,{"stream_name":"stdout","time":2334.933970182,"data":"independent: 11/17, elapsed 36.1 min\n"}
+,{"stream_name":"stdout","time":3237.946137432,"data":"independent: 17/17, elapsed 51.2 min\n"}
+,{"stream_name":"stdout","time":3237.962154056,"data":"ASR_RESEARCH_V3_DONE\n"}
+,{"stream_name":"stderr","time":3246.593371548,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3246.593436409,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3246.958584834,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3246.958659886,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3248.090602981,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3249.13287729,"data":"[NbConvertApp] Writing 311779 bytes to __results__.html\n"}
+]

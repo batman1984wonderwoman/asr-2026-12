@@ -1,0 +1,23 @@
+[{"stream_name":"stderr","time":10.737015317000001,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.73764132,"data":"  File \"/kaggle/src/script.py\", line 58, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.737655154,"data":"    main()\n"}
+,{"stream_name":"stderr","time":10.737658794,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.737662072,"data":"  File \"/kaggle/src/script.py\", line 54, in main\n"}
+,{"stream_name":"stderr","time":10.737665595,"data":"    runpy.run_path(str(bundle_dir / ENTRY_REL), run_name=\"__main__\")\n"}
+,{"stream_name":"stderr","time":10.737669195,"data":"    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.737672588,"data":"  File \"\u003cfrozen runpy\u003e\", line 294, in run_path\n"}
+,{"stream_name":"stderr","time":10.737676129,"data":"  File \"\u003cfrozen runpy\u003e\", line 98, in _run_module_code\n"}
+,{"stream_name":"stderr","time":10.737679547,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":10.737683107,"data":"  File \"/tmp/asr_v2_bundle_268702e5db0b/src/run_eval.py\", line 317, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.737688324,"data":"    main()\n"}
+,{"stream_name":"stderr","time":10.737694566,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":10.737696743,"data":"  File \"/tmp/asr_v2_bundle_268702e5db0b/src/run_eval.py\", line 69, in main\n"}
+,{"stream_name":"stderr","time":10.737699124,"data":"    raise RuntimeError(f\"Unexpected wheel mount: {prep}\")\n"}
+,{"stream_name":"stderr","time":10.737701429,"data":"RuntimeError: Unexpected wheel mount: /kaggle/input/asr-prepare-models\n"}
+,{"stream_name":"stderr","time":15.376156591,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15.376190258,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.643959137,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.643984902,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.434427981,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":17.399353083,"data":"[NbConvertApp] Writing 317134 bytes to __results__.html\n"}
+]

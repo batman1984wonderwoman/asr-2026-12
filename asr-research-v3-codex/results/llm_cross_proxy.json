@@ -1,0 +1,11 @@
+{
+  "gpt_adopted": 18,
+  "gemini_adopted": 27,
+  "both": 9,
+  "union": 36,
+  "clips": 56,
+  "edits_screened": 90,
+  "g1_errors": 375,
+  "intersection_errors": 370,
+  "union_errors": 356
+}

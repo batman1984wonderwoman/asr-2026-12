@@ -1,0 +1,28 @@
+{
+  "run": {
+    "stage": "speed_confirm",
+    "methods": [
+      "speed"
+    ],
+    "pad_s": 2.4,
+    "manifest_sha256": "88f63cb812d13ae9b1da52642b4a89ef9a26b85f9754f340bfc6a4f5668ad8bf",
+    "cpu_smoke": false,
+    "cpu_validation": false
+  },
+  "n": 67,
+  "gpu": "Tesla T4",
+  "bundle": "ea16879787f120ab700ee43080d13078f12a8889a720d11b98b05eb6eddc8bd3",
+  "wall_seconds": 449.56510773,
+  "manifest_sha256": "88f63cb812d13ae9b1da52642b4a89ef9a26b85f9754f340bfc6a4f5668ad8bf",
+  "feature_errors": {},
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6",
+  "torch_wheels": {
+    "installed_wheel_count": 25,
+    "torch_version": "2.11.0+cu130",
+    "torchaudio_version": "2.11.0+cu130",
+    "cuda_version": "13.0"
+  },
+  "prepared_wheel_count": 25,
+  "config_sha256": "65a8e75ec74d3db1ce4edfbb968b05b691caf7cb006e5fbe54fc16a7ba8cc374"
+}

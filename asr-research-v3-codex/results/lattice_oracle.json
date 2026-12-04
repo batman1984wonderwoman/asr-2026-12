@@ -1,0 +1,22 @@
+{
+  "long_native": {
+    "n": 56,
+    "ref_chars": 12292,
+    "g1_errors": 375,
+    "other_errors": 400,
+    "sentence_oracle_errors": 349,
+    "splice_oracle_errors": 324,
+    "splice_oracle_no_pure_delete_errors": 333,
+    "splice_beats_best_full_text_samples": 16
+  },
+  "short_firered": {
+    "n": 940,
+    "ref_chars": 39646,
+    "g1_errors": 1419,
+    "other_errors": 1292,
+    "sentence_oracle_errors": 1064,
+    "splice_oracle_errors": 981,
+    "splice_oracle_no_pure_delete_errors": 1019,
+    "splice_beats_best_full_text_samples": 55
+  }
+}

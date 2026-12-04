@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":33.960566772,"data":"Offline packages installed {'installed_wheel_count': 25, 'torch_version': '2.11.0+cpu', 'torchaudio_version': '2.11.0+cpu', 'cuda_version': None}\n"}
+,{"stream_name":"stderr","time":48.680976015,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":48.681013913,"data":"I0000 00:00:1796372696.172021       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":64.931983316,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":64.932018375,"data":"I0000 00:00:1796372712.424755       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":70.342975385,"data":"WARNING:torchao.kernel.intmm:Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stderr","time":109.43042833,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:31\u003c00:31, 31.21s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:34\u003c00:00, 15.07s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:34\u003c00:00, 17.49s/it]\n"}
+,{"stream_name":"stderr","time":109.488478703,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":135.555299852,"data":"CAV scoring parity with ordinary Thinker: 0.00000 nats max\n"}
+,{"stream_name":"stdout","time":188.73533385,"data":"screen: 1/6, elapsed 1.1 min\n"}
+,{"stream_name":"stdout","time":1023.709701915,"data":"screen: 6/6, elapsed 15.0 min\n"}
+,{"stream_name":"stdout","time":1023.716914961,"data":"ASR_RESEARCH_V3_DONE\n"}
+,{"stream_name":"stderr","time":1030.46038847,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1030.460432876,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1030.794192358,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1030.794242777,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1031.727080763,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1032.691262854,"data":"[NbConvertApp] Writing 375821 bytes to __results__.html\n"}
+]

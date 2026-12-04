@@ -1,0 +1,138 @@
+{
+  "all": {
+    "g1": {
+      "n": 56,
+      "strict_cer_pct": 3.0507647250244063,
+      "strict_errors": 375,
+      "delta": 0,
+      "win_tie_loss": [
+        0,
+        56,
+        0
+      ]
+    },
+    "direct_llm": {
+      "n": 56,
+      "strict_cer_pct": 3.3843150016270744,
+      "strict_errors": 416,
+      "delta": 41,
+      "win_tie_loss": [
+        4,
+        33,
+        19
+      ]
+    },
+    "llm_only_guarded": {
+      "n": 56,
+      "strict_cer_pct": 3.0019524894240157,
+      "strict_errors": 369,
+      "delta": -6,
+      "win_tie_loss": [
+        8,
+        43,
+        5
+      ]
+    },
+    "cav_without_llm": {
+      "n": 56,
+      "strict_cer_pct": 3.270419785226163,
+      "strict_errors": 402,
+      "delta": 27,
+      "win_tie_loss": [
+        7,
+        27,
+        22
+      ]
+    },
+    "require_acoustic_support": {
+      "n": 56,
+      "strict_cer_pct": 3.0182232346241458,
+      "strict_errors": 371,
+      "delta": -4,
+      "win_tie_loss": [
+        4,
+        51,
+        1
+      ]
+    },
+    "acoustic_veto": {
+      "n": 56,
+      "strict_cer_pct": 3.042629352424341,
+      "strict_errors": 374,
+      "delta": -1,
+      "win_tie_loss": [
+        5,
+        46,
+        5
+      ]
+    }
+  },
+  "long": {
+    "g1": {
+      "n": 56,
+      "strict_cer_pct": 3.0507647250244063,
+      "strict_errors": 375,
+      "delta": 0,
+      "win_tie_loss": [
+        0,
+        56,
+        0
+      ]
+    },
+    "direct_llm": {
+      "n": 56,
+      "strict_cer_pct": 3.3843150016270744,
+      "strict_errors": 416,
+      "delta": 41,
+      "win_tie_loss": [
+        4,
+        33,
+        19
+      ]
+    },
+    "llm_only_guarded": {
+      "n": 56,
+      "strict_cer_pct": 3.0019524894240157,
+      "strict_errors": 369,
+      "delta": -6,
+      "win_tie_loss": [
+        8,
+        43,
+        5
+      ]
+    },
+    "cav_without_llm": {
+      "n": 56,
+      "strict_cer_pct": 3.270419785226163,
+      "strict_errors": 402,
+      "delta": 27,
+      "win_tie_loss": [
+        7,
+        27,
+        22
+      ]
+    },
+    "require_acoustic_support": {
+      "n": 56,
+      "strict_cer_pct": 3.0182232346241458,
+      "strict_errors": 371,
+      "delta": -4,
+      "win_tie_loss": [
+        4,
+        51,
+        1
+      ]
+    },
+    "acoustic_veto": {
+      "n": 56,
+      "strict_cer_pct": 3.042629352424341,
+      "strict_errors": 374,
+      "delta": -1,
+      "win_tie_loss": [
+        5,
+        46,
+        5
+      ]
+    }
+  }
+}

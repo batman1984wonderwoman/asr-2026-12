@@ -1,0 +1,382 @@
+[{"stream_name":"stdout","time":1.408847457,"data":"=== 1. Probe Kaggle Container Environment (isolated subprocess) ===\n"}
+,{"stream_name":"stdout","time":26.785549543,"data":"{\n"}
+,{"stream_name":"stdout","time":26.785589558,"data":"  \"python_version\": \"3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\",\n"}
+,{"stream_name":"stdout","time":26.785595884,"data":"  \"python_short\": \"3.13\",\n"}
+,{"stream_name":"stdout","time":26.785600569,"data":"  \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\",\n"}
+,{"stream_name":"stdout","time":26.785605521,"data":"  \"sysconfig_platform\": \"linux-x86_64\",\n"}
+,{"stream_name":"stdout","time":26.785609679,"data":"  \"machine\": \"x86_64\",\n"}
+,{"stream_name":"stdout","time":26.785614245,"data":"  \"torch_version\": \"2.11.0+cpu\",\n"}
+,{"stream_name":"stdout","time":26.785618698,"data":"  \"torchaudio_version\": \"2.11.0+cpu\",\n"}
+,{"stream_name":"stdout","time":26.78562304,"data":"  \"pkg_numpy\": \"2.1.3\",\n"}
+,{"stream_name":"stdout","time":26.785627258,"data":"  \"pkg_scipy\": \"1.16.3\",\n"}
+,{"stream_name":"stdout","time":26.785631664,"data":"  \"pkg_pyarrow\": \"23.0.1\",\n"}
+,{"stream_name":"stdout","time":26.78563581,"data":"  \"pkg_transformers\": \"5.20.2\",\n"}
+,{"stream_name":"stdout","time":26.785640019,"data":"  \"pkg_accelerate\": \"1.15.0\",\n"}
+,{"stream_name":"stdout","time":26.785644199,"data":"  \"pkg_huggingface_hub\": \"1.33.0\",\n"}
+,{"stream_name":"stdout","time":26.785648821,"data":"  \"pkg_soundfile\": \"0.14.0\"\n"}
+,{"stream_name":"stdout","time":26.785653193,"data":"}\n"}
+,{"stream_name":"stdout","time":26.785657276,"data":"\n"}
+,{"stream_name":"stdout","time":26.785661285,"data":"=== 2. Build Constraints for Pre-installed Core Libraries ===\n"}
+,{"stream_name":"stdout","time":28.232084632,"data":"Pinned 10 protected constraints\n"}
+,{"stream_name":"stdout","time":28.232114792,"data":"\n"}
+,{"stream_name":"stdout","time":28.232120351,"data":"=== 3. Resolve \u0026 Download ABI-Matched Delta Offline Wheels ===\n"}
+,{"stream_name":"stdout","time":29.349319628,"data":"Collecting qwen-asr\n"}
+,{"stream_name":"stdout","time":29.548363216,"data":"  Downloading qwen_asr-0.0.6-py3-none-any.whl.metadata (61 kB)\n"}
+,{"stream_name":"stdout","time":29.681915047,"data":"Collecting silero-vad\n"}
+,{"stream_name":"stdout","time":29.70357576,"data":"  Downloading silero_vad-6.3-py3-none-any.whl.metadata (11 kB)\n"}
+,{"stream_name":"stdout","time":29.807465612,"data":"Collecting kaldiio\n"}
+,{"stream_name":"stdout","time":29.831866993,"data":"  Downloading kaldiio-2.18.1-py3-none-any.whl.metadata (13 kB)\n"}
+,{"stream_name":"stdout","time":30.185149112,"data":"Collecting kaldi-native-fbank\n"}
+,{"stream_name":"stdout","time":30.213874282,"data":"  Downloading kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.5 kB)\n"}
+,{"stream_name":"stdout","time":30.345766836,"data":"Collecting kaldialign\n"}
+,{"stream_name":"stdout","time":30.369776697,"data":"  Downloading kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)\n"}
+,{"stream_name":"stdout","time":30.467574606,"data":"Collecting zhconv\n"}
+,{"stream_name":"stdout","time":30.490425028,"data":"  Downloading zhconv-1.4.3.tar.gz (211 kB)\n"}
+,{"stream_name":"stdout","time":30.563881944,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":33.981603225,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":33.982622765,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":34.535038554,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":34.536551881,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":34.838425343,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":34.914389164,"data":"Collecting whisper-normalizer==0.1.12\n"}
+,{"stream_name":"stdout","time":34.940605701,"data":"  Downloading whisper_normalizer-0.1.12-py3-none-any.whl.metadata (7.9 kB)\n"}
+,{"stream_name":"stdout","time":35.039375121,"data":"Collecting jiwer\n"}
+,{"stream_name":"stdout","time":35.062909663,"data":"  Downloading jiwer-4.0.0-py3-none-any.whl.metadata (3.3 kB)\n"}
+,{"stream_name":"stdout","time":35.158803532,"data":"Collecting cn2an\n"}
+,{"stream_name":"stdout","time":35.184692735,"data":"  Downloading cn2an-0.5.24-py3-none-any.whl.metadata (10 kB)\n"}
+,{"stream_name":"stdout","time":35.215342713,"data":"Requirement already satisfied: sentencepiece in /usr/local/lib/python3.13/dist-packages (0.2.2)\n"}
+,{"stream_name":"stdout","time":35.216151164,"data":"Requirement already satisfied: soundfile in /usr/local/lib/python3.13/dist-packages (0.14.0)\n"}
+,{"stream_name":"stdout","time":35.217428637,"data":"Requirement already satisfied: more_itertools in /usr/local/lib/python3.13/dist-packages (from whisper-normalizer==0.1.12) (10.8.0)\n"}
+,{"stream_name":"stdout","time":35.218114731,"data":"Requirement already satisfied: regex in /usr/local/lib/python3.13/dist-packages (from whisper-normalizer==0.1.12) (2025.11.3)\n"}
+,{"stream_name":"stdout","time":35.274875592,"data":"Collecting indic-numtowords (from whisper-normalizer==0.1.12)\n"}
+,{"stream_name":"stdout","time":35.296267217,"data":"  Downloading indic_numtowords-1.1.0-py3-none-any.whl.metadata (3.1 kB)\n"}
+,{"stream_name":"stdout","time":35.458329839,"data":"Collecting transformers==4.57.6 (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":35.478492568,"data":"  Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)\n"}
+,{"stream_name":"stdout","time":35.774848877,"data":"Collecting nagisa==0.2.11 (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":35.796511972,"data":"  Downloading nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)\n"}
+,{"stream_name":"stdout","time":35.882512926,"data":"Collecting soynlp==0.0.493 (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":35.905813351,"data":"  Downloading soynlp-0.0.493-py3-none-any.whl.metadata (24 kB)\n"}
+,{"stream_name":"stdout","time":36.011923805,"data":"Collecting accelerate==1.12.0 (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":36.03471727,"data":"  Downloading accelerate-1.12.0-py3-none-any.whl.metadata (19 kB)\n"}
+,{"stream_name":"stdout","time":36.128456501,"data":"Collecting qwen-omni-utils (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":36.150775626,"data":"  Downloading qwen_omni_utils-0.0.9-py3-none-any.whl.metadata (9.3 kB)\n"}
+,{"stream_name":"stdout","time":36.176006742,"data":"Requirement already satisfied: librosa in /usr/local/lib/python3.13/dist-packages (from qwen-asr) (0.11.0)\n"}
+,{"stream_name":"stdout","time":36.241632671,"data":"Collecting sox (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":36.26506888,"data":"  Downloading sox-1.5.0.tar.gz (63 kB)\n"}
+,{"stream_name":"stdout","time":36.309413984,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":39.026312901,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":39.027210656,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":39.567905785,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":39.569397966,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":39.873827036,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":39.877357683,"data":"Requirement already satisfied: gradio in /usr/local/lib/python3.13/dist-packages (from qwen-asr) (6.30.0)\n"}
+,{"stream_name":"stdout","time":39.878065864999996,"data":"Requirement already satisfied: flask in /usr/local/lib/python3.13/dist-packages (from qwen-asr) (3.1.3)\n"}
+,{"stream_name":"stdout","time":39.878729826,"data":"Requirement already satisfied: pytz in /usr/local/lib/python3.13/dist-packages (from qwen-asr) (2025.2)\n"}
+,{"stream_name":"stdout","time":39.880121057,"data":"Requirement already satisfied: numpy\u003e=1.17 in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (2.1.3)\n"}
+,{"stream_name":"stdout","time":39.880740974,"data":"Requirement already satisfied: packaging\u003e=20.0 in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (26.3)\n"}
+,{"stream_name":"stdout","time":39.88141494,"data":"Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (5.9.5)\n"}
+,{"stream_name":"stdout","time":39.882055126,"data":"Requirement already satisfied: pyyaml in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (6.0.3)\n"}
+,{"stream_name":"stdout","time":39.882798901,"data":"Requirement already satisfied: torch\u003e=2.0.0 in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (2.11.0+cpu)\n"}
+,{"stream_name":"stdout","time":39.883499296,"data":"Requirement already satisfied: huggingface_hub\u003e=0.21.0 in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (1.33.0)\n"}
+,{"stream_name":"stdout","time":39.88421695,"data":"Requirement already satisfied: safetensors\u003e=0.4.3 in /usr/local/lib/python3.13/dist-packages (from accelerate==1.12.0-\u003eqwen-asr) (0.8.0)\n"}
+,{"stream_name":"stdout","time":39.885838176,"data":"Requirement already satisfied: six in /usr/local/lib/python3.13/dist-packages (from nagisa==0.2.11-\u003eqwen-asr) (1.17.0)\n"}
+,{"stream_name":"stdout","time":39.964130463000004,"data":"Collecting DyNet38 (from nagisa==0.2.11-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":39.986953346,"data":"  Downloading dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)\n"}
+,{"stream_name":"stdout","time":40.010049965,"data":"Requirement already satisfied: scipy\u003e=1.1.0 in /usr/local/lib/python3.13/dist-packages (from soynlp==0.0.493-\u003eqwen-asr) (1.16.3)\n"}
+,{"stream_name":"stdout","time":40.010914514,"data":"Requirement already satisfied: scikit-learn\u003e=0.20.0 in /usr/local/lib/python3.13/dist-packages (from soynlp==0.0.493-\u003eqwen-asr) (1.6.1)\n"}
+,{"stream_name":"stdout","time":40.012498631,"data":"Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from transformers==4.57.6-\u003eqwen-asr) (4.2.4)\n"}
+,{"stream_name":"stdout","time":40.163838305,"data":"Collecting huggingface_hub\u003e=0.21.0 (from accelerate==1.12.0-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":40.184323639,"data":"  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)\n"}
+,{"stream_name":"stdout","time":40.237075717,"data":"Requirement already satisfied: requests in /usr/local/lib/python3.13/dist-packages (from transformers==4.57.6-\u003eqwen-asr) (2.34.2)\n"}
+,{"stream_name":"stdout","time":40.684635014,"data":"Collecting tokenizers\u003c=0.23.0,\u003e=0.22.0 (from transformers==4.57.6-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":40.709370755,"data":"  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)\n"}
+,{"stream_name":"stdout","time":40.731620641,"data":"Requirement already satisfied: tqdm\u003e=4.27 in /usr/local/lib/python3.13/dist-packages (from transformers==4.57.6-\u003eqwen-asr) (4.67.3)\n"}
+,{"stream_name":"stdout","time":40.736632452,"data":"Requirement already satisfied: fsspec\u003e=2023.5.0 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub\u003e=0.21.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (2025.12.0)\n"}
+,{"stream_name":"stdout","time":40.737881136,"data":"Requirement already satisfied: hf-xet\u003c2.0.0,\u003e=1.1.3 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub\u003e=0.21.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (1.7.0)\n"}
+,{"stream_name":"stdout","time":40.739030524,"data":"Requirement already satisfied: typing-extensions\u003e=3.7.4.3 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub\u003e=0.21.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (4.16.0)\n"}
+,{"stream_name":"stdout","time":40.751488593,"data":"Requirement already satisfied: click\u003e=8.1.8 in /usr/local/lib/python3.13/dist-packages (from jiwer) (8.5.0)\n"}
+,{"stream_name":"stdout","time":42.106494772,"data":"Collecting rapidfuzz\u003e=3.9.7 (from jiwer)\n"}
+,{"stream_name":"stdout","time":42.129216314,"data":"  Downloading rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (12 kB)\n"}
+,{"stream_name":"stdout","time":42.223006087,"data":"Collecting proces\u003e=0.1.7 (from cn2an)\n"}
+,{"stream_name":"stdout","time":42.244597859,"data":"  Downloading proces-0.1.7-py3-none-any.whl.metadata (3.3 kB)\n"}
+,{"stream_name":"stdout","time":42.275515926,"data":"Requirement already satisfied: cffi\u003e=1.0 in /usr/local/lib/python3.13/dist-packages (from soundfile) (2.1.1)\n"}
+,{"stream_name":"stdout","time":42.27777074,"data":"Requirement already satisfied: pycparser in /usr/local/lib/python3.13/dist-packages (from cffi\u003e=1.0-\u003esoundfile) (3.12)\n"}
+,{"stream_name":"stdout","time":42.305843955,"data":"Requirement already satisfied: joblib\u003e=1.2.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=0.20.0-\u003esoynlp==0.0.493-\u003eqwen-asr) (1.6.0)\n"}
+,{"stream_name":"stdout","time":42.306701996,"data":"Requirement already satisfied: threadpoolctl\u003e=3.1.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=0.20.0-\u003esoynlp==0.0.493-\u003eqwen-asr) (3.7.0)\n"}
+,{"stream_name":"stdout","time":42.312463695,"data":"Requirement already satisfied: cloudpickle\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from joblib\u003e=1.2.0-\u003escikit-learn\u003e=0.20.0-\u003esoynlp==0.0.493-\u003eqwen-asr) (3.1.2)\n"}
+,{"stream_name":"stdout","time":42.32682917,"data":"Requirement already satisfied: setuptools\u003c82 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (81.0.0)\n"}
+,{"stream_name":"stdout","time":42.32771206,"data":"Requirement already satisfied: sympy\u003e=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (1.14.0)\n"}
+,{"stream_name":"stdout","time":42.328427367,"data":"Requirement already satisfied: networkx\u003e=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (3.7)\n"}
+,{"stream_name":"stdout","time":42.329206144,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (3.1.6)\n"}
+,{"stream_name":"stdout","time":42.342091123,"data":"Requirement already satisfied: mpmath\u003c1.4,\u003e=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy\u003e=1.13.3-\u003etorch\u003e=2.0.0-\u003eaccelerate==1.12.0-\u003eqwen-asr) (1.3.0)\n"}
+,{"stream_name":"stdout","time":42.350296763,"data":"Requirement already satisfied: cython in /usr/local/lib/python3.13/dist-packages (from DyNet38-\u003enagisa==0.2.11-\u003eqwen-asr) (3.0.12)\n"}
+,{"stream_name":"stdout","time":42.355169259,"data":"Requirement already satisfied: blinker\u003e=1.9.0 in /usr/local/lib/python3.13/dist-packages (from flask-\u003eqwen-asr) (1.9.0)\n"}
+,{"stream_name":"stdout","time":42.356357609,"data":"Requirement already satisfied: itsdangerous\u003e=2.2.0 in /usr/local/lib/python3.13/dist-packages (from flask-\u003eqwen-asr) (2.2.0)\n"}
+,{"stream_name":"stdout","time":42.357229153,"data":"Requirement already satisfied: markupsafe\u003e=2.1.1 in /usr/local/lib/python3.13/dist-packages (from flask-\u003eqwen-asr) (3.0.4)\n"}
+,{"stream_name":"stdout","time":42.358429223,"data":"Requirement already satisfied: werkzeug\u003e=3.1.0 in /usr/local/lib/python3.13/dist-packages (from flask-\u003eqwen-asr) (3.1.9)\n"}
+,{"stream_name":"stdout","time":42.367522713,"data":"Requirement already satisfied: anyio\u003c5.0,\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (4.15.1)\n"}
+,{"stream_name":"stdout","time":42.368709189,"data":"Requirement already satisfied: audioop-lts\u003c=0.2.2 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.2.2)\n"}
+,{"stream_name":"stdout","time":42.369467805,"data":"Requirement already satisfied: brotli\u003e=1.1.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (1.2.1)\n"}
+,{"stream_name":"stdout","time":42.370283802,"data":"Requirement already satisfied: fastapi\u003c1.0,\u003e=0.115.2 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.141.1)\n"}
+,{"stream_name":"stdout","time":42.371081954,"data":"Requirement already satisfied: gradio-client==2.7.2 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (2.7.2)\n"}
+,{"stream_name":"stdout","time":42.371848206,"data":"Requirement already satisfied: groovy~=0.1 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.1.2)\n"}
+,{"stream_name":"stdout","time":42.372751335,"data":"Requirement already satisfied: hf-gradio\u003c1.0,\u003e=0.4.1 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.4.1)\n"}
+,{"stream_name":"stdout","time":42.373527778,"data":"Requirement already satisfied: httpx\u003c1.0,\u003e=0.24.1 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.28.1)\n"}
+,{"stream_name":"stdout","time":42.378903529,"data":"INFO: pip is looking at multiple versions of gradio to determine which version is compatible with other requirements. This could take a while.\n"}
+,{"stream_name":"stdout","time":42.627451024,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":42.648653822,"data":"  Downloading gradio-6.33.0-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":42.695003219,"data":"  Downloading gradio-6.32.0-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":42.749380491,"data":"  Downloading gradio-6.31.0-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":42.803178567,"data":"  Downloading gradio-6.29.1-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":42.85894202,"data":"  Downloading gradio-6.29.0-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":42.976090784,"data":"Collecting gradio-client==2.7.1 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":42.998712684,"data":"  Downloading gradio_client-2.7.1-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":43.020585145,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":43.045974152,"data":"  Downloading gradio-6.28.0-py3-none-any.whl.metadata (16 kB)\n"}
+,{"stream_name":"stdout","time":43.127702079,"data":"  Downloading gradio-6.27.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.156911498,"data":"Collecting gradio-client==2.7.0 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":43.17779535,"data":"  Downloading gradio_client-2.7.0-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":43.199114385,"data":"INFO: pip is still looking at multiple versions of gradio to determine which version is compatible with other requirements. This could take a while.\n"}
+,{"stream_name":"stdout","time":43.200312913,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":43.22269316,"data":"  Downloading gradio-6.26.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.246985415,"data":"Collecting gradio-client==2.6.1 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":43.267887471,"data":"  Downloading gradio_client-2.6.1-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":43.28842928,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":43.309343807,"data":"  Downloading gradio-6.25.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.335495811,"data":"Collecting gradio-client==2.6.0 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":43.357205661,"data":"  Downloading gradio_client-2.6.0-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":43.378612314,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":43.400325762,"data":"  Downloading gradio-6.24.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.446695814,"data":"  Downloading gradio-6.23.1-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.499841034,"data":"  Downloading gradio-6.22.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.529326351,"data":"INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.\n"}
+,{"stream_name":"stdout","time":43.551411621,"data":"  Downloading gradio-6.21.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.604300707,"data":"  Downloading gradio-6.20.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.634657462,"data":"Collecting gradio-client==2.5.0 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":43.655790278,"data":"  Downloading gradio_client-2.5.0-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":43.688609819,"data":"Collecting gradio (from qwen-asr)\n"}
+,{"stream_name":"stdout","time":43.709044432,"data":"  Downloading gradio-6.19.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.761045107,"data":"  Downloading gradio-6.18.0-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.814094437,"data":"  Downloading gradio-6.17.3-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":43.843338695,"data":"Requirement already satisfied: orjson~=3.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (3.13.0)\n"}
+,{"stream_name":"stdout","time":43.844321601,"data":"Requirement already satisfied: pandas\u003c4.0,\u003e=1.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (2.3.3)\n"}
+,{"stream_name":"stdout","time":44.389535182,"data":"Collecting pillow\u003c13.0,\u003e=8.0 (from gradio-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":44.410237432,"data":"  Downloading pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)\n"}
+,{"stream_name":"stdout","time":44.433227242,"data":"Requirement already satisfied: pydantic\u003c=3.0,\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (2.14.1)\n"}
+,{"stream_name":"stdout","time":44.434108108,"data":"Requirement already satisfied: pydub\u003c1.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.25.1)\n"}
+,{"stream_name":"stdout","time":44.434946451,"data":"Requirement already satisfied: python-multipart\u003c1.0,\u003e=0.0.18 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.0.32)\n"}
+,{"stream_name":"stdout","time":44.436143011,"data":"Requirement already satisfied: safehttpx\u003c0.2.0,\u003e=0.1.7 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.1.7)\n"}
+,{"stream_name":"stdout","time":44.436928724,"data":"Requirement already satisfied: semantic-version~=2.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (2.10.0)\n"}
+,{"stream_name":"stdout","time":44.437806632,"data":"Requirement already satisfied: starlette\u003c2.0,\u003e=1.0.1 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (1.9.0)\n"}
+,{"stream_name":"stdout","time":44.438627894,"data":"Requirement already satisfied: tomlkit\u003c0.15.0,\u003e=0.12.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.14.0)\n"}
+,{"stream_name":"stdout","time":44.43947048,"data":"Requirement already satisfied: typer\u003c1.0,\u003e=0.12 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.27.3)\n"}
+,{"stream_name":"stdout","time":44.440401186,"data":"Requirement already satisfied: uvicorn\u003e=0.14.0 in /usr/local/lib/python3.13/dist-packages (from gradio-\u003eqwen-asr) (0.54.0)\n"}
+,{"stream_name":"stdout","time":44.450529158,"data":"Requirement already satisfied: idna\u003e=2.8 in /usr/local/lib/python3.13/dist-packages (from anyio\u003c5.0,\u003e=3.0-\u003egradio-\u003eqwen-asr) (3.20)\n"}
+,{"stream_name":"stdout","time":44.456353708,"data":"Requirement already satisfied: typing-inspection\u003e=0.4.2 in /usr/local/lib/python3.13/dist-packages (from fastapi\u003c1.0,\u003e=0.115.2-\u003egradio-\u003eqwen-asr) (0.4.4)\n"}
+,{"stream_name":"stdout","time":44.457232115,"data":"Requirement already satisfied: annotated-doc\u003e=0.0.2 in /usr/local/lib/python3.13/dist-packages (from fastapi\u003c1.0,\u003e=0.115.2-\u003egradio-\u003eqwen-asr) (0.0.5)\n"}
+,{"stream_name":"stdout","time":44.468088132,"data":"Requirement already satisfied: certifi in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1.0,\u003e=0.24.1-\u003egradio-\u003eqwen-asr) (2026.10.23)\n"}
+,{"stream_name":"stdout","time":44.468986479,"data":"Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1.0,\u003e=0.24.1-\u003egradio-\u003eqwen-asr) (1.0.9)\n"}
+,{"stream_name":"stdout","time":44.473124909,"data":"Requirement already satisfied: h11\u003e=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*-\u003ehttpx\u003c1.0,\u003e=0.24.1-\u003egradio-\u003eqwen-asr) (0.16.0)\n"}
+,{"stream_name":"stdout","time":44.484491572,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4.0,\u003e=1.0-\u003egradio-\u003eqwen-asr) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":44.485572236,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4.0,\u003e=1.0-\u003egradio-\u003eqwen-asr) (2026.5)\n"}
+,{"stream_name":"stdout","time":44.497535274,"data":"Requirement already satisfied: annotated-types\u003e=0.6.0 in /usr/local/lib/python3.13/dist-packages (from pydantic\u003c=3.0,\u003e=2.0-\u003egradio-\u003eqwen-asr) (0.8.0)\n"}
+,{"stream_name":"stdout","time":44.498714291,"data":"Requirement already satisfied: pydantic-core==2.50.1 in /usr/local/lib/python3.13/dist-packages (from pydantic\u003c=3.0,\u003e=2.0-\u003egradio-\u003eqwen-asr) (2.50.1)\n"}
+,{"stream_name":"stdout","time":44.517994978,"data":"Requirement already satisfied: shellingham\u003e=1.3.0 in /usr/local/lib/python3.13/dist-packages (from typer\u003c1.0,\u003e=0.12-\u003egradio-\u003eqwen-asr) (1.5.4)\n"}
+,{"stream_name":"stdout","time":44.518913465,"data":"Requirement already satisfied: rich\u003e=13.8.0 in /usr/local/lib/python3.13/dist-packages (from typer\u003c1.0,\u003e=0.12-\u003egradio-\u003eqwen-asr) (13.9.4)\n"}
+,{"stream_name":"stdout","time":44.535891009,"data":"Requirement already satisfied: markdown-it-py\u003e=2.2.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper\u003c1.0,\u003e=0.12-\u003egradio-\u003eqwen-asr) (4.2.0)\n"}
+,{"stream_name":"stdout","time":44.536975889,"data":"Requirement already satisfied: pygments\u003c3.0.0,\u003e=2.13.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper\u003c1.0,\u003e=0.12-\u003egradio-\u003eqwen-asr) (2.21.0)\n"}
+,{"stream_name":"stdout","time":44.542167021,"data":"Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.13/dist-packages (from markdown-it-py\u003e=2.2.0-\u003erich\u003e=13.8.0-\u003etyper\u003c1.0,\u003e=0.12-\u003egradio-\u003eqwen-asr) (0.1.2)\n"}
+,{"stream_name":"stdout","time":44.564336317,"data":"Requirement already satisfied: audioread\u003e=2.1.9 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (3.1.0)\n"}
+,{"stream_name":"stdout","time":44.565173512,"data":"Requirement already satisfied: numba\u003e=0.51.0 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (0.61.2)\n"}
+,{"stream_name":"stdout","time":44.566622061,"data":"Requirement already satisfied: decorator\u003e=4.3.0 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (5.3.1)\n"}
+,{"stream_name":"stdout","time":44.567585192,"data":"Requirement already satisfied: pooch\u003e=1.1 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (1.9.0)\n"}
+,{"stream_name":"stdout","time":44.568318626,"data":"Requirement already satisfied: soxr\u003e=0.3.2 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (1.1.0)\n"}
+,{"stream_name":"stdout","time":44.569391315,"data":"Requirement already satisfied: lazy_loader\u003e=0.1 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (0.6)\n"}
+,{"stream_name":"stdout","time":44.570204697,"data":"Requirement already satisfied: msgpack\u003e=1.0 in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (1.2.3)\n"}
+,{"stream_name":"stdout","time":44.571209919,"data":"Requirement already satisfied: standard-aifc in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (3.13.0)\n"}
+,{"stream_name":"stdout","time":44.572160515,"data":"Requirement already satisfied: standard-sunau in /usr/local/lib/python3.13/dist-packages (from librosa-\u003eqwen-asr) (3.13.0)\n"}
+,{"stream_name":"stdout","time":44.587015116,"data":"Requirement already satisfied: llvmlite\u003c0.45,\u003e=0.44.0dev0 in /usr/local/lib/python3.13/dist-packages (from numba\u003e=0.51.0-\u003elibrosa-\u003eqwen-asr) (0.44.0)\n"}
+,{"stream_name":"stdout","time":44.592591287,"data":"Requirement already satisfied: platformdirs\u003e=2.5.0 in /usr/local/lib/python3.13/dist-packages (from pooch\u003e=1.1-\u003elibrosa-\u003eqwen-asr) (4.13.5)\n"}
+,{"stream_name":"stdout","time":44.598478738,"data":"Requirement already satisfied: charset_normalizer\u003c4,\u003e=2 in /usr/local/lib/python3.13/dist-packages (from requests-\u003etransformers==4.57.6-\u003eqwen-asr) (3.4.9)\n"}
+,{"stream_name":"stdout","time":44.599685752,"data":"Requirement already satisfied: urllib3\u003c3,\u003e=1.26 in /usr/local/lib/python3.13/dist-packages (from requests-\u003etransformers==4.57.6-\u003eqwen-asr) (2.8.0)\n"}
+,{"stream_name":"stdout","time":44.78752592,"data":"Collecting av (from qwen-omni-utils-\u003eqwen-asr)\n"}
+,{"stream_name":"stdout","time":44.808083112,"data":"  Downloading av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl.metadata (5.0 kB)\n"}
+,{"stream_name":"stdout","time":44.845668878,"data":"Requirement already satisfied: standard-chunk in /usr/local/lib/python3.13/dist-packages (from standard-aifc-\u003elibrosa-\u003eqwen-asr) (3.13.0)\n"}
+,{"stream_name":"stdout","time":44.869302773,"data":"Would install RapidFuzz-3.14.7 accelerate-1.12.0 av-19.0.2 cn2an-0.5.24 dyNET38-2.2 gradio-6.17.3 gradio_client-2.5.0 huggingface_hub-0.36.2 indic_numtowords-1.1.0 jiwer-4.0.0 kaldi_native_fbank-1.23.3 kaldialign-0.12.0 kaldiio-2.18.1 nagisa-0.2.11 pillow-12.3.0 proces-0.1.7 qwen-asr-0.0.6 qwen-omni-utils-0.0.9 silero-vad-6.3 sox-1.5.0 soynlp-0.0.493 tokenizers-0.22.2 transformers-4.57.6 whisper_normalizer-0.1.12 zhconv-1.4.3\n"}
+,{"stream_name":"stdout","time":45.115895637,"data":"Delta packages to cache (25): ['whisper_normalizer==0.1.12', 'qwen-asr==0.0.6', 'accelerate==1.12.0', 'nagisa==0.2.11', 'soynlp==0.0.493', 'transformers==4.57.6', 'huggingface_hub==0.36.2', 'tokenizers==0.22.2', 'silero-vad==6.3', 'kaldiio==2.18.1', 'kaldi_native_fbank==1.23.3', 'kaldialign==0.12.0', 'zhconv==1.4.3', 'jiwer==4.0.0', 'cn2an==0.5.24', 'proces==0.1.7', 'RapidFuzz==3.14.7', 'dyNET38==2.2', 'gradio==6.17.3', 'gradio_client==2.5.0', 'pillow==12.3.0', 'indic_numtowords==1.1.0', 'qwen-omni-utils==0.0.9', 'av==19.0.2', 'sox==1.5.0']\n"}
+,{"stream_name":"stdout","time":45.664139555,"data":"Collecting whisper_normalizer==0.1.12\n"}
+,{"stream_name":"stdout","time":45.66675189,"data":"  Using cached whisper_normalizer-0.1.12-py3-none-any.whl.metadata (7.9 kB)\n"}
+,{"stream_name":"stdout","time":45.676154491,"data":"Collecting qwen-asr==0.0.6\n"}
+,{"stream_name":"stdout","time":45.678346094,"data":"  Using cached qwen_asr-0.0.6-py3-none-any.whl.metadata (61 kB)\n"}
+,{"stream_name":"stdout","time":45.711181684,"data":"Collecting accelerate==1.12.0\n"}
+,{"stream_name":"stdout","time":45.713579066,"data":"  Using cached accelerate-1.12.0-py3-none-any.whl.metadata (19 kB)\n"}
+,{"stream_name":"stdout","time":45.793833668,"data":"Collecting nagisa==0.2.11\n"}
+,{"stream_name":"stdout","time":45.796082874,"data":"  Using cached nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)\n"}
+,{"stream_name":"stdout","time":45.809004455,"data":"Collecting soynlp==0.0.493\n"}
+,{"stream_name":"stdout","time":45.811236272,"data":"  Using cached soynlp-0.0.493-py3-none-any.whl.metadata (24 kB)\n"}
+,{"stream_name":"stdout","time":45.879613722,"data":"Collecting transformers==4.57.6\n"}
+,{"stream_name":"stdout","time":45.882014341,"data":"  Using cached transformers-4.57.6-py3-none-any.whl.metadata (43 kB)\n"}
+,{"stream_name":"stdout","time":46.112498566,"data":"Collecting huggingface_hub==0.36.2\n"}
+,{"stream_name":"stdout","time":46.114771079,"data":"  Using cached huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)\n"}
+,{"stream_name":"stdout","time":46.48907074,"data":"Collecting tokenizers==0.22.2\n"}
+,{"stream_name":"stdout","time":46.491353015,"data":"  Using cached tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)\n"}
+,{"stream_name":"stdout","time":46.500740922,"data":"Collecting silero-vad==6.3\n"}
+,{"stream_name":"stdout","time":46.502942992,"data":"  Using cached silero_vad-6.3-py3-none-any.whl.metadata (11 kB)\n"}
+,{"stream_name":"stdout","time":46.513210421,"data":"Collecting kaldiio==2.18.1\n"}
+,{"stream_name":"stdout","time":46.515363518,"data":"  Using cached kaldiio-2.18.1-py3-none-any.whl.metadata (13 kB)\n"}
+,{"stream_name":"stdout","time":46.711160913,"data":"Collecting kaldi_native_fbank==1.23.3\n"}
+,{"stream_name":"stdout","time":46.713485516,"data":"  Using cached kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.5 kB)\n"}
+,{"stream_name":"stdout","time":46.760894213,"data":"Collecting kaldialign==0.12.0\n"}
+,{"stream_name":"stdout","time":46.763418085,"data":"  Using cached kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)\n"}
+,{"stream_name":"stdout","time":46.770754002,"data":"Collecting zhconv==1.4.3\n"}
+,{"stream_name":"stdout","time":46.772796772,"data":"  Using cached zhconv-1.4.3.tar.gz (211 kB)\n"}
+,{"stream_name":"stdout","time":46.792077361,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":49.401831331,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":49.402879369,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":49.937449054,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":49.939092084,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":50.235462252,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":50.24632275,"data":"Collecting jiwer==4.0.0\n"}
+,{"stream_name":"stdout","time":50.248648035,"data":"  Using cached jiwer-4.0.0-py3-none-any.whl.metadata (3.3 kB)\n"}
+,{"stream_name":"stdout","time":50.262731431,"data":"Collecting cn2an==0.5.24\n"}
+,{"stream_name":"stdout","time":50.264926287,"data":"  Using cached cn2an-0.5.24-py3-none-any.whl.metadata (10 kB)\n"}
+,{"stream_name":"stdout","time":50.272915503,"data":"Collecting proces==0.1.7\n"}
+,{"stream_name":"stdout","time":50.274983417,"data":"  Using cached proces-0.1.7-py3-none-any.whl.metadata (3.3 kB)\n"}
+,{"stream_name":"stdout","time":51.561054837,"data":"Collecting RapidFuzz==3.14.7\n"}
+,{"stream_name":"stdout","time":51.563407492,"data":"  Using cached rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (12 kB)\n"}
+,{"stream_name":"stdout","time":51.581456536,"data":"Collecting dyNET38==2.2\n"}
+,{"stream_name":"stdout","time":51.583807261,"data":"  Using cached dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)\n"}
+,{"stream_name":"stdout","time":51.746518723,"data":"Collecting gradio==6.17.3\n"}
+,{"stream_name":"stdout","time":51.7493228,"data":"  Using cached gradio-6.17.3-py3-none-any.whl.metadata (17 kB)\n"}
+,{"stream_name":"stdout","time":51.787949731,"data":"Collecting gradio_client==2.5.0\n"}
+,{"stream_name":"stdout","time":51.790178641,"data":"  Using cached gradio_client-2.5.0-py3-none-any.whl.metadata (7.1 kB)\n"}
+,{"stream_name":"stdout","time":52.233768664,"data":"Collecting pillow==12.3.0\n"}
+,{"stream_name":"stdout","time":52.236043315,"data":"  Using cached pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)\n"}
+,{"stream_name":"stdout","time":52.244961868,"data":"Collecting indic_numtowords==1.1.0\n"}
+,{"stream_name":"stdout","time":52.247081855,"data":"  Using cached indic_numtowords-1.1.0-py3-none-any.whl.metadata (3.1 kB)\n"}
+,{"stream_name":"stdout","time":52.254364512,"data":"Collecting qwen-omni-utils==0.0.9\n"}
+,{"stream_name":"stdout","time":52.256556483,"data":"  Using cached qwen_omni_utils-0.0.9-py3-none-any.whl.metadata (9.3 kB)\n"}
+,{"stream_name":"stdout","time":52.366730034,"data":"Collecting av==19.0.2\n"}
+,{"stream_name":"stdout","time":52.369132607,"data":"  Using cached av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl.metadata (5.0 kB)\n"}
+,{"stream_name":"stdout","time":52.380564735,"data":"Collecting sox==1.5.0\n"}
+,{"stream_name":"stdout","time":52.382706384,"data":"  Using cached sox-1.5.0.tar.gz (63 kB)\n"}
+,{"stream_name":"stdout","time":52.39932639,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":55.037175571,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":55.038060134,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":55.579647104,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":55.581111339,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":55.881080653,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":56.072006515,"data":"Downloading whisper_normalizer-0.1.12-py3-none-any.whl (36 kB)\n"}
+,{"stream_name":"stdout","time":56.165696685,"data":"Downloading qwen_asr-0.0.6-py3-none-any.whl (141 kB)\n"}
+,{"stream_name":"stdout","time":56.261379384,"data":"Downloading accelerate-1.12.0-py3-none-any.whl (380 kB)\n"}
+,{"stream_name":"stdout","time":56.379695416,"data":"Downloading nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (21.7 MB)\n"}
+,{"stream_name":"stdout","time":58.1628531,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.7/21.7 MB 12.1 MB/s  0:00:01\n"}
+,{"stream_name":"stdout","time":58.196622743,"data":"Downloading soynlp-0.0.493-py3-none-any.whl (416 kB)\n"}
+,{"stream_name":"stdout","time":58.293384805,"data":"Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)\n"}
+,{"stream_name":"stdout","time":59.61444489,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 9.0 MB/s  0:00:01\n"}
+,{"stream_name":"stdout","time":59.647335136,"data":"Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)\n"}
+,{"stream_name":"stdout","time":59.742381384,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 5.0 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":59.774830828,"data":"Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)\n"}
+,{"stream_name":"stdout","time":60.197970455,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 7.8 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":60.235535262,"data":"Downloading silero_vad-6.3-py3-none-any.whl (7.2 MB)\n"}
+,{"stream_name":"stdout","time":61.122220499,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.2/7.2 MB 8.1 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":61.159169284,"data":"Downloading kaldiio-2.18.1-py3-none-any.whl (29 kB)\n"}
+,{"stream_name":"stdout","time":61.217352558,"data":"Downloading kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (549 kB)\n"}
+,{"stream_name":"stdout","time":61.306513311,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 550.0/550.0 kB 5.0 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":61.344969314,"data":"Downloading kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (110 kB)\n"}
+,{"stream_name":"stdout","time":61.417929861,"data":"Downloading jiwer-4.0.0-py3-none-any.whl (23 kB)\n"}
+,{"stream_name":"stdout","time":61.471151087,"data":"Downloading cn2an-0.5.24-py3-none-any.whl (227 kB)\n"}
+,{"stream_name":"stdout","time":61.591818127,"data":"Downloading proces-0.1.7-py3-none-any.whl (137 kB)\n"}
+,{"stream_name":"stdout","time":61.667930643,"data":"Downloading rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.2 MB)\n"}
+,{"stream_name":"stdout","time":62.036262472,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 8.7 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":62.071194215,"data":"Downloading dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.7 MB)\n"}
+,{"stream_name":"stdout","time":62.798466638,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 9.3 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":62.835519041,"data":"Downloading gradio-6.17.3-py3-none-any.whl (32.3 MB)\n"}
+,{"stream_name":"stdout","time":67.961400267,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32.3/32.3 MB 6.3 MB/s  0:00:05\n"}
+,{"stream_name":"stdout","time":67.996051065,"data":"Downloading gradio_client-2.5.0-py3-none-any.whl (59 kB)\n"}
+,{"stream_name":"stdout","time":68.059536462,"data":"Downloading pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)\n"}
+,{"stream_name":"stdout","time":69.040398997,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 7.1 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":69.074902219,"data":"Downloading indic_numtowords-1.1.0-py3-none-any.whl (71 kB)\n"}
+,{"stream_name":"stdout","time":69.137058608,"data":"Downloading qwen_omni_utils-0.0.9-py3-none-any.whl (9.7 kB)\n"}
+,{"stream_name":"stdout","time":69.190735784,"data":"Downloading av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl (35.0 MB)\n"}
+,{"stream_name":"stdout","time":74.135026163,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.0/35.0 MB 7.1 MB/s  0:00:04\n"}
+,{"stream_name":"stdout","time":74.895691974,"data":"Saved /tmp/wheels_raw/whisper_normalizer-0.1.12-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.896441024,"data":"Saved /tmp/wheels_raw/qwen_asr-0.0.6-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.897239426,"data":"Saved /tmp/wheels_raw/accelerate-1.12.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.905430155,"data":"Saved /tmp/wheels_raw/nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.906270586,"data":"Saved /tmp/wheels_raw/soynlp-0.0.493-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.911104878,"data":"Saved /tmp/wheels_raw/transformers-4.57.6-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.911955533,"data":"Saved /tmp/wheels_raw/huggingface_hub-0.36.2-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.914070968,"data":"Saved /tmp/wheels_raw/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.91840925,"data":"Saved /tmp/wheels_raw/silero_vad-6.3-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.919119838,"data":"Saved /tmp/wheels_raw/kaldiio-2.18.1-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.920014169,"data":"Saved /tmp/wheels_raw/kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.920645289,"data":"Saved /tmp/wheels_raw/kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.92131248,"data":"Saved /tmp/wheels_raw/zhconv-1.4.3.tar.gz\n"}
+,{"stream_name":"stdout","time":74.921887835,"data":"Saved /tmp/wheels_raw/jiwer-4.0.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.922593351,"data":"Saved /tmp/wheels_raw/cn2an-0.5.24-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.923203611,"data":"Saved /tmp/wheels_raw/proces-0.1.7-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.925569745,"data":"Saved /tmp/wheels_raw/rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.929580939,"data":"Saved /tmp/wheels_raw/dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.946015589,"data":"Saved /tmp/wheels_raw/gradio-6.17.3-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.946721362,"data":"Saved /tmp/wheels_raw/gradio_client-2.5.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.950691582,"data":"Saved /tmp/wheels_raw/pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.951406797,"data":"Saved /tmp/wheels_raw/indic_numtowords-1.1.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.951984893,"data":"Saved /tmp/wheels_raw/qwen_omni_utils-0.0.9-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":74.968993397,"data":"Saved /tmp/wheels_raw/av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":74.96972036,"data":"Saved /tmp/wheels_raw/sox-1.5.0.tar.gz\n"}
+,{"stream_name":"stdout","time":74.969986153,"data":"Successfully downloaded whisper_normalizer qwen-asr accelerate nagisa soynlp transformers huggingface_hub tokenizers silero-vad kaldiio kaldi_native_fbank kaldialign zhconv jiwer cn2an proces RapidFuzz dyNET38 gradio gradio_client pillow indic_numtowords qwen-omni-utils av sox\n"}
+,{"stream_name":"stdout","time":75.223504391,"data":"Building wheel from sdist: sox-1.5.0.tar.gz\n"}
+,{"stream_name":"stdout","time":75.743706422,"data":"Processing /tmp/wheels_raw/sox-1.5.0.tar.gz\n"}
+,{"stream_name":"stdout","time":75.765087942,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":78.367472762,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":78.368561888,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":78.908586611,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":78.910229009,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":79.209960151,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":79.215418193,"data":"Building wheels for collected packages: sox\n"}
+,{"stream_name":"stdout","time":79.216763131,"data":"  Building wheel for sox (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":79.578651394,"data":"  Building wheel for sox (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":79.579797629,"data":"  Created wheel for sox: filename=sox-1.5.0-py3-none-any.whl size=40128 sha256=c4b34b1236aa898da3765d544400c24cd099eecc63b77e6f13227b5fe312cf62\n"}
+,{"stream_name":"stdout","time":79.580140603,"data":"  Stored in directory: /root/.cache/pip/wheels/fe/a6/be/53c7c92fbce56cfbb5745239d712d1e09aa827a5c890bf1158\n"}
+,{"stream_name":"stdout","time":79.58405916,"data":"Successfully built sox\n"}
+,{"stream_name":"stdout","time":79.683492163,"data":"Building wheel from sdist: zhconv-1.4.3.tar.gz\n"}
+,{"stream_name":"stdout","time":80.199490234,"data":"Processing /tmp/wheels_raw/zhconv-1.4.3.tar.gz\n"}
+,{"stream_name":"stdout","time":80.22334174,"data":"  Installing build dependencies: started\n"}
+,{"stream_name":"stdout","time":82.928024821,"data":"  Installing build dependencies: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":82.929112291,"data":"  Getting requirements to build wheel: started\n"}
+,{"stream_name":"stdout","time":83.467239851,"data":"  Getting requirements to build wheel: finished with status 'done'\n"}
+,{"stream_name":"stdout","time":83.468930506,"data":"  Preparing metadata (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":83.772071697,"data":"  Preparing metadata (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":83.776566117,"data":"Building wheels for collected packages: zhconv\n"}
+,{"stream_name":"stdout","time":83.777764197,"data":"  Building wheel for zhconv (pyproject.toml): started\n"}
+,{"stream_name":"stdout","time":84.189078704,"data":"  Building wheel for zhconv (pyproject.toml): finished with status 'done'\n"}
+,{"stream_name":"stdout","time":84.190926346,"data":"  Created wheel for zhconv: filename=zhconv-1.4.3-py2.py3-none-any.whl size=208957 sha256=66b627a0aebd4bf1b00ceab1790415e732004f36df965bb1e1c8405e203a237e\n"}
+,{"stream_name":"stdout","time":84.191224896,"data":"  Stored in directory: /root/.cache/pip/wheels/80/e0/c0/f4c3455e6288b7de9a8417bf733d53300a880fc2d5489a72d3\n"}
+,{"stream_name":"stdout","time":84.195483549,"data":"Successfully built zhconv\n"}
+,{"stream_name":"stdout","time":84.29361818,"data":"Offline wheels ready (25): ['accelerate-1.12.0-py3-none-any.whl', 'av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl', 'cn2an-0.5.24-py3-none-any.whl', 'dynet38-2.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl', 'gradio-6.17.3-py3-none-any.whl', 'gradio_client-2.5.0-py3-none-any.whl', 'huggingface_hub-0.36.2-py3-none-any.whl', 'indic_numtowords-1.1.0-py3-none-any.whl', 'jiwer-4.0.0-py3-none-any.whl', 'kaldi_native_fbank-1.23.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl', 'kaldialign-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl', 'kaldiio-2.18.1-py3-none-any.whl', 'nagisa-0.2.11-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl', 'pillow-12.3.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl', 'proces-0.1.7-py3-none-any.whl', 'qwen_asr-0.0.6-py3-none-any.whl', 'qwen_omni_utils-0.0.9-py3-none-any.whl', 'rapidfuzz-3.14.7-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl', 'silero_vad-6.3-py3-none-any.whl', 'sox-1.5.0-py3-none-any.whl', 'soynlp-0.0.493-py3-none-any.whl', 'tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl', 'transformers-4.57.6-py3-none-any.whl', 'whisper_normalizer-0.1.12-py3-none-any.whl', 'zhconv-1.4.3-py2.py3-none-any.whl']\n"}
+,{"stream_name":"stdout","time":158.714796118,"data":"VERIFY_OK transformers=4.57.6 torch=2.11.0+cpu\n"}
+,{"stream_name":"stdout","time":158.71484372,"data":"\n"}
+,{"stream_name":"stdout","time":158.714865744,"data":"=== 4. Download FireRedASR2-AED Weights \u0026 FireRedASR2S Code ===\n"}
+,{"stream_name":"stderr","time":177.430486496,"data":"\rFetching 7 files:   0%|          | 0/7 [00:00\u003c?, ?it/s]\rFetching 7 files:  14%|█▍        | 1/7 [00:00\u003c00:01,  3.05it/s]\rFetching 7 files:  86%|████████▌ | 6/7 [00:18\u003c00:03,  3.20s/it]\rFetching 7 files: 100%|██████████| 7/7 [00:18\u003c00:00,  2.62s/it]\n"}
+,{"stream_name":"stderr","time":189.483856918,"data":"/tmp/asr_v2_bundle_93ff5e480eb5/src/jobs/prepare_models.py:258: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":189.483895171,"data":"  tf.extractall(\"/tmp/firered_src_extract\")\n"}
+,{"stream_name":"stdout","time":195.391975836,"data":"FireRedAsr2 import verified!\n"}
+,{"stream_name":"stdout","time":195.392014739,"data":"\n"}
+,{"stream_name":"stdout","time":195.392022012,"data":"=== 5. Verify Kaggle Qwen3-ASR-1.7B Model Mount ===\n"}
+,{"stream_name":"stdout","time":195.468699718,"data":"Found mounted Kaggle Qwen3-ASR-1.7B at: /kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1\n"}
+,{"stream_name":"stderr","time":249.704375511,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":249.704420457,"data":"I0000 00:00:1796352762.536496       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":252.948343277,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":252.948379742,"data":"I0000 00:00:1796352765.780423       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":254.025341935,"data":"2026-12-04 02:52:46,857 (intmm:23) WARNING: Warning: Detected no triton, on systems without Triton certain kernels will not work\n"}
+,{"stream_name":"stdout","time":279.973404364,"data":"\n"}
+,{"stream_name":"stdout","time":279.973626216,"data":"Saved /kaggle/working/model_manifest.json (26571 bytes)\n"}
+,{"stream_name":"stdout","time":279.973634353,"data":"ASR_PREPARE_MODELS_DONE\n"}
+,{"stream_name":"stderr","time":286.756976359,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":286.75702336,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":287.122340779,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":287.122382027,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":288.192868407,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":288.977156349,"data":"[NbConvertApp] Writing 285155 bytes to __results__.html\n"}
+]

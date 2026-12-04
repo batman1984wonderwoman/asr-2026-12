@@ -1,0 +1,12 @@
+{
+  "model": {
+    "slug": "google/gemini-3.8-flash"
+  },
+  "requests": 312,
+  "inputTokens": 70759,
+  "outputTokens": 26634,
+  "inputTokensCostNanodollars": 53069250,
+  "outputTokensCostNanodollars": 99877500,
+  "cost_usd": 0.15294675,
+  "used_for_scoring": false
+}

@@ -1,0 +1,170 @@
+{
+  "total_samples": 996,
+  "total_duration_s": 10308.73,
+  "smoke_count": 20,
+  "by_dataset": {
+    "finch_short": {
+      "count": 300,
+      "total_duration_s": 2917.34,
+      "gt_35s_count": 0,
+      "le_35s_count": 300
+    },
+    "finch_long": {
+      "count": 60,
+      "total_duration_s": 2359.74,
+      "gt_35s_count": 40,
+      "le_35s_count": 20
+    },
+    "aishell4_test36": {
+      "count": 36,
+      "total_duration_s": 1256.36,
+      "gt_35s_count": 16,
+      "le_35s_count": 20
+    },
+    "speechio_musan": {
+      "count": 600,
+      "total_duration_s": 3775.29,
+      "gt_35s_count": 0,
+      "le_35s_count": 600
+    }
+  },
+  "speechio_anchor_check": {
+    "real_count": 400,
+    "total_count": 600,
+    "split_counts": {
+      "dev": 104,
+      "test": 296
+    },
+    "expected_split_counts": {
+      "dev": 104,
+      "test": 296
+    },
+    "cell7_5_samples": {
+      "speechio_zh00010_014": {
+        "found": true,
+        "split_match": true,
+        "dur_actual": 7.81,
+        "dur_expected": 7.81,
+        "ref_match": true
+      },
+      "speechio_zh00010_008": {
+        "found": true,
+        "split_match": true,
+        "dur_actual": 8.11,
+        "dur_expected": 8.11,
+        "ref_match": true
+      },
+      "speechio_zh00010_009": {
+        "found": true,
+        "split_match": true,
+        "dur_actual": 8.53,
+        "dur_expected": 8.53,
+        "ref_match": true
+      },
+      "speechio_zh00010_001": {
+        "found": true,
+        "split_match": true,
+        "dur_actual": 2.66,
+        "dur_expected": 2.66,
+        "ref_match": true
+      },
+      "speechio_zh00010_006": {
+        "found": true,
+        "split_match": true,
+        "dur_actual": 8.73,
+        "dur_expected": 8.73,
+        "ref_match": true
+      }
+    },
+    "p0_60_total_dur_s": 450.1,
+    "p0_60_expected_dur_s": 450.1,
+    "p0_60_strict_chars": 2250,
+    "p0_60_expected_chars": 2250,
+    "p1_excluded_parent_ids": [
+      "speechio_zh00007_029",
+      "speechio_zh00007_054",
+      "speechio_zh00007_058",
+      "speechio_zh00007_076",
+      "speechio_zh00009_015",
+      "speechio_zh00009_021",
+      "speechio_zh00009_036",
+      "speechio_zh00009_044",
+      "speechio_zh00010_004",
+      "speechio_zh00010_015"
+    ]
+  },
+  "finch_meta": {
+    "total_recordings": 49,
+    "long_pool_recordings": [
+      "FIN-CH#18a71b650b98",
+      "FIN-CH#1f34f1bde2e0",
+      "FIN-CH#266d1a1a70e9",
+      "FIN-CH#540dcdd8c116",
+      "FIN-CH#5d1121a9270a",
+      "FIN-CH#64b680396761",
+      "FIN-CH#807e8cda8536",
+      "FIN-CH#81f3e303dd63",
+      "FIN-CH#85b82da2b250",
+      "FIN-CH#8ba002ac3f4b",
+      "FIN-CH#9ffa1e9e50fe",
+      "FIN-CH#c7a18e190640",
+      "FIN-CH#cfc028d17564",
+      "FIN-CH#fc096b9a582a",
+      "FIN-CH#fe9ec6f7a2e8"
+    ],
+    "short_pool_recordings": [
+      "FIN-CH#17e5a70e9092",
+      "FIN-CH#24c0038780bc",
+      "FIN-CH#344560b82dab",
+      "FIN-CH#347870c77489",
+      "FIN-CH#3723cd11bb86",
+      "FIN-CH#3a471ad6b80b",
+      "FIN-CH#406b037cfd45",
+      "FIN-CH#427b111d2677",
+      "FIN-CH#4ee2e6dda73c",
+      "FIN-CH#532cb5bc1cfc",
+      "FIN-CH#5531b3952e73",
+      "FIN-CH#58804e395383",
+      "FIN-CH#634f989ef5c4",
+      "FIN-CH#742ec39ca145",
+      "FIN-CH#7bfce493e6d1",
+      "FIN-CH#7e9c31d5df17",
+      "FIN-CH#83a6a414aafe",
+      "FIN-CH#871fffd187be",
+      "FIN-CH#8d3dbe83d266",
+      "FIN-CH#a501096c5dcf",
+      "FIN-CH#ac5e2115f457",
+      "FIN-CH#b3289507a3f8",
+      "FIN-CH#c4ce274d697c",
+      "FIN-CH#c8dcc584e012",
+      "FIN-CH#c974472e712c",
+      "FIN-CH#d095ae673fc7",
+      "FIN-CH#dafcf023c6f9",
+      "FIN-CH#dc1981b3ae4b",
+      "FIN-CH#dc7686a4a642",
+      "FIN-CH#df047f7e581f",
+      "FIN-CH#e69cdbed24c7",
+      "FIN-CH#ed0ba4f7f83f",
+      "FIN-CH#f3a07a8611b4",
+      "FIN-CH#f9e0b312f7d4"
+    ],
+    "long_count": 60,
+    "long_buckets": {
+      "45-60s": 20,
+      "35-45s": 20,
+      "20-35s": 20
+    },
+    "long_candidates_before_vad": 2553,
+    "long_vad_rejected": 83,
+    "short_count": 300,
+    "short_entity_samples": 108,
+    "long_entity_samples": 48
+  },
+  "upstream_commits": {
+    "speechio_test": "bdba6aa3daeddb2996eaa31c44bbdf633a07a31f",
+    "musan": "76f9882cfa4475efe11508ac9aa32722f84ca5b7",
+    "gigaspeechbench_data": "55ce5222f21f314759f5bfe8212eff34cd730aa2",
+    "aishell4": "aada72727856313b19d4a030383c426364931dbf"
+  },
+  "manifest_sha256": "49ac8ca61240dd9ce1de3e8135cf6217dffe4bf0d249013f106fda80c7d748ea"
+}

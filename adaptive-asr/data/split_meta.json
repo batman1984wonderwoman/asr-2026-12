@@ -1,0 +1,29 @@
+{
+  "dataset": "AISHELL-4/test",
+  "dev_recordings": [
+    "L_R003S01C02",
+    "L_R003S04C02",
+    "L_R004S01C01",
+    "M_R003S02C01",
+    "M_R003S05C01",
+    "S_R003S01C01",
+    "S_R004S01C01",
+    "S_R004S03C01"
+  ],
+  "frozen_test_recordings": [
+    "L_R003S02C02",
+    "L_R004S02C01",
+    "L_R004S03C01",
+    "L_R004S06C01",
+    "M_R003S01C01",
+    "M_R003S04C01",
+    "S_R003S02C01",
+    "S_R003S03C01",
+    "S_R003S04C01",
+    "S_R004S02C01",
+    "S_R004S04C01"
+  ],
+  "dev_count": 22,
+  "dev_pool_total": 42,
+  "frozen_test_pool_total": 36
+}

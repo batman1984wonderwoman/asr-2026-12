@@ -1,0 +1,31 @@
+[{"stream_name":"stdout","time":35.260775358,"data":"Offline packages installed {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":65.591337617,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":65.591381217,"data":"I0000 00:00:1796376112.034122       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":119.748143558,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:42\u003c00:42, 42.61s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:46\u003c00:00, 19.55s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:46\u003c00:00, 23.01s/it]\n"}
+,{"stream_name":"stderr","time":119.757331667,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":127.970481903,"data":"CAV scoring parity with ordinary Thinker: 0.00002 nats max\n"}
+,{"stream_name":"stdout","time":128.28142632,"data":"screen: 1/160, elapsed 0.0 min\n"}
+,{"stream_name":"stdout","time":131.379754628,"data":"screen: 11/160, elapsed 0.1 min\n"}
+,{"stream_name":"stdout","time":134.311242048,"data":"screen: 21/160, elapsed 0.1 min\n"}
+,{"stream_name":"stdout","time":148.157201694,"data":"screen: 31/160, elapsed 0.3 min\n"}
+,{"stream_name":"stdout","time":164.345359481,"data":"screen: 41/160, elapsed 0.6 min\n"}
+,{"stream_name":"stdout","time":188.825049398,"data":"screen: 51/160, elapsed 1.0 min\n"}
+,{"stream_name":"stdout","time":216.095387427,"data":"screen: 61/160, elapsed 1.5 min\n"}
+,{"stream_name":"stdout","time":232.049513723,"data":"screen: 71/160, elapsed 1.7 min\n"}
+,{"stream_name":"stdout","time":254.001883106,"data":"screen: 81/160, elapsed 2.1 min\n"}
+,{"stream_name":"stdout","time":273.165992521,"data":"screen: 91/160, elapsed 2.4 min\n"}
+,{"stream_name":"stdout","time":302.308292483,"data":"screen: 101/160, elapsed 2.9 min\n"}
+,{"stream_name":"stdout","time":305.172277951,"data":"screen: 111/160, elapsed 3.0 min\n"}
+,{"stream_name":"stdout","time":307.304116758,"data":"screen: 121/160, elapsed 3.0 min\n"}
+,{"stream_name":"stdout","time":308.851967333,"data":"screen: 131/160, elapsed 3.0 min\n"}
+,{"stream_name":"stdout","time":310.632718876,"data":"screen: 141/160, elapsed 3.0 min\n"}
+,{"stream_name":"stdout","time":313.140482337,"data":"screen: 151/160, elapsed 3.1 min\n"}
+,{"stream_name":"stdout","time":315.270496885,"data":"screen: 160/160, elapsed 3.1 min\n"}
+,{"stream_name":"stdout","time":315.275357287,"data":"ASR_RESEARCH_V3_DONE\n"}
+,{"stream_name":"stderr","time":324.495951289,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":324.495984829,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":324.744164676,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":324.744216061,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":325.569904233,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":326.073112543,"data":"[NbConvertApp] Writing 375656 bytes to __results__.html\n"}
+]

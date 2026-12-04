@@ -1,0 +1,14 @@
+{
+  "same_order_consensus": 295,
+  "g1": 311,
+  "swapped_consensus": 293,
+  "same_order_second_disagreed": 13,
+  "same_order_second_double_adopted": 43,
+  "swapped_second_disagreed": 32,
+  "swapped_second_double_adopted": 31,
+  "spans": 90,
+  "n": 38,
+  "cost_nanodollars": 4277600,
+  "tokens_in": 9417,
+  "tokens_out": 581
+}

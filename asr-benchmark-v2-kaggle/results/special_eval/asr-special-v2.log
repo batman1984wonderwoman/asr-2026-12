@@ -1,0 +1,138 @@
+[{"stream_name":"stdout","time":47.460858437,"data":"Offline wheels installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":87.13969722,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":87.139735947,"data":"I0000 00:00:1796356554.734677       8 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":96.76760817,"data":"Explicitly excluding 10 P1 parent IDs: ['speechio_zh00007_029', 'speechio_zh00007_054', 'speechio_zh00007_058', 'speechio_zh00007_076', 'speechio_zh00009_015', 'speechio_zh00009_021', 'speechio_zh00009_036', 'speechio_zh00009_044', 'speechio_zh00010_004', 'speechio_zh00010_015']\n"}
+,{"stream_name":"stdout","time":96.76892854,"data":"RMS parents: 30 (15 normal + 15 natural low), Batch set: 32\n"}
+,{"stream_name":"stderr","time":151.639011705,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:47\u003c00:47, 47.30s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:51\u003c00:00, 22.14s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:51\u003c00:00, 25.91s/it]\n"}
+,{"stream_name":"stderr","time":151.6525569,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stderr","time":442.864794283,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":445.105756317,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":446.180296303,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":447.106588105,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":448.182358519,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":449.091459991,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":449.60203541,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":451.863172534,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":452.84377734,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":453.789716704,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":455.114974275,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":455.868902913,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":456.632754849,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":459.521508768,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":463.829083124,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":466.566998258,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":470.434101863,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":474.901037583,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":480.462384137,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":486.960092709,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":491.861336574,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":495.059594342,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":498.386083025,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":507.838076984,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":513.533670201,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":518.599151274,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":524.110042909,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":532.057891319,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":537.929746818,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":545.978464753,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":553.642761445,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":559.416727774,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stdout","time":568.528906642,"data":"[Qwen Batch=1] wall=125.67s | throughput=6.20x | VRAM=4.195GB\n"}
+,{"stream_name":"stderr","time":568.964525369,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":571.52721827,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":573.927728231,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":575.511684421,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":580.392664783,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":587.615238047,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":598.053156117,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":607.236075212,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stdout","time":617.189227905,"data":"[Qwen Batch=4] wall=48.24s | throughput=16.15x | VRAM=4.9223GB\n"}
+,{"stream_name":"stderr","time":617.721568066,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":620.626482161,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":626.2339052,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stderr","time":637.996705229,"data":"Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.\n"}
+,{"stream_name":"stdout","time":649.270440278,"data":"[Qwen Batch=8] wall=31.62s | throughput=24.64x | VRAM=6.0334GB\n"}
+,{"stream_name":"stdout","time":1799.383605142,"data":"[FireRed Batch=1] wall=420.90s | throughput=1.85x | VRAM=9.3051GB\n"}
+,{"stream_name":"stdout","time":2417.058287602,"data":"[FireRed Batch=4] wall=617.19s | throughput=1.26x | VRAM=12.3361GB\n"}
+,{"stream_name":"stderr","time":2525.711321823,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2525.713192592,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/asr.py\", line 119, in transcribe\n"}
+,{"stream_name":"stderr","time":2525.713210715,"data":"    hyps = self.model.transcribe(\n"}
+,{"stream_name":"stderr","time":2525.71321528,"data":"        feats, lengths,\n"}
+,{"stream_name":"stderr","time":2525.713219704,"data":"    ...\u003c8 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2525.713224,"data":"        self.config.elm_weight\n"}
+,{"stream_name":"stderr","time":2525.713228577,"data":"    )\n"}
+,{"stream_name":"stderr","time":2525.713250943,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/fireredasr_aed.py\", line 39, in transcribe\n"}
+,{"stream_name":"stderr","time":2525.713257318,"data":"    enc_outputs, enc_lengths, enc_mask = self.encoder(padded_input, input_lengths)\n"}
+,{"stream_name":"stderr","time":2525.713263829,"data":"                                         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.713286661,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2525.713292632,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.713298091,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.713302761,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2525.713307514,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.713312445,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 39, in forward\n"}
+,{"stream_name":"stderr","time":2525.713318544,"data":"    enc_output = enc_layer(enc_output, pos_emb, slf_attn_mask=src_mask,\n"}
+,{"stream_name":"stderr","time":2525.713323304,"data":"                           pad_mask=src_mask)\n"}
+,{"stream_name":"stderr","time":2525.713328194,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2525.713334001,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.713338947,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.713343747,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2525.713349228,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.71335417,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 69, in forward\n"}
+,{"stream_name":"stderr","time":2525.71335943,"data":"    out = self.mhsa(out, out, out, pos_emb, mask=slf_attn_mask)[0]\n"}
+,{"stream_name":"stderr","time":2525.713364503,"data":"          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.71338184,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2525.713385983,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.713389428,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.713394334,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2525.713398006,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2525.713401867,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 321, in forward\n"}
+,{"stream_name":"stderr","time":2525.713406035,"data":"    output, attn = self.attention.forward_attention(attn_scores, v, mask=mask)\n"}
+,{"stream_name":"stderr","time":2525.713410139,"data":"                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2525.713414221,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 265, in forward_attention\n"}
+,{"stream_name":"stderr","time":2525.713418717,"data":"    attn = attn.masked_fill(mask, -self.INF)\n"}
+,{"stream_name":"stderr","time":2525.713425121,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 956.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 958.81 MiB is free. Including non-PyTorch memory, this process has 13.62 GiB memory in use. Of the allocated memory 12.39 GiB is allocated by PyTorch, and 1.11 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":2526.852337111,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2526.853735346,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/asr.py\", line 119, in transcribe\n"}
+,{"stream_name":"stderr","time":2526.853769891,"data":"    hyps = self.model.transcribe(\n"}
+,{"stream_name":"stderr","time":2526.853774833,"data":"        feats, lengths,\n"}
+,{"stream_name":"stderr","time":2526.853778199,"data":"    ...\u003c8 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2526.853782244,"data":"        self.config.elm_weight\n"}
+,{"stream_name":"stderr","time":2526.853786049,"data":"    )\n"}
+,{"stream_name":"stderr","time":2526.853789136,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/fireredasr_aed.py\", line 39, in transcribe\n"}
+,{"stream_name":"stderr","time":2526.853793126,"data":"    enc_outputs, enc_lengths, enc_mask = self.encoder(padded_input, input_lengths)\n"}
+,{"stream_name":"stderr","time":2526.853796367,"data":"                                         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2526.853799637,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2526.853802924,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853806106,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2526.853809409,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2526.853823444,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853826829,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 39, in forward\n"}
+,{"stream_name":"stderr","time":2526.853830689,"data":"    enc_output = enc_layer(enc_output, pos_emb, slf_attn_mask=src_mask,\n"}
+,{"stream_name":"stderr","time":2526.853833942,"data":"                           pad_mask=src_mask)\n"}
+,{"stream_name":"stderr","time":2526.853837017,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2526.85384036,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853843452,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2526.853846469,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2526.853850403,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853853958,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 69, in forward\n"}
+,{"stream_name":"stderr","time":2526.853857363,"data":"    out = self.mhsa(out, out, out, pos_emb, mask=slf_attn_mask)[0]\n"}
+,{"stream_name":"stderr","time":2526.853860617,"data":"          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2526.853863756,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2526.85386715,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853870635,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2526.853875536,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2526.853878719,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2526.853881837,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 316, in forward\n"}
+,{"stream_name":"stderr","time":2526.853885444,"data":"    matrix_bd = self._rel_shift(matrix_bd)\n"}
+,{"stream_name":"stderr","time":2526.853888816,"data":"  File \"/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models/fireredasr2s_repo/fireredasr2s/fireredasr2/models/module/conformer_encoder.py\", line 292, in _rel_shift\n"}
+,{"stream_name":"stderr","time":2526.853892741,"data":"    x_padded = torch.cat([zero_pad, x], dim=-1)\n"}
+,{"stream_name":"stderr","time":2526.853896351,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.99 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.75 GiB is free. Including non-PyTorch memory, this process has 12.81 GiB memory in use. Of the allocated memory 11.65 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":2526.863127539,"data":"[FireRed Batch=8] wall=109.34s | throughput=7.13x | VRAM=13.3182GB\n"}
+,{"stream_name":"stdout","time":2526.868491382,"data":"ASR_SPECIAL_V2_DONE\n"}
+,{"stream_name":"stderr","time":2540.40646363,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2540.406493662,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2540.779128506,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2540.779155977,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2541.769054222,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2542.285770169,"data":"[NbConvertApp] Writing 302831 bytes to __results__.html\n"}
+]

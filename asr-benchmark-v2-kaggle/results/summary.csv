@@ -1,0 +1,4 @@
+scheme,n_samples,overall_strict_cer_pct,overall_normnum_cer_v2_pct,speechio_normnum_v2_pct,finch_short_normnum_v2_pct,finch_short_bcer_pct,finch_short_hw_recall_pct,finch_long_normnum_v2_pct,finch_long_derived_bcer_pct,aishell4_reg_normnum_v2_pct,gt35s_normnum_v2_pct,mean_latency_s,p95_latency_s,rtf_equiv,gt35s_mean_latency_s,peak_vram_alloc_gb,peak_vram_reserved_gb,missing_output,empty_output,truncation,exception
+qwen_native,996,3.5023,3.5091,4.5676,2.3513,5.0992,94.9008,1.911,2.5229,7.4506,3.2219,1.8612,5.8282,0.1798,7.6149,4.2523,4.4863,0,0,0,0
+qwen_g1,996,3.4541,3.4666,4.5676,2.3513,5.0992,94.9008,1.7921,4.3578,7.2935,3.0424,1.8918,6.3014,0.1828,8.1586,4.2523,4.4863,0,0,0,0
+firered_aed,996,3.3116,3.32,4.0606,2.2218,4.3909,95.6091,2.482,3.4404,6.2837,3.5155,4.3821,24.1137,0.4234,38.6993,5.8373,7.7988,0,0,0,0
