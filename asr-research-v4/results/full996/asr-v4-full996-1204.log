@@ -1,0 +1,36 @@
+[{"stream_name":"stdout","time":35.997856105,"data":"Offline packages installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":62.927493875,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":62.927518309,"data":"I0000 00:00:1796411929.024787       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":70.337290137,"data":"Loaded stage=full996, n=996\n"}
+,{"stream_name":"stderr","time":113.031009909,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:37\u003c00:37, 37.83s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 18.21s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 21.15s/it]\n"}
+,{"stream_name":"stderr","time":113.040829297,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":120.984315661,"data":"Warmup \u0026 batched sanity check OK!\n"}
+,{"stream_name":"stdout","time":121.981348515,"data":"[full996] 1/996 done, elapsed 0.0 min\n"}
+,{"stream_name":"stdout","time":305.216307104,"data":"[full996] 51/996 done, elapsed 3.1 min\n"}
+,{"stream_name":"stdout","time":516.981157836,"data":"[full996] 101/996 done, elapsed 6.6 min\n"}
+,{"stream_name":"stdout","time":690.202346737,"data":"[full996] 151/996 done, elapsed 9.5 min\n"}
+,{"stream_name":"stdout","time":895.088996153,"data":"[full996] 201/996 done, elapsed 12.9 min\n"}
+,{"stream_name":"stdout","time":1061.203871824,"data":"[full996] 251/996 done, elapsed 15.7 min\n"}
+,{"stream_name":"stdout","time":1250.438575915,"data":"[full996] 301/996 done, elapsed 18.8 min\n"}
+,{"stream_name":"stdout","time":2286.275209564,"data":"[full996] 351/996 done, elapsed 36.1 min\n"}
+,{"stream_name":"stdout","time":2874.131199357,"data":"[full996] 401/996 done, elapsed 45.9 min\n"}
+,{"stream_name":"stdout","time":3022.714901043,"data":"[full996] 451/996 done, elapsed 48.4 min\n"}
+,{"stream_name":"stdout","time":3151.028687071,"data":"[full996] 501/996 done, elapsed 50.5 min\n"}
+,{"stream_name":"stdout","time":3278.019185846,"data":"[full996] 551/996 done, elapsed 52.6 min\n"}
+,{"stream_name":"stdout","time":3405.672185666,"data":"[full996] 601/996 done, elapsed 54.7 min\n"}
+,{"stream_name":"stdout","time":3539.45959785,"data":"[full996] 651/996 done, elapsed 57.0 min\n"}
+,{"stream_name":"stdout","time":3662.295650868,"data":"[full996] 701/996 done, elapsed 59.0 min\n"}
+,{"stream_name":"stdout","time":3775.485537294,"data":"[full996] 751/996 done, elapsed 60.9 min\n"}
+,{"stream_name":"stdout","time":3877.3552964,"data":"[full996] 801/996 done, elapsed 62.6 min\n"}
+,{"stream_name":"stdout","time":4024.286582974,"data":"[full996] 851/996 done, elapsed 65.1 min\n"}
+,{"stream_name":"stdout","time":4141.5337867,"data":"[full996] 901/996 done, elapsed 67.0 min\n"}
+,{"stream_name":"stdout","time":4261.527031175,"data":"[full996] 951/996 done, elapsed 69.0 min\n"}
+,{"stream_name":"stdout","time":4349.64814484,"data":"[full996] 996/996 done, elapsed 70.5 min\n"}
+,{"stream_name":"stdout","time":4349.652431555,"data":"ASR_RESEARCH_V4_FULL996_DONE\n"}
+,{"stream_name":"stderr","time":4358.258782881,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4358.258816286,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4358.489796421,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4358.489826518,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4359.359194863,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4359.857289035,"data":"[NbConvertApp] Writing 313377 bytes to __results__.html\n"}
+]

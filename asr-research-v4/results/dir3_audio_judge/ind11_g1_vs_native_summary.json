@@ -1,0 +1,101 @@
+{
+  "name": "ind11_g1_vs_native",
+  "n_clips": 11,
+  "n_spans": 11,
+  "cost_text_usd": 0.001394,
+  "cost_audio_usd": 0.003288,
+  "span_accuracy": {
+    "text_single": {
+      "correct": 8,
+      "wrong": 3,
+      "directional": 11,
+      "acc_pct": 72.73
+    },
+    "text_swap": {
+      "correct": 8,
+      "wrong": 3,
+      "directional": 11,
+      "acc_pct": 72.73
+    },
+    "audio_single": {
+      "correct": 8,
+      "wrong": 3,
+      "directional": 11,
+      "acc_pct": 72.73
+    },
+    "audio_swap": {
+      "correct": 8,
+      "wrong": 3,
+      "directional": 11,
+      "acc_pct": 72.73
+    }
+  },
+  "utterance_metrics": {
+    "base": {
+      "edits": 63,
+      "cer_pct": 3.326,
+      "delta_vs_base": 0,
+      "wtl_vs_base": [
+        0,
+        11,
+        0
+      ],
+      "accepted_spans": 0
+    },
+    "alt": {
+      "edits": 69,
+      "cer_pct": 3.643,
+      "delta_vs_base": 6,
+      "wtl_vs_base": [
+        1,
+        5,
+        5
+      ],
+      "accepted_spans": 0
+    },
+    "text_single": {
+      "edits": 63,
+      "cer_pct": 3.326,
+      "delta_vs_base": 0,
+      "wtl_vs_base": [
+        2,
+        7,
+        2
+      ],
+      "accepted_spans": 4
+    },
+    "text_swap": {
+      "edits": 63,
+      "cer_pct": 3.326,
+      "delta_vs_base": 0,
+      "wtl_vs_base": [
+        2,
+        7,
+        2
+      ],
+      "accepted_spans": 4
+    },
+    "audio_single": {
+      "edits": 63,
+      "cer_pct": 3.326,
+      "delta_vs_base": 0,
+      "wtl_vs_base": [
+        2,
+        7,
+        2
+      ],
+      "accepted_spans": 6
+    },
+    "audio_swap": {
+      "edits": 63,
+      "cer_pct": 3.326,
+      "delta_vs_base": 0,
+      "wtl_vs_base": [
+        2,
+        7,
+        2
+      ],
+      "accepted_spans": 4
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":13.039171122,"data":"Mounted prep=/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models, model_dir=/kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1\n"}
+,{"stream_name":"stdout","time":34.800661146,"data":"Offline packages installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":59.332053366,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":59.332081352,"data":"I0000 00:00:1796389172.593670       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":68.255380545,"data":"Loaded independent mount 'independent_60': 60 samples\n"}
+,{"stream_name":"stdout","time":68.255427953,"data":"Loaded independent mount 'independent_medium_24': 24 samples\n"}
+,{"stream_name":"stderr","time":109.905288691,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:37\u003c00:37, 37.14s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:40\u003c00:00, 17.31s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:40\u003c00:00, 20.28s/it]\n"}
+,{"stream_name":"stderr","time":109.914103246,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":120.30342155,"data":"[holdout_all] 1/84 done, elapsed 0.1 min\n"}
+,{"stream_name":"stdout","time":278.196001278,"data":"[holdout_all] 11/84 done, elapsed 2.7 min\n"}
+,{"stream_name":"stdout","time":467.965128994,"data":"[holdout_all] 21/84 done, elapsed 5.9 min\n"}
+,{"stream_name":"stdout","time":680.528674347,"data":"[holdout_all] 31/84 done, elapsed 9.4 min\n"}
+,{"stream_name":"stdout","time":942.577448053,"data":"[holdout_all] 41/84 done, elapsed 13.8 min\n"}
+,{"stream_name":"stdout","time":1080.926233095,"data":"[holdout_all] 51/84 done, elapsed 16.1 min\n"}
+,{"stream_name":"stdout","time":1222.916110235,"data":"[holdout_all] 61/84 done, elapsed 18.4 min\n"}
+,{"stream_name":"stdout","time":1376.662322339,"data":"[holdout_all] 71/84 done, elapsed 21.0 min\n"}
+,{"stream_name":"stdout","time":1528.085870886,"data":"[holdout_all] 81/84 done, elapsed 23.5 min\n"}
+,{"stream_name":"stdout","time":1564.81789749,"data":"[holdout_all] 84/84 done, elapsed 24.1 min\n"}
+,{"stream_name":"stdout","time":1564.822795269,"data":"ASR_RESEARCH_V4_DONE\n"}
+,{"stream_name":"stderr","time":1573.920738084,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1573.920788446,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1574.18266391,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1574.182700003,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1575.13195434,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1575.684920473,"data":"[NbConvertApp] Writing 310162 bytes to __results__.html\n"}
+]

@@ -1,0 +1,96 @@
+{
+  "n_samples": 99,
+  "n_with_hotwords": 99,
+  "n_rescued_error_samples": 6,
+  "rescued_examples": [
+    {
+      "sample_id": "finch_long_024",
+      "duration_s": 26.79,
+      "hit_terms": [
+        "Fidlock"
+      ],
+      "all_hotwords": [
+        "Fidlock",
+        "数码仓",
+        "快取仓",
+        "磁吸扣",
+        "功能分区"
+      ]
+    },
+    {
+      "sample_id": "finch_long_030",
+      "duration_s": 38.078,
+      "hit_terms": [
+        "抗通胀"
+      ],
+      "all_hotwords": [
+        "去美元化",
+        "人民币国际化",
+        "防波堤",
+        "抗通胀",
+        "潮汐收割"
+      ]
+    },
+    {
+      "sample_id": "finch_long_031",
+      "duration_s": 59.781,
+      "hit_terms": [
+        "制造业"
+      ],
+      "all_hotwords": [
+        "十四五规划",
+        "制造业",
+        "内需不足",
+        "产能过剩",
+        "政策资源配置",
+        "社会福利"
+      ]
+    },
+    {
+      "sample_id": "finch_long_037",
+      "duration_s": 55.494,
+      "hit_terms": [
+        "越秀资本"
+      ],
+      "all_hotwords": [
+        "越秀资本",
+        "中信证券",
+        "里昂证券",
+        "粤港澳大湾区",
+        "加权ROE",
+        "风险覆盖率"
+      ]
+    },
+    {
+      "sample_id": "finch_long_052",
+      "duration_s": 41.772,
+      "hit_terms": [
+        "金税四期"
+      ],
+      "all_hotwords": [
+        "金税四期",
+        "数字治税",
+        "税务局",
+        "青黄不接"
+      ]
+    },
+    {
+      "sample_id": "test_S_R003S03C01_21",
+      "duration_s": 55.237,
+      "hit_terms": [
+        "安保部"
+      ],
+      "all_hotwords": [
+        "安保部",
+        "保安队",
+        "人员管理",
+        "车辆管理",
+        "治安管理",
+        "外来人员登记",
+        "细节工作"
+      ]
+    }
+  ],
+  "mean_latency_s": 1.506,
+  "total_cost_usd": 0.033398
+}

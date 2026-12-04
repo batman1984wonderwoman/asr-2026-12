@@ -1,0 +1,8 @@
+{
+  "stage": "full996",
+  "n": 996,
+  "gpu": "Tesla T4",
+  "wall_seconds": 4228.66,
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6"
+}

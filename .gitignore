@@ -30,4 +30,5 @@ asr-research-v3-codex/results/holdout_llm_gpt_raw/
 asr-research-v3-codex/results/llm_gpt_probe/
 asr-research-v4/data/kaggle-*/
 asr-research-v4/results/**/evaluated.jsonl
+asr-research-v4/results/**/per_sample.jsonl
 asr-research-v4/results/**/*_full_v2.jsonl

@@ -1,0 +1,23 @@
+{
+  "id": "hitwanghaofan/asr-v4-wave3-ctx-1204",
+  "title": "asr-v4-wave3-ctx-1204",
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "hitwanghaofan/asr-research-v3-codex-independent-1204"
+  ],
+  "kernel_sources": [
+    "hitwanghaofan/asr-build-benchmark-v2",
+    "hitwanghaofan/asr-prepare-models"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1"
+  ],
+  "competition_sources": [],
+  "language": "python",
+  "kernel_type": "script",
+  "code_file": "run_job.py",
+  "is_private": true
+}

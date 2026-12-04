@@ -1,0 +1,8 @@
+{
+  "stage": "full996_raw",
+  "n": 996,
+  "gpu": "Tesla T4",
+  "wall_seconds": 4193.53,
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6"
+}

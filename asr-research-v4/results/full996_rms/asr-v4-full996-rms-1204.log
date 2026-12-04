@@ -1,0 +1,33 @@
+[{"stream_name":"stderr","time":55.833377895,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":55.833450859,"data":"I0000 00:00:1796421108.123802       8 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":62.635043659,"data":"[full996_rms] Loaded 996 v2 benchmark samples\n"}
+,{"stream_name":"stderr","time":105.347617619,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:38\u003c00:38, 38.47s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 18.11s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:42\u003c00:00, 21.16s/it]\n"}
+,{"stream_name":"stderr","time":105.357881162,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":202.098619082,"data":"[full996_rms] 50/996 done, elapsed 1.5 min\n"}
+,{"stream_name":"stdout","time":308.590563007,"data":"[full996_rms] 100/996 done, elapsed 3.3 min\n"}
+,{"stream_name":"stdout","time":398.104418672,"data":"[full996_rms] 150/996 done, elapsed 4.8 min\n"}
+,{"stream_name":"stdout","time":500.835173935,"data":"[full996_rms] 200/996 done, elapsed 6.5 min\n"}
+,{"stream_name":"stdout","time":586.897975062,"data":"[full996_rms] 250/996 done, elapsed 7.9 min\n"}
+,{"stream_name":"stdout","time":675.561401668,"data":"[full996_rms] 300/996 done, elapsed 9.4 min\n"}
+,{"stream_name":"stdout","time":1204.124683981,"data":"[full996_rms] 350/996 done, elapsed 18.2 min\n"}
+,{"stream_name":"stdout","time":1516.209149553,"data":"[full996_rms] 400/996 done, elapsed 23.4 min\n"}
+,{"stream_name":"stdout","time":1593.089012172,"data":"[full996_rms] 450/996 done, elapsed 24.7 min\n"}
+,{"stream_name":"stdout","time":1660.379492605,"data":"[full996_rms] 500/996 done, elapsed 25.8 min\n"}
+,{"stream_name":"stdout","time":1726.138822538,"data":"[full996_rms] 550/996 done, elapsed 26.9 min\n"}
+,{"stream_name":"stdout","time":1793.166108307,"data":"[full996_rms] 600/996 done, elapsed 28.0 min\n"}
+,{"stream_name":"stdout","time":1861.46771603,"data":"[full996_rms] 650/996 done, elapsed 29.2 min\n"}
+,{"stream_name":"stdout","time":1924.597923221,"data":"[full996_rms] 700/996 done, elapsed 30.2 min\n"}
+,{"stream_name":"stdout","time":1982.788749277,"data":"[full996_rms] 750/996 done, elapsed 31.2 min\n"}
+,{"stream_name":"stdout","time":2035.468471509,"data":"[full996_rms] 800/996 done, elapsed 32.1 min\n"}
+,{"stream_name":"stdout","time":2110.155073233,"data":"[full996_rms] 850/996 done, elapsed 33.3 min\n"}
+,{"stream_name":"stdout","time":2172.768797424,"data":"[full996_rms] 900/996 done, elapsed 34.4 min\n"}
+,{"stream_name":"stdout","time":2234.590667626,"data":"[full996_rms] 950/996 done, elapsed 35.4 min\n"}
+,{"stream_name":"stdout","time":2281.836444545,"data":"[full996_rms] 996/996 done, elapsed 36.2 min\n"}
+,{"stream_name":"stdout","time":2281.836776876,"data":"ASR_RESEARCH_V4_FULL996_RMS_DONE\n"}
+,{"stream_name":"stderr","time":2289.214146636,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2289.214189097,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2289.410733025,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2289.410757953,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2290.219558046,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2290.691851822,"data":"[NbConvertApp] Writing 311793 bytes to __results__.html\n"}
+]

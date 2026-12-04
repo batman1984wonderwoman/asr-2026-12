@@ -1,0 +1,18 @@
+{
+  "stage": "wave2_holdout",
+  "methods": [
+    "kaiser_lp_100",
+    "resample_095",
+    "resample_104",
+    "resample_111",
+    "msle_092_106",
+    "msle_100_106",
+    "msle_ent8"
+  ],
+  "n": 84,
+  "gpu": "Tesla T4",
+  "wall_seconds": 2177.29,
+  "feature_errors": {},
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6"
+}

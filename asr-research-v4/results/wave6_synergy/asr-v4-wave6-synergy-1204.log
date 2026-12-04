@@ -1,0 +1,23 @@
+[{"stream_name":"stderr","time":58.142884188,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":58.142956299,"data":"I0000 00:00:1796418672.423103       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":65.409135172,"data":"[wave6_synergy] 56 v2 + 30 ind = 86 long clips, 129 hints\n"}
+,{"stream_name":"stderr","time":99.588543613,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:31\u003c00:31, 31.41s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:33\u003c00:00, 14.34s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:33\u003c00:00, 16.90s/it]\n"}
+,{"stream_name":"stderr","time":99.598122345,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":129.263229248,"data":"[wave6_synergy] 1/86 done, elapsed 0.4 min\n"}
+,{"stream_name":"stdout","time":450.973365131,"data":"[wave6_synergy] 11/86 done, elapsed 5.7 min\n"}
+,{"stream_name":"stdout","time":775.91545544,"data":"[wave6_synergy] 21/86 done, elapsed 11.2 min\n"}
+,{"stream_name":"stdout","time":1077.997757218,"data":"[wave6_synergy] 31/86 done, elapsed 16.2 min\n"}
+,{"stream_name":"stdout","time":1338.312175526,"data":"[wave6_synergy] 41/86 done, elapsed 20.5 min\n"}
+,{"stream_name":"stdout","time":1558.501541635,"data":"[wave6_synergy] 51/86 done, elapsed 24.2 min\n"}
+,{"stream_name":"stdout","time":1757.980706792,"data":"[wave6_synergy] 61/86 done, elapsed 27.5 min\n"}
+,{"stream_name":"stdout","time":1992.875642403,"data":"[wave6_synergy] 71/86 done, elapsed 31.4 min\n"}
+,{"stream_name":"stdout","time":2234.481991779,"data":"[wave6_synergy] 81/86 done, elapsed 35.5 min\n"}
+,{"stream_name":"stdout","time":2316.559863466,"data":"[wave6_synergy] 86/86 done, elapsed 36.8 min\n"}
+,{"stream_name":"stdout","time":2316.560103843,"data":"ASR_RESEARCH_V4_WAVE6_SYNERGY_DONE\n"}
+,{"stream_name":"stderr","time":2325.00210167,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2325.002131874,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2325.231997153,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2325.232037191,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2326.075706927,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2326.562117515,"data":"[NbConvertApp] Writing 320866 bytes to __results__.html\n"}
+]

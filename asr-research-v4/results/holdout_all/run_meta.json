@@ -1,0 +1,16 @@
+{
+  "stage": "holdout_all",
+  "methods": [
+    "native",
+    "g1",
+    "resample_092",
+    "wsola_092",
+    "wsola_086"
+  ],
+  "n": 84,
+  "gpu": "Tesla T4",
+  "wall_seconds": 1448.0,
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6",
+  "prepared_wheel_count": 25
+}

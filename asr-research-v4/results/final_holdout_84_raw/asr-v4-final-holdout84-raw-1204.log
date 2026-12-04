@@ -1,0 +1,18 @@
+[{"stream_name":"stdout","time":34.579702312,"data":"Offline packages installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":57.910640998,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":57.910681693,"data":"I0000 00:00:1796416421.050783       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":66.582479732,"data":"Loaded stage=final_holdout_84, n=84\n"}
+,{"stream_name":"stderr","time":107.878612035,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:37\u003c00:37, 37.43s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:40\u003c00:00, 17.47s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:40\u003c00:00, 20.46s/it]\n"}
+,{"stream_name":"stderr","time":107.88869767,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":114.122141749,"data":"Warmup \u0026 batched sanity check OK!\n"}
+,{"stream_name":"stdout","time":115.845302967,"data":"[final_holdout_84] 1/84 done, elapsed 0.0 min\n"}
+,{"stream_name":"stdout","time":694.775381056,"data":"[final_holdout_84] 51/84 done, elapsed 9.7 min\n"}
+,{"stream_name":"stdout","time":949.743161932,"data":"[final_holdout_84] 84/84 done, elapsed 13.9 min\n"}
+,{"stream_name":"stdout","time":949.748546943,"data":"ASR_RESEARCH_V4_FULL996_DONE\n"}
+,{"stream_name":"stderr","time":957.527614002,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":957.527664368,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":957.721037806,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":957.721063798,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":958.56802257,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":959.116283394,"data":"[NbConvertApp] Writing 314665 bytes to __results__.html\n"}
+]

@@ -1,0 +1,36 @@
+[{"stream_name":"stdout","time":30.347059945,"data":"Offline packages installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":54.293533482,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":54.293569265,"data":"I0000 00:00:1796413876.773666       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":60.913004381,"data":"Loaded stage=full996_raw, n=996\n"}
+,{"stream_name":"stderr","time":98.24936752,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:34\u003c00:34, 34.03s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:36\u003c00:00, 15.74s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:36\u003c00:00, 18.48s/it]\n"}
+,{"stream_name":"stderr","time":98.25950638,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":104.539147927,"data":"Warmup \u0026 batched sanity check OK!\n"}
+,{"stream_name":"stdout","time":105.477981851,"data":"[full996_raw] 1/996 done, elapsed 0.0 min\n"}
+,{"stream_name":"stdout","time":283.060833896,"data":"[full996_raw] 51/996 done, elapsed 3.0 min\n"}
+,{"stream_name":"stdout","time":488.959015721,"data":"[full996_raw] 101/996 done, elapsed 6.4 min\n"}
+,{"stream_name":"stdout","time":658.959371788,"data":"[full996_raw] 151/996 done, elapsed 9.2 min\n"}
+,{"stream_name":"stdout","time":860.637639031,"data":"[full996_raw] 201/996 done, elapsed 12.6 min\n"}
+,{"stream_name":"stdout","time":1024.335048398,"data":"[full996_raw] 251/996 done, elapsed 15.3 min\n"}
+,{"stream_name":"stdout","time":1213.815457261,"data":"[full996_raw] 301/996 done, elapsed 18.5 min\n"}
+,{"stream_name":"stdout","time":2239.675082039,"data":"[full996_raw] 351/996 done, elapsed 35.6 min\n"}
+,{"stream_name":"stdout","time":2826.1512372,"data":"[full996_raw] 401/996 done, elapsed 45.4 min\n"}
+,{"stream_name":"stdout","time":2979.043103275,"data":"[full996_raw] 451/996 done, elapsed 47.9 min\n"}
+,{"stream_name":"stdout","time":3108.872175843,"data":"[full996_raw] 501/996 done, elapsed 50.1 min\n"}
+,{"stream_name":"stdout","time":3236.094209685,"data":"[full996_raw] 551/996 done, elapsed 52.2 min\n"}
+,{"stream_name":"stdout","time":3364.222788807,"data":"[full996_raw] 601/996 done, elapsed 54.3 min\n"}
+,{"stream_name":"stdout","time":3496.703540219,"data":"[full996_raw] 651/996 done, elapsed 56.5 min\n"}
+,{"stream_name":"stdout","time":3617.004737818,"data":"[full996_raw] 701/996 done, elapsed 58.5 min\n"}
+,{"stream_name":"stdout","time":3727.34268435,"data":"[full996_raw] 751/996 done, elapsed 60.4 min\n"}
+,{"stream_name":"stdout","time":3827.706656586,"data":"[full996_raw] 801/996 done, elapsed 62.1 min\n"}
+,{"stream_name":"stdout","time":3973.48249461,"data":"[full996_raw] 851/996 done, elapsed 64.5 min\n"}
+,{"stream_name":"stdout","time":4091.213770929,"data":"[full996_raw] 901/996 done, elapsed 66.4 min\n"}
+,{"stream_name":"stdout","time":4210.345532607,"data":"[full996_raw] 951/996 done, elapsed 68.4 min\n"}
+,{"stream_name":"stdout","time":4298.073092047,"data":"[full996_raw] 996/996 done, elapsed 69.9 min\n"}
+,{"stream_name":"stdout","time":4298.077399522,"data":"ASR_RESEARCH_V4_FULL996_DONE\n"}
+,{"stream_name":"stderr","time":4305.089085351,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4305.089120215,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4305.274127947,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4305.274151819,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4306.035179807,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4306.505757512,"data":"[NbConvertApp] Writing 314477 bytes to __results__.html\n"}
+]

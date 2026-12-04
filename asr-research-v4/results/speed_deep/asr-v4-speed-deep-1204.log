@@ -1,0 +1,35 @@
+[{"stream_name":"stdout","time":14.254214576,"data":"Mounted prep=/kaggle/input/notebooks/hitwanghaofan/asr-prepare-models, model_dir=/kaggle/input/models/qwen-lm/qwen3-asr/transformers/qwen3-asr-1.7b/1\n"}
+,{"stream_name":"stdout","time":39.7916875,"data":"Offline packages installed: {'installed_wheel_count': 25, 'torch_version': '2.11.0+cu130', 'torchaudio_version': '2.11.0+cu130', 'cuda_version': '13.0'}\n"}
+,{"stream_name":"stderr","time":67.095226227,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":67.095268315,"data":"I0000 00:00:1796389180.262683       6 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":74.940024824,"data":"Loaded v2 stage 'speed_deep': 183 samples\n"}
+,{"stream_name":"stderr","time":109.967470226,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:31\u003c00:31, 31.24s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:34\u003c00:00, 14.86s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:34\u003c00:00, 17.31s/it]\n"}
+,{"stream_name":"stderr","time":109.977527757,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":127.92312291,"data":"[speed_deep] 1/183 done, elapsed 0.2 min\n"}
+,{"stream_name":"stdout","time":227.53290313,"data":"[speed_deep] 11/183 done, elapsed 1.8 min\n"}
+,{"stream_name":"stdout","time":310.575522034,"data":"[speed_deep] 21/183 done, elapsed 3.2 min\n"}
+,{"stream_name":"stdout","time":615.425807555,"data":"[speed_deep] 31/183 done, elapsed 8.3 min\n"}
+,{"stream_name":"stdout","time":986.51499519,"data":"[speed_deep] 41/183 done, elapsed 14.5 min\n"}
+,{"stream_name":"stdout","time":1381.621383099,"data":"[speed_deep] 51/183 done, elapsed 21.1 min\n"}
+,{"stream_name":"stdout","time":1736.568353892,"data":"[speed_deep] 61/183 done, elapsed 27.0 min\n"}
+,{"stream_name":"stdout","time":2126.379489861,"data":"[speed_deep] 71/183 done, elapsed 33.5 min\n"}
+,{"stream_name":"stdout","time":2466.559413187,"data":"[speed_deep] 81/183 done, elapsed 39.1 min\n"}
+,{"stream_name":"stdout","time":2733.830838084,"data":"[speed_deep] 91/183 done, elapsed 43.6 min\n"}
+,{"stream_name":"stdout","time":2964.485908676,"data":"[speed_deep] 101/183 done, elapsed 47.4 min\n"}
+,{"stream_name":"stdout","time":3212.509771694,"data":"[speed_deep] 111/183 done, elapsed 51.6 min\n"}
+,{"stream_name":"stdout","time":3445.535640908,"data":"[speed_deep] 121/183 done, elapsed 55.4 min\n"}
+,{"stream_name":"stdout","time":3548.984802063,"data":"[speed_deep] 131/183 done, elapsed 57.2 min\n"}
+,{"stream_name":"stdout","time":3617.779103653,"data":"[speed_deep] 141/183 done, elapsed 58.3 min\n"}
+,{"stream_name":"stdout","time":3681.431263229,"data":"[speed_deep] 151/183 done, elapsed 59.4 min\n"}
+,{"stream_name":"stdout","time":3757.184111391,"data":"[speed_deep] 161/183 done, elapsed 60.6 min\n"}
+,{"stream_name":"stdout","time":3808.926839738,"data":"[speed_deep] 171/183 done, elapsed 61.5 min\n"}
+,{"stream_name":"stdout","time":3866.06768277,"data":"[speed_deep] 181/183 done, elapsed 62.5 min\n"}
+,{"stream_name":"stdout","time":3876.76127848,"data":"[speed_deep] 183/183 done, elapsed 62.6 min\n"}
+,{"stream_name":"stdout","time":3876.767239872,"data":"ASR_RESEARCH_V4_DONE\n"}
+,{"stream_name":"stderr","time":3886.663410076,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3886.6634451,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3886.924958915,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3886.924984091,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3887.794257326,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3888.308355198,"data":"[NbConvertApp] Writing 310977 bytes to __results__.html\n"}
+]

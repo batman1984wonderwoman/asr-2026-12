@@ -1,0 +1,23 @@
+[{"stream_name":"stderr","time":51.555690374,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":51.555752258,"data":"I0000 00:00:1796400560.264088       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":58.277022731,"data":"Loaded 56 v2 long + 30 independent long = 86 clips, 129 hints\n"}
+,{"stream_name":"stderr","time":97.96048877,"data":"\rLoading checkpoint shards:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  50%|█████     | 1/2 [00:36\u003c00:36, 36.23s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:39\u003c00:00, 16.74s/it]\rLoading checkpoint shards: 100%|██████████| 2/2 [00:39\u003c00:00, 19.67s/it]\n"}
+,{"stream_name":"stderr","time":97.970567756,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":119.384298823,"data":"[wave3_ctx] 1/86 done, elapsed 0.3 min\n"}
+,{"stream_name":"stdout","time":337.859968271,"data":"[wave3_ctx] 11/86 done, elapsed 3.9 min\n"}
+,{"stream_name":"stdout","time":558.320028867,"data":"[wave3_ctx] 21/86 done, elapsed 7.6 min\n"}
+,{"stream_name":"stdout","time":762.817846952,"data":"[wave3_ctx] 31/86 done, elapsed 11.0 min\n"}
+,{"stream_name":"stdout","time":938.229472054,"data":"[wave3_ctx] 41/86 done, elapsed 13.9 min\n"}
+,{"stream_name":"stdout","time":1086.061806106,"data":"[wave3_ctx] 51/86 done, elapsed 16.4 min\n"}
+,{"stream_name":"stdout","time":1220.043962312,"data":"[wave3_ctx] 61/86 done, elapsed 18.6 min\n"}
+,{"stream_name":"stdout","time":1378.004194848,"data":"[wave3_ctx] 71/86 done, elapsed 21.2 min\n"}
+,{"stream_name":"stdout","time":1540.679322263,"data":"[wave3_ctx] 81/86 done, elapsed 23.9 min\n"}
+,{"stream_name":"stdout","time":1595.507109805,"data":"[wave3_ctx] 86/86 done, elapsed 24.9 min\n"}
+,{"stream_name":"stdout","time":1595.507362274,"data":"ASR_RESEARCH_V4_WAVE3_CTX_DONE\n"}
+,{"stream_name":"stderr","time":1602.352989471,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1602.35302869,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1602.557552581,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1602.55758011,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1603.341116899,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1603.817116655,"data":"[NbConvertApp] Writing 312334 bytes to __results__.html\n"}
+]

@@ -1,0 +1,6 @@
+{
+  "stage": "wave6_msle3_holdout",
+  "n": 84,
+  "gpu": "Tesla T4",
+  "wall_seconds": 1754.64
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "wave2_v2",
+  "methods": [
+    "g1",
+    "resample_106",
+    "msle_100_092",
+    "msle_092_106",
+    "msle_100_106",
+    "msle_ent8",
+    "hp_rms_092"
+  ],
+  "n": 183,
+  "gpu": "Tesla T4",
+  "wall_seconds": 5579.94,
+  "feature_errors": {},
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6"
+}

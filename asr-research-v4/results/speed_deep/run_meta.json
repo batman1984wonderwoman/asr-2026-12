@@ -1,0 +1,16 @@
+{
+  "stage": "speed_deep",
+  "methods": [
+    "g1",
+    "resample_092",
+    "wsola_092",
+    "resample_086",
+    "wsola_086"
+  ],
+  "n": 183,
+  "gpu": "Tesla T4",
+  "wall_seconds": 3758.19,
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6",
+  "prepared_wheel_count": 25
+}

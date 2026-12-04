@@ -1,0 +1,8 @@
+{
+  "stage": "final_holdout_84",
+  "n": 84,
+  "gpu": "Tesla T4",
+  "wall_seconds": 835.62,
+  "qwen_asr": "0.0.6",
+  "transformers": "4.57.6"
+}

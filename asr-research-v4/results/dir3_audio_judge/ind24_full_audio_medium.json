@@ -1,0 +1,614 @@
+[
+  {
+    "sid": "magic_medium_002",
+    "base": "需",
+    "alt": "是",
+    "oracle": "tie",
+    "r1": {
+      "choice": "base",
+      "heard": "需",
+      "cost_usd": 0.0002574,
+      "raw": "{\"heard\": \"需\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "是",
+      "cost_usd": 0.0002574,
+      "raw": "{\"heard\": \"是\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_002",
+    "base": "另一",
+    "alt": "没有",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "另一",
+      "cost_usd": 0.0002714,
+      "raw": "```json\n{\"heard\": \"另一\", \"pick\": \"B\"}\n```"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "另一",
+      "cost_usd": 0.0002589,
+      "raw": "{\"heard\": \"另一\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_002",
+    "base": "种",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "种",
+      "cost_usd": 0.0002592,
+      "raw": "{\"heard\": \"种\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "种",
+      "cost_usd": 0.0002592,
+      "raw": "{\"heard\": \"种\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_003",
+    "base": "",
+    "alt": "儿",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "儿",
+      "cost_usd": 0.0002295,
+      "raw": "{\"heard\": \"儿\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "辈",
+      "cost_usd": 0.0002295,
+      "raw": "{\"heard\": \"辈\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_004",
+    "base": "这",
+    "alt": "那",
+    "oracle": "tie",
+    "r1": {
+      "choice": "base",
+      "heard": "这么",
+      "cost_usd": 0.0002607,
+      "raw": "{\"heard\": \"这么\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "这",
+      "cost_usd": 0.0002607,
+      "raw": "{\"heard\": \"这\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_004",
+    "base": "",
+    "alt": "了",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "",
+      "cost_usd": 0.0002512,
+      "raw": "{\"heard\": \"\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "",
+      "cost_usd": 0.0002512,
+      "raw": "{\"heard\": \"\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_006",
+    "base": "句话",
+    "alt": "话题",
+    "oracle": "tie",
+    "r1": {
+      "choice": "alt",
+      "heard": "话题",
+      "cost_usd": 0.0002796,
+      "raw": "{\"heard\": \"话题\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "话题",
+      "cost_usd": 0.0002796,
+      "raw": "{\"heard\": \"话题\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_006",
+    "base": "它",
+    "alt": "",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "它",
+      "cost_usd": 0.000279,
+      "raw": "{\"heard\": \"它\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "它",
+      "cost_usd": 0.000279,
+      "raw": "{\"heard\": \"它\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_007",
+    "base": "吧",
+    "alt": "我",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "吧",
+      "cost_usd": 0.0002868,
+      "raw": "{\"heard\": \"吧\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "我",
+      "cost_usd": 0.0002868,
+      "raw": "{\"heard\": \"我\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_008",
+    "base": "因",
+    "alt": "你",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "因",
+      "cost_usd": 0.0002445,
+      "raw": "{\"heard\": \"因\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "因",
+      "cost_usd": 0.0002445,
+      "raw": "{\"heard\": \"因\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_008",
+    "base": "为",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "因为",
+      "cost_usd": 0.0002451,
+      "raw": "{\"heard\": \"因为\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "为",
+      "cost_usd": 0.0002451,
+      "raw": "{\"heard\": \"为\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_008",
+    "base": "",
+    "alt": "那",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "就",
+      "cost_usd": 0.0002475,
+      "raw": "{\"heard\": \"就\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "",
+      "cost_usd": 0.0002425,
+      "raw": "{\"heard\": \"\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_008",
+    "base": "但",
+    "alt": "你",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "但",
+      "cost_usd": 0.0002469,
+      "raw": "{\"heard\": \"但\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "但",
+      "cost_usd": 0.0002469,
+      "raw": "{\"heard\": \"但\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_009",
+    "base": "公司",
+    "alt": "工作",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "公司",
+      "cost_usd": 0.0003258,
+      "raw": "{\"heard\": \"公司\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "公司",
+      "cost_usd": 0.0003258,
+      "raw": "{\"heard\": \"公司\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_010",
+    "base": "4",
+    "alt": "四",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "4",
+      "cost_usd": 0.0002574,
+      "raw": "{\"heard\": \"4\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "4S",
+      "cost_usd": 0.0002599,
+      "raw": "{\"heard\": \"4S\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_010",
+    "base": "嗯",
+    "alt": "呃",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "嗯",
+      "cost_usd": 0.0002696,
+      "raw": "```json\n{\"heard\": \"嗯\", \"pick\": \"B\"}\n```"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "嗯",
+      "cost_usd": 0.0002571,
+      "raw": "{\"heard\": \"嗯\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "是",
+    "alt": "时",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "时",
+      "cost_usd": 0.0003297,
+      "raw": "{\"heard\": \"时\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "时",
+      "cost_usd": 0.0003297,
+      "raw": "{\"heard\": \"时\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "实实",
+    "alt": "时时",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "时事",
+      "cost_usd": 0.0003325,
+      "raw": "{\"heard\": \"时事\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "时事",
+      "cost_usd": 0.0003325,
+      "raw": "{\"heard\": \"时事\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "儿",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "儿",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"儿\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "事",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"事\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "竞技",
+    "alt": "经济",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "经济",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"经济\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "竞技",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"竞技\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "实实",
+    "alt": "时时",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "实事",
+      "cost_usd": 0.0003343,
+      "raw": "{\"heard\": \"实事\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "实事",
+      "cost_usd": 0.0003343,
+      "raw": "{\"heard\": \"实事\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "儿",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "alt",
+      "heard": "实事",
+      "cost_usd": 0.0003352,
+      "raw": "{\"heard\": \"实事\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "儿",
+      "cost_usd": 0.0003327,
+      "raw": "{\"heard\": \"儿\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "实",
+    "alt": "时",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "实",
+      "cost_usd": 0.0003321,
+      "raw": "{\"heard\": \"实\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "实",
+      "cost_usd": 0.0003321,
+      "raw": "{\"heard\": \"实\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "儿",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "事儿",
+      "cost_usd": 0.0003352,
+      "raw": "{\"heard\": \"事儿\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "事儿",
+      "cost_usd": 0.0003352,
+      "raw": "{\"heard\": \"事儿\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "呀",
+    "alt": "啊",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "呀",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"呀\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "呀",
+      "cost_usd": 0.00033,
+      "raw": "{\"heard\": \"呀\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "实",
+    "alt": "时",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "时事",
+      "cost_usd": 0.0003319,
+      "raw": "{\"heard\": \"时事\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "时",
+      "cost_usd": 0.0003294,
+      "raw": "{\"heard\": \"时\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_011",
+    "base": "儿",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "事",
+      "cost_usd": 0.0003294,
+      "raw": "{\"heard\": \"事\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "事",
+      "cost_usd": 0.0003294,
+      "raw": "{\"heard\": \"事\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_013",
+    "base": "咋",
+    "alt": "大",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "咋",
+      "cost_usd": 0.0003147,
+      "raw": "{\"heard\": \"咋\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "大",
+      "cost_usd": 0.0003147,
+      "raw": "{\"heard\": \"大\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_013",
+    "base": "呃",
+    "alt": "嗯",
+    "oracle": "alt",
+    "r1": {
+      "choice": "base",
+      "heard": "呃",
+      "cost_usd": 0.0003159,
+      "raw": "{\"heard\": \"呃\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "呃",
+      "cost_usd": 0.0003159,
+      "raw": "{\"heard\": \"呃\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_013",
+    "base": "儿",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "儿",
+      "cost_usd": 0.0003162,
+      "raw": "{\"heard\": \"儿\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "儿",
+      "cost_usd": 0.0003162,
+      "raw": "{\"heard\": \"儿\", \"pick\": \"A\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_013",
+    "base": "能",
+    "alt": "",
+    "oracle": "base",
+    "r1": {
+      "choice": "base",
+      "heard": "能",
+      "cost_usd": 0.0003147,
+      "raw": "{\"heard\": \"能\", \"pick\": \"B\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "(空/删除)",
+      "cost_usd": 0.0003197,
+      "raw": "{\"heard\": \"(空/删除)\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_015",
+    "base": "",
+    "alt": "一",
+    "oracle": "base",
+    "r1": {
+      "choice": "alt",
+      "heard": "一",
+      "cost_usd": 0.0002856,
+      "raw": "{\"heard\": \"一\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "一",
+      "cost_usd": 0.0002856,
+      "raw": "{\"heard\": \"一\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_015",
+    "base": "",
+    "alt": "一",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "一",
+      "cost_usd": 0.0002844,
+      "raw": "{\"heard\": \"一\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "alt",
+      "heard": "一",
+      "cost_usd": 0.0002844,
+      "raw": "{\"heard\": \"一\", \"pick\": \"B\"}"
+    }
+  },
+  {
+    "sid": "magic_medium_017",
+    "base": "",
+    "alt": "的",
+    "oracle": "alt",
+    "r1": {
+      "choice": "alt",
+      "heard": "的",
+      "cost_usd": 0.0002631,
+      "raw": "{\"heard\": \"的\", \"pick\": \"A\"}"
+    },
+    "r2": {
+      "choice": "base",
+      "heard": "",
+      "cost_usd": 0.0002581,
+      "raw": "{\"heard\": \"\", \"pick\": \"A\"}"
+    }
+  }
+]

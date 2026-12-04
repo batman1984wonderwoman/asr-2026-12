@@ -1,0 +1,183 @@
+Unified FULL 996 evaluation across 13 complete systems: ['qwen_native', 'g1', 'firered_aed', 'resample_092', 'resample_092_backctx', 'hp_rms_092', 'hp_rms_092_backctx', 'msle_hp_100_092', 'msle_hp_100_092_backctx', 'msle_rms_100_092', 'msle_rms_100_092_backctx', 'msle_092_106', 'msle_092_106_backctx']
+
+=== ALL 996 (Full v2 Benchmark) ===
+  qwen_native              Strict=3.502% (1819,  +25) NormNum=3.509% W/T/L=[11, 958, 27]  CI=[-0.014, +0.112]  lat=1.86s (P95=5.83s) RTF=0.1798
+  g1                       Strict=3.454% (1794,   +0) NormNum=3.467% W/T/L=[0, 996, 0]    CI=[+0.000, +0.000]  lat=1.89s (P95=6.30s) RTF=0.1828
+  firered_aed              Strict=3.312% (1720,  -74) NormNum=3.320% W/T/L=[216, 608, 172] CI=[-0.481, +0.317]  lat=4.38s (P95=24.11s) RTF=0.4234
+  resample_092             Strict=3.346% (1738,  -56) NormNum=3.357% W/T/L=[111, 791, 94] CI=[-0.212, -0.006]  lat=1.80s (P95=5.67s) RTF=0.1744
+  resample_092_backctx     Strict=3.350% (1740,  -54) NormNum=3.361% W/T/L=[111, 792, 93] CI=[-0.207, -0.002]  lat=1.99s (P95=7.84s) RTF=0.1924
+  hp_rms_092               Strict=3.350% (1740,  -54) NormNum=3.357% W/T/L=[112, 786, 98] CI=[-0.206, -0.004]  lat=1.81s (P95=5.71s) RTF=0.1747
+  hp_rms_092_backctx       Strict=3.356% (1743,  -51) NormNum=3.362% W/T/L=[112, 787, 97] CI=[-0.201, +0.002]  lat=2.00s (P95=7.75s) RTF=0.1928
+  msle_hp_100_092          Strict=3.329% (1729,  -65) NormNum=3.328% W/T/L=[79, 868, 49]  CI=[-0.208, -0.044]  lat=1.94s (P95=6.15s) RTF=0.1872
+  msle_hp_100_092_backctx  Strict=3.325% (1727,  -67) NormNum=3.326% W/T/L=[80, 864, 52]  CI=[-0.216, -0.047]  lat=2.14s (P95=8.30s) RTF=0.2067
+  msle_rms_100_092         Strict=3.385% (1758,  -36) NormNum=3.388% W/T/L=[70, 873, 53]  CI=[-0.150, +0.006]  lat=1.88s (P95=5.97s) RTF=0.1819
+  msle_rms_100_092_backctx Strict=3.373% (1752,  -42) NormNum=3.378% W/T/L=[72, 869, 55]  CI=[-0.168, -0.004]  lat=2.08s (P95=8.13s) RTF=0.2008
+  msle_092_106             Strict=3.389% (1760,  -34) NormNum=3.388% W/T/L=[82, 833, 81]  CI=[-0.158, +0.020]  lat=1.92s (P95=6.06s) RTF=0.1854
+  msle_092_106_backctx     Strict=3.381% (1756,  -38) NormNum=3.380% W/T/L=[85, 828, 83]  CI=[-0.174, +0.016]  lat=2.12s (P95=8.31s) RTF=0.2048
+
+=== Short <=15s (n=897) ===
+  qwen_native              Strict=3.554% (1229,   +0) NormNum=3.578% W/T/L=[0, 897, 0]    CI=[+0.000, +0.000]  lat=1.39s (P95=2.53s) RTF=0.1876
+  g1                       Strict=3.554% (1229,   +0) NormNum=3.578% W/T/L=[0, 897, 0]    CI=[+0.000, +0.000]  lat=1.39s (P95=2.53s) RTF=0.1876
+  firered_aed              Strict=3.248% (1123, -106) NormNum=3.248% W/T/L=[175, 580, 142] CI=[-0.588, -0.065]  lat=1.83s (P95=4.33s) RTF=0.2466
+  resample_092             Strict=3.488% (1206,  -23) NormNum=3.506% W/T/L=[84, 734, 79]  CI=[-0.187, +0.062]  lat=1.35s (P95=2.44s) RTF=0.1817
+  resample_092_backctx     Strict=3.488% (1206,  -23) NormNum=3.506% W/T/L=[84, 734, 79]  CI=[-0.187, +0.062]  lat=1.35s (P95=2.44s) RTF=0.1817
+  hp_rms_092               Strict=3.482% (1204,  -25) NormNum=3.494% W/T/L=[85, 732, 80]  CI=[-0.197, +0.062]  lat=1.35s (P95=2.43s) RTF=0.1823
+  hp_rms_092_backctx       Strict=3.482% (1204,  -25) NormNum=3.494% W/T/L=[85, 732, 80]  CI=[-0.197, +0.062]  lat=1.35s (P95=2.43s) RTF=0.1823
+  msle_hp_100_092          Strict=3.441% (1190,  -39) NormNum=3.442% W/T/L=[58, 801, 38]  CI=[-0.223, -0.016]  lat=1.44s (P95=2.60s) RTF=0.1945
+  msle_hp_100_092_backctx  Strict=3.441% (1190,  -39) NormNum=3.442% W/T/L=[58, 801, 38]  CI=[-0.223, -0.016]  lat=1.44s (P95=2.60s) RTF=0.1945
+  msle_rms_100_092         Strict=3.488% (1206,  -23) NormNum=3.494% W/T/L=[51, 807, 39]  CI=[-0.173, +0.030]  lat=1.40s (P95=2.53s) RTF=0.1893
+  msle_rms_100_092_backctx Strict=3.488% (1206,  -23) NormNum=3.494% W/T/L=[51, 807, 39]  CI=[-0.173, +0.030]  lat=1.40s (P95=2.53s) RTF=0.1893
+  msle_092_106             Strict=3.519% (1217,  -12) NormNum=3.520% W/T/L=[61, 772, 64]  CI=[-0.156, +0.080]  lat=1.43s (P95=2.58s) RTF=0.1927
+  msle_092_106_backctx     Strict=3.519% (1217,  -12) NormNum=3.520% W/T/L=[61, 772, 64]  CI=[-0.156, +0.080]  lat=1.43s (P95=2.58s) RTF=0.1927
+
+=== Medium 15-35s (n=43) ===
+  qwen_native              Strict=3.750% ( 190,   +0) NormNum=3.734% W/T/L=[0, 43, 0]     CI=[+0.000, +0.000]  lat=4.20s (P95=6.62s) RTF=0.1603
+  g1                       Strict=3.750% ( 190,   +0) NormNum=3.734% W/T/L=[0, 43, 0]     CI=[+0.000, +0.000]  lat=4.20s (P95=6.62s) RTF=0.1603
+  firered_aed              Strict=3.335% ( 169,  -21) NormNum=3.339% W/T/L=[17, 13, 13]   CI=[-1.023, +0.181]  lat=13.01s (P95=23.91s) RTF=0.4962
+  resample_092             Strict=3.316% ( 168,  -22) NormNum=3.280% W/T/L=[12, 27, 4]    CI=[-0.791, -0.121]  lat=4.03s (P95=6.33s) RTF=0.1535
+  resample_092_backctx     Strict=3.316% ( 168,  -22) NormNum=3.280% W/T/L=[12, 27, 4]    CI=[-0.791, -0.121]  lat=4.03s (P95=6.33s) RTF=0.1535
+  hp_rms_092               Strict=3.473% ( 176,  -14) NormNum=3.438% W/T/L=[10, 26, 7]    CI=[-0.625, +0.044]  lat=4.04s (P95=6.29s) RTF=0.1542
+  hp_rms_092_backctx       Strict=3.473% ( 176,  -14) NormNum=3.438% W/T/L=[10, 26, 7]    CI=[-0.625, +0.044]  lat=4.04s (P95=6.29s) RTF=0.1542
+  msle_hp_100_092          Strict=3.454% ( 175,  -15) NormNum=3.438% W/T/L=[8, 29, 6]     CI=[-0.630, +0.019]  lat=4.38s (P95=6.79s) RTF=0.1670
+  msle_hp_100_092_backctx  Strict=3.454% ( 175,  -15) NormNum=3.438% W/T/L=[8, 29, 6]     CI=[-0.630, +0.019]  lat=4.38s (P95=6.79s) RTF=0.1670
+  msle_rms_100_092         Strict=3.592% ( 182,   -8) NormNum=3.576% W/T/L=[8, 28, 7]     CI=[-0.496, +0.164]  lat=4.22s (P95=6.62s) RTF=0.1610
+  msle_rms_100_092_backctx Strict=3.592% ( 182,   -8) NormNum=3.576% W/T/L=[8, 28, 7]     CI=[-0.496, +0.164]  lat=4.22s (P95=6.62s) RTF=0.1610
+  msle_092_106             Strict=3.434% ( 174,  -16) NormNum=3.418% W/T/L=[10, 26, 7]    CI=[-0.624, -0.060]  lat=4.31s (P95=6.76s) RTF=0.1645
+  msle_092_106_backctx     Strict=3.434% ( 174,  -16) NormNum=3.418% W/T/L=[10, 26, 7]    CI=[-0.624, -0.060]  lat=4.31s (P95=6.76s) RTF=0.1645
+
+=== Long >35s (n=56) ===
+  qwen_native              Strict=3.254% ( 400,  +25) NormNum=3.222% W/T/L=[11, 18, 27]   CI=[-0.077, +0.444]  lat=7.62s (P95=10.81s) RTF=0.1680
+  g1                       Strict=3.051% ( 375,   +0) NormNum=3.042% W/T/L=[0, 56, 0]     CI=[+0.000, +0.000]  lat=8.16s (P95=11.37s) RTF=0.1800
+  firered_aed              Strict=3.482% ( 428,  +53) NormNum=3.515% W/T/L=[24, 15, 17]   CI=[-0.683, +2.235]  lat=38.70s (P95=64.67s) RTF=0.8539
+  resample_092             Strict=2.961% ( 364,  -11) NormNum=2.969% W/T/L=[15, 30, 11]   CI=[-0.264, +0.086]  lat=7.46s (P95=10.34s) RTF=0.1645
+  resample_092_backctx     Strict=2.978% ( 366,   -9) NormNum=2.985% W/T/L=[15, 31, 10]   CI=[-0.249, +0.097]  lat=10.78s (P95=15.70s) RTF=0.2378
+  hp_rms_092               Strict=2.929% ( 360,  -15) NormNum=2.936% W/T/L=[17, 28, 11]   CI=[-0.301, +0.044]  lat=7.44s (P95=10.43s) RTF=0.1642
+  hp_rms_092_backctx       Strict=2.953% ( 363,  -12) NormNum=2.961% W/T/L=[17, 29, 10]   CI=[-0.275, +0.072]  lat=10.76s (P95=15.61s) RTF=0.2375
+  msle_hp_100_092          Strict=2.961% ( 364,  -11) NormNum=2.961% W/T/L=[13, 38, 5]    CI=[-0.222, +0.050]  lat=8.02s (P95=11.11s) RTF=0.1770
+  msle_hp_100_092_backctx  Strict=2.945% ( 362,  -13) NormNum=2.953% W/T/L=[14, 34, 8]    CI=[-0.297, +0.083]  lat=11.62s (P95=16.76s) RTF=0.2564
+  msle_rms_100_092         Strict=3.010% ( 370,   -5) NormNum=3.010% W/T/L=[11, 38, 7]    CI=[-0.155, +0.076]  lat=7.78s (P95=10.77s) RTF=0.1717
+  msle_rms_100_092_backctx Strict=2.961% ( 364,  -11) NormNum=2.969% W/T/L=[13, 34, 9]    CI=[-0.276, +0.088]  lat=11.27s (P95=16.21s) RTF=0.2487
+  msle_092_106             Strict=3.002% ( 369,   -6) NormNum=3.002% W/T/L=[11, 35, 10]   CI=[-0.190, +0.100]  lat=7.95s (P95=10.97s) RTF=0.1755
+  msle_092_106_backctx     Strict=2.969% ( 365,  -10) NormNum=2.969% W/T/L=[14, 30, 12]   CI=[-0.292, +0.135]  lat=11.52s (P95=16.61s) RTF=0.2541
+
+=== SpeechIO+MUSAN (n=600) ===
+  qwen_native              Strict=4.620% ( 894,   +0) NormNum=4.568% W/T/L=[0, 600, 0]    CI=[+0.000, +0.000]  lat=1.19s (P95=2.18s) RTF=0.1890
+  g1                       Strict=4.620% ( 894,   +0) NormNum=4.568% W/T/L=[0, 600, 0]    CI=[+0.000, +0.000]  lat=1.19s (P95=2.18s) RTF=0.1890
+  firered_aed              Strict=4.098% ( 793, -101) NormNum=4.061% W/T/L=[121, 383, 96] CI=[-0.916, -0.114]  lat=1.40s (P95=3.25s) RTF=0.2225
+  resample_092             Strict=4.465% ( 864,  -30) NormNum=4.407% W/T/L=[59, 491, 50]  CI=[-0.355, +0.030]  lat=1.17s (P95=2.13s) RTF=0.1852
+  resample_092_backctx     Strict=4.465% ( 864,  -30) NormNum=4.407% W/T/L=[59, 491, 50]  CI=[-0.355, +0.030]  lat=1.17s (P95=2.13s) RTF=0.1852
+  hp_rms_092               Strict=4.455% ( 862,  -32) NormNum=4.397% W/T/L=[61, 487, 52]  CI=[-0.382, +0.024]  lat=1.16s (P95=2.10s) RTF=0.1844
+  hp_rms_092_backctx       Strict=4.455% ( 862,  -32) NormNum=4.397% W/T/L=[61, 487, 52]  CI=[-0.382, +0.024]  lat=1.16s (P95=2.10s) RTF=0.1844
+  msle_hp_100_092          Strict=4.408% ( 853,  -41) NormNum=4.319% W/T/L=[44, 532, 24]  CI=[-0.394, -0.049]  lat=1.24s (P95=2.26s) RTF=0.1967
+  msle_hp_100_092_backctx  Strict=4.408% ( 853,  -41) NormNum=4.319% W/T/L=[44, 532, 24]  CI=[-0.394, -0.049]  lat=1.24s (P95=2.26s) RTF=0.1967
+  msle_rms_100_092         Strict=4.465% ( 864,  -30) NormNum=4.376% W/T/L=[38, 538, 24]  CI=[-0.339, +0.000]  lat=1.21s (P95=2.23s) RTF=0.1925
+  msle_rms_100_092_backctx Strict=4.465% ( 864,  -30) NormNum=4.376% W/T/L=[38, 538, 24]  CI=[-0.339, +0.000]  lat=1.21s (P95=2.23s) RTF=0.1925
+  msle_092_106             Strict=4.506% ( 872,  -22) NormNum=4.418% W/T/L=[42, 519, 39]  CI=[-0.308, +0.062]  lat=1.24s (P95=2.29s) RTF=0.1963
+  msle_092_106_backctx     Strict=4.506% ( 872,  -22) NormNum=4.418% W/T/L=[42, 519, 39]  CI=[-0.308, +0.062]  lat=1.24s (P95=2.29s) RTF=0.1963
+
+=== SpeechIO 10dB Noise (n=100) ===
+  qwen_native              Strict=5.162% ( 166,   +0) NormNum=5.039% W/T/L=[0, 100, 0]    CI=[+0.000, +0.000]  lat=1.17s (P95=2.19s) RTF=0.1862
+  g1                       Strict=5.162% ( 166,   +0) NormNum=5.039% W/T/L=[0, 100, 0]    CI=[+0.000, +0.000]  lat=1.17s (P95=2.19s) RTF=0.1862
+  firered_aed              Strict=4.136% ( 133,  -33) NormNum=4.044% W/T/L=[20, 65, 15]   CI=[-2.080, -0.073]  lat=1.40s (P95=3.25s) RTF=0.2227
+  resample_092             Strict=4.602% ( 148,  -18) NormNum=4.417% W/T/L=[14, 78, 8]    CI=[-1.320, +0.000]  lat=1.15s (P95=2.15s) RTF=0.1832
+  resample_092_backctx     Strict=4.602% ( 148,  -18) NormNum=4.417% W/T/L=[14, 78, 8]    CI=[-1.320, +0.000]  lat=1.15s (P95=2.15s) RTF=0.1832
+  hp_rms_092               Strict=4.540% ( 146,  -20) NormNum=4.355% W/T/L=[14, 79, 7]    CI=[-1.423, -0.032]  lat=1.15s (P95=2.16s) RTF=0.1827
+  hp_rms_092_backctx       Strict=4.540% ( 146,  -20) NormNum=4.355% W/T/L=[14, 79, 7]    CI=[-1.423, -0.032]  lat=1.15s (P95=2.16s) RTF=0.1827
+  msle_hp_100_092          Strict=4.540% ( 146,  -20) NormNum=4.355% W/T/L=[10, 88, 2]    CI=[-1.299, -0.099]  lat=1.23s (P95=2.24s) RTF=0.1949
+  msle_hp_100_092_backctx  Strict=4.540% ( 146,  -20) NormNum=4.355% W/T/L=[10, 88, 2]    CI=[-1.299, -0.099]  lat=1.23s (P95=2.24s) RTF=0.1949
+  msle_rms_100_092         Strict=4.478% ( 144,  -22) NormNum=4.292% W/T/L=[10, 88, 2]    CI=[-1.467, -0.096]  lat=1.21s (P95=2.24s) RTF=0.1916
+  msle_rms_100_092_backctx Strict=4.478% ( 144,  -22) NormNum=4.292% W/T/L=[10, 88, 2]    CI=[-1.467, -0.096]  lat=1.21s (P95=2.24s) RTF=0.1916
+  msle_092_106             Strict=4.944% ( 159,   -7) NormNum=4.759% W/T/L=[9, 83, 8]     CI=[-0.786, +0.212]  lat=1.22s (P95=2.24s) RTF=0.1933
+  msle_092_106_backctx     Strict=4.944% ( 159,   -7) NormNum=4.759% W/T/L=[9, 83, 8]     CI=[-0.786, +0.212]  lat=1.22s (P95=2.24s) RTF=0.1933
+
+=== SpeechIO 5dB Noise (n=100) ===
+  qwen_native              Strict=5.597% ( 180,   +0) NormNum=5.599% W/T/L=[0, 100, 0]    CI=[+0.000, +0.000]  lat=1.17s (P95=2.15s) RTF=0.1851
+  g1                       Strict=5.597% ( 180,   +0) NormNum=5.599% W/T/L=[0, 100, 0]    CI=[+0.000, +0.000]  lat=1.17s (P95=2.15s) RTF=0.1851
+  firered_aed              Strict=5.131% ( 165,  -15) NormNum=5.101% W/T/L=[18, 64, 18]   CI=[-1.336, +0.331]  lat=1.40s (P95=3.25s) RTF=0.2229
+  resample_092             Strict=5.504% ( 177,   -3) NormNum=5.381% W/T/L=[12, 76, 12]   CI=[-0.827, +0.612]  lat=1.15s (P95=2.11s) RTF=0.1817
+  resample_092_backctx     Strict=5.504% ( 177,   -3) NormNum=5.381% W/T/L=[12, 76, 12]   CI=[-0.827, +0.612]  lat=1.15s (P95=2.11s) RTF=0.1817
+  hp_rms_092               Strict=5.535% ( 178,   -2) NormNum=5.412% W/T/L=[13, 75, 12]   CI=[-0.707, +0.601]  lat=1.14s (P95=2.08s) RTF=0.1817
+  hp_rms_092_backctx       Strict=5.535% ( 178,   -2) NormNum=5.412% W/T/L=[13, 75, 12]   CI=[-0.707, +0.601]  lat=1.14s (P95=2.08s) RTF=0.1817
+  msle_hp_100_092          Strict=5.255% ( 169,  -11) NormNum=5.132% W/T/L=[9, 87, 4]     CI=[-0.973, +0.253]  lat=1.22s (P95=2.26s) RTF=0.1941
+  msle_hp_100_092_backctx  Strict=5.255% ( 169,  -11) NormNum=5.132% W/T/L=[9, 87, 4]     CI=[-0.973, +0.253]  lat=1.22s (P95=2.26s) RTF=0.1941
+  msle_rms_100_092         Strict=5.504% ( 177,   -3) NormNum=5.381% W/T/L=[7, 88, 5]     CI=[-0.659, +0.459]  lat=1.19s (P95=2.19s) RTF=0.1892
+  msle_rms_100_092_backctx Strict=5.504% ( 177,   -3) NormNum=5.381% W/T/L=[7, 88, 5]     CI=[-0.659, +0.459]  lat=1.19s (P95=2.19s) RTF=0.1892
+  msle_092_106             Strict=5.442% ( 175,   -5) NormNum=5.319% W/T/L=[8, 83, 9]     CI=[-0.870, +0.484]  lat=1.21s (P95=2.22s) RTF=0.1928
+  msle_092_106_backctx     Strict=5.442% ( 175,   -5) NormNum=5.319% W/T/L=[8, 83, 9]     CI=[-0.870, +0.484]  lat=1.21s (P95=2.22s) RTF=0.1928
+
+=== FIN-CH Short (n=300) ===
+  qwen_native              Strict=2.235% ( 346,   +0) NormNum=2.351% W/T/L=[0, 300, 0]    CI=[+0.000, +0.000]  lat=1.80s (P95=2.94s) RTF=0.1857
+  g1                       Strict=2.235% ( 346,   +0) NormNum=2.351% W/T/L=[0, 300, 0]    CI=[+0.000, +0.000]  lat=1.80s (P95=2.94s) RTF=0.1857
+  firered_aed              Strict=2.177% ( 337,   -9) NormNum=2.222% W/T/L=[55, 198, 47]  CI=[-0.234, +0.110]  lat=2.72s (P95=5.16s) RTF=0.2801
+  resample_092             Strict=2.261% ( 350,   +4) NormNum=2.371% W/T/L=[26, 244, 30]  CI=[-0.097, +0.183]  lat=1.72s (P95=2.77s) RTF=0.1770
+  resample_092_backctx     Strict=2.261% ( 350,   +4) NormNum=2.371% W/T/L=[26, 244, 30]  CI=[-0.097, +0.183]  lat=1.72s (P95=2.77s) RTF=0.1770
+  hp_rms_092               Strict=2.261% ( 350,   +4) NormNum=2.358% W/T/L=[25, 246, 29]  CI=[-0.098, +0.196]  lat=1.74s (P95=2.82s) RTF=0.1793
+  hp_rms_092_backctx       Strict=2.261% ( 350,   +4) NormNum=2.358% W/T/L=[25, 246, 29]  CI=[-0.098, +0.196]  lat=1.74s (P95=2.82s) RTF=0.1793
+  msle_hp_100_092          Strict=2.228% ( 345,   -1) NormNum=2.338% W/T/L=[15, 270, 15]  CI=[-0.081, +0.087]  lat=1.86s (P95=3.00s) RTF=0.1915
+  msle_hp_100_092_backctx  Strict=2.228% ( 345,   -1) NormNum=2.338% W/T/L=[15, 270, 15]  CI=[-0.081, +0.087]  lat=1.86s (P95=3.00s) RTF=0.1915
+  msle_rms_100_092         Strict=2.261% ( 350,   +4) NormNum=2.384% W/T/L=[14, 270, 16]  CI=[-0.044, +0.113]  lat=1.80s (P95=2.92s) RTF=0.1850
+  msle_rms_100_092_backctx Strict=2.261% ( 350,   +4) NormNum=2.384% W/T/L=[14, 270, 16]  CI=[-0.044, +0.113]  lat=1.80s (P95=2.92s) RTF=0.1850
+  msle_092_106             Strict=2.280% ( 353,   +7) NormNum=2.390% W/T/L=[20, 254, 26]  CI=[-0.046, +0.159]  lat=1.83s (P95=2.95s) RTF=0.1880
+  msle_092_106_backctx     Strict=2.280% ( 353,   +7) NormNum=2.390% W/T/L=[20, 254, 26]  CI=[-0.046, +0.159]  lat=1.83s (P95=2.95s) RTF=0.1880
+
+=== FIN-CH Long (n=60) ===
+  qwen_native              Strict=1.938% ( 245,  +18) NormNum=1.911% W/T/L=[7, 34, 19]    CI=[-0.120, +0.364]  lat=7.30s (P95=10.74s) RTF=0.1857
+  g1                       Strict=1.795% ( 227,   +0) NormNum=1.792% W/T/L=[0, 60, 0]     CI=[+0.000, +0.000]  lat=7.67s (P95=11.19s) RTF=0.1951
+  firered_aed              Strict=2.452% ( 310,  +83) NormNum=2.482% W/T/L=[19, 22, 19]   CI=[-0.296, +2.270]  lat=34.04s (P95=64.02s) RTF=0.8655
+  resample_092             Strict=1.716% ( 217,  -10) NormNum=1.721% W/T/L=[11, 39, 10]   CI=[-0.263, +0.094]  lat=7.08s (P95=10.21s) RTF=0.1801
+  resample_092_backctx     Strict=1.716% ( 217,  -10) NormNum=1.721% W/T/L=[11, 40, 9]    CI=[-0.261, +0.086]  lat=9.54s (P95=15.68s) RTF=0.2425
+  hp_rms_092               Strict=1.701% ( 215,  -12) NormNum=1.705% W/T/L=[10, 41, 9]    CI=[-0.284, +0.071]  lat=7.10s (P95=10.32s) RTF=0.1806
+  hp_rms_092_backctx       Strict=1.708% ( 216,  -11) NormNum=1.713% W/T/L=[10, 42, 8]    CI=[-0.278, +0.076]  lat=9.56s (P95=15.60s) RTF=0.2430
+  msle_hp_100_092          Strict=1.677% ( 212,  -15) NormNum=1.681% W/T/L=[9, 48, 3]     CI=[-0.250, +0.008]  lat=7.65s (P95=10.94s) RTF=0.1946
+  msle_hp_100_092_backctx  Strict=1.653% ( 209,  -18) NormNum=1.665% W/T/L=[11, 44, 5]    CI=[-0.308, +0.008]  lat=10.31s (P95=16.72s) RTF=0.2621
+  msle_rms_100_092         Strict=1.708% ( 216,  -11) NormNum=1.713% W/T/L=[8, 49, 3]     CI=[-0.206, +0.025]  lat=7.39s (P95=10.62s) RTF=0.1879
+  msle_rms_100_092_backctx Strict=1.645% ( 208,  -19) NormNum=1.657% W/T/L=[10, 45, 5]    CI=[-0.320, +0.007]  lat=9.96s (P95=16.19s) RTF=0.2533
+  msle_092_106             Strict=1.693% ( 214,  -13) NormNum=1.697% W/T/L=[11, 42, 7]    CI=[-0.273, +0.058]  lat=7.55s (P95=10.78s) RTF=0.1919
+  msle_092_106_backctx     Strict=1.629% ( 206,  -21) NormNum=1.633% W/T/L=[14, 38, 8]    CI=[-0.364, +0.030]  lat=10.18s (P95=16.55s) RTF=0.2587
+
+=== AISHELL-4 Far-field (n=36) ===
+  qwen_native              Strict=7.484% ( 334,   +7) NormNum=7.451% W/T/L=[4, 24, 8]     CI=[-0.070, +0.516]  lat=4.45s (P95=6.89s) RTF=0.1275
+  g1                       Strict=7.327% ( 327,   +0) NormNum=7.294% W/T/L=[0, 36, 0]     CI=[+0.000, +0.000]  lat=4.68s (P95=7.59s) RTF=0.1341
+  firered_aed              Strict=6.274% ( 280,  -47) NormNum=6.284% W/T/L=[21, 5, 10]    CI=[-1.515, -0.466]  lat=18.48s (P95=39.14s) RTF=0.5295
+  resample_092             Strict=6.879% ( 307,  -20) NormNum=6.845% W/T/L=[15, 17, 4]    CI=[-0.669, -0.142]  lat=4.37s (P95=6.72s) RTF=0.1251
+  resample_092_backctx     Strict=6.924% ( 309,  -18) NormNum=6.890% W/T/L=[15, 17, 4]    CI=[-0.636, -0.063]  lat=5.44s (P95=9.25s) RTF=0.1559
+  hp_rms_092               Strict=7.013% ( 313,  -14) NormNum=6.979% W/T/L=[16, 12, 8]    CI=[-0.534, +0.000]  lat=4.34s (P95=6.67s) RTF=0.1243
+  hp_rms_092_backctx       Strict=7.058% ( 315,  -12) NormNum=7.024% W/T/L=[16, 12, 8]    CI=[-0.500, +0.119]  lat=5.41s (P95=9.30s) RTF=0.1549
+  msle_hp_100_092          Strict=7.148% ( 319,   -8) NormNum=7.114% W/T/L=[11, 18, 7]    CI=[-0.435, +0.233]  lat=4.70s (P95=7.25s) RTF=0.1347
+  msle_hp_100_092_backctx  Strict=7.170% ( 320,   -7) NormNum=7.136% W/T/L=[10, 18, 8]    CI=[-0.467, +0.304]  lat=5.87s (P95=9.99s) RTF=0.1682
+  msle_rms_100_092         Strict=7.349% ( 328,   +1) NormNum=7.316% W/T/L=[10, 16, 10]   CI=[-0.209, +0.437]  lat=4.58s (P95=7.08s) RTF=0.1314
+  msle_rms_100_092_backctx Strict=7.394% ( 330,   +3) NormNum=7.361% W/T/L=[10, 16, 10]   CI=[-0.165, +0.465]  lat=5.72s (P95=9.83s) RTF=0.1640
+  msle_092_106             Strict=7.192% ( 321,   -6) NormNum=7.159% W/T/L=[9, 18, 9]     CI=[-0.363, +0.097]  lat=4.69s (P95=7.29s) RTF=0.1343
+  msle_092_106_backctx     Strict=7.282% ( 325,   -2) NormNum=7.249% W/T/L=[9, 17, 10]    CI=[-0.334, +0.244]  lat=5.85s (P95=10.01s) RTF=0.1677
+
+=== FIN-CH B-CER (finch_short, n=300) ===
+  qwen_native              B-CER=5.10%  HotwordRecall=94.90%  U-CER=2.01%  Giga-CER=2.15%
+  g1                       B-CER=5.10%  HotwordRecall=94.90%  U-CER=2.01%  Giga-CER=2.15%
+  firered_aed              B-CER=4.39%  HotwordRecall=95.61%  U-CER=1.80%  Giga-CER=1.91%
+  resample_092             B-CER=5.81%  HotwordRecall=94.19%  U-CER=2.05%  Giga-CER=2.23%
+  resample_092_backctx     B-CER=5.81%  HotwordRecall=94.19%  U-CER=2.05%  Giga-CER=2.23%
+  hp_rms_092               B-CER=5.24%  HotwordRecall=94.76%  U-CER=2.05%  Giga-CER=2.20%
+  hp_rms_092_backctx       B-CER=5.24%  HotwordRecall=94.76%  U-CER=2.05%  Giga-CER=2.20%
+  msle_hp_100_092          B-CER=5.24%  HotwordRecall=94.76%  U-CER=2.01%  Giga-CER=2.15%
+  msle_hp_100_092_backctx  B-CER=5.24%  HotwordRecall=94.76%  U-CER=2.01%  Giga-CER=2.15%
+  msle_rms_100_092         B-CER=5.38%  HotwordRecall=94.62%  U-CER=2.03%  Giga-CER=2.18%
+  msle_rms_100_092_backctx B-CER=5.38%  HotwordRecall=94.62%  U-CER=2.03%  Giga-CER=2.18%
+  msle_092_106             B-CER=4.82%  HotwordRecall=95.18%  U-CER=2.06%  Giga-CER=2.19%
+  msle_092_106_backctx     B-CER=4.82%  HotwordRecall=95.18%  U-CER=2.06%  Giga-CER=2.19%
+
+=== FIN-CH B-CER (finch_long, n=60) ===
+  qwen_native              B-CER=2.52%  HotwordRecall=97.48%  U-CER=1.66%  Giga-CER=1.72%
+  g1                       B-CER=4.36%  HotwordRecall=95.64%  U-CER=1.51%  Giga-CER=1.70%
+  firered_aed              B-CER=3.44%  HotwordRecall=96.67%  U-CER=2.33%  Giga-CER=2.41%
+  resample_092             B-CER=4.82%  HotwordRecall=95.18%  U-CER=1.41%  Giga-CER=1.65%
+  resample_092_backctx     B-CER=4.59%  HotwordRecall=95.41%  U-CER=1.43%  Giga-CER=1.65%
+  hp_rms_092               B-CER=4.82%  HotwordRecall=95.18%  U-CER=1.44%  Giga-CER=1.67%
+  hp_rms_092_backctx       B-CER=4.59%  HotwordRecall=95.41%  U-CER=1.46%  Giga-CER=1.68%
+  msle_hp_100_092          B-CER=4.24%  HotwordRecall=95.76%  U-CER=1.40%  Giga-CER=1.59%
+  msle_hp_100_092_backctx  B-CER=3.33%  HotwordRecall=96.67%  U-CER=1.44%  Giga-CER=1.57%
+  msle_rms_100_092         B-CER=4.24%  HotwordRecall=95.76%  U-CER=1.38%  Giga-CER=1.58%
+  msle_rms_100_092_backctx B-CER=3.56%  HotwordRecall=96.44%  U-CER=1.40%  Giga-CER=1.55%
+  msle_092_106             B-CER=5.16%  HotwordRecall=94.84%  U-CER=1.40%  Giga-CER=1.66%
+  msle_092_106_backctx     B-CER=4.01%  HotwordRecall=95.99%  U-CER=1.41%  Giga-CER=1.59%
+
+Saved full unified summary to /Users/bo/6/py/agy/daily/asr-research-v4/results/full996_unified_summary.json
